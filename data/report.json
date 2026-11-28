@@ -8,12 +8,68 @@
     {
       "date": "2026-11-27",
       "count": 0
+    },
+    {
+      "date": "2026-11-28",
+      "count": 0
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 7,
-  "arms_all_time": {},
-  "arms_by_cluster": {},
+  "published_window": 9,
+  "arms_all_time": {
+    "typing_reel x text_to_send_when": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
+    },
+    "mail_carousel x exact_words": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
+    },
+    "copy_carousel x how_to": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
+    },
+    "notes_carousel x list": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
+    },
+    "copy_carousel x exact_words": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
+    }
+  },
+  "arms_by_cluster": {
+    "Home & family": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
+    },
+    "School stress & procrastination": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
+    },
+    "Money": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
+    },
+    "Loneliness & friendship": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
+    },
+    "Getting help": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
+    }
+  },
   "winners_to_remix": [],
   "top_window": [
     {
@@ -26,14 +82,52 @@
       "published_at": "2026-11-27T20:37:53.676590+00:00",
       "permalink": "https://www.instagram.com/reel/DgQjgd8NWm-/",
       "reach": 125,
-      "views": 186,
+      "views": 187,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 50.0,
-      "score": 3.0,
+      "skip_rate": 50.4,
+      "score": 2.99,
       "judged": false,
       "hook": "how to say no to the group trip you can't afford"
+    },
+    {
+      "id": "r08",
+      "format": "typing_reel",
+      "hook_pattern": "send_this_to",
+      "cluster": "Getting help",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-11-28T02:02:14.628278+00:00",
+      "permalink": "https://www.instagram.com/reel/DgRInkWh-Fu/",
+      "reach": 149,
+      "views": 173,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 61.7,
+      "score": 2.32,
+      "judged": false,
+      "hook": "send this to someone who's been quiet during finals"
+    },
+    {
+      "id": "r01",
+      "format": "typing_reel",
+      "hook_pattern": "text_to_send_when",
+      "cluster": "Loneliness & friendship",
+      "kind": "regular",
+      "pair": "P1",
+      "published_at": "2026-11-28T00:10:46.507226+00:00",
+      "permalink": "https://www.instagram.com/reel/DgQ74CAgaew/",
+      "reach": 109,
+      "views": 144,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 47.2,
+      "score": 0.0,
+      "judged": false,
+      "hook": "the text to send when a friend's gone quiet"
     },
     {
       "id": "r05",
@@ -51,11 +145,126 @@
       "follows": null,
       "skip_rate": 63.9,
       "score": 0.0,
-      "judged": false,
+      "judged": true,
       "hook": "the text to send your parents before you come home for break"
+    },
+    {
+      "id": "c04",
+      "format": "mail_carousel",
+      "hook_pattern": "exact_words",
+      "cluster": "School stress & procrastination",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-11-27T00:01:05.728252+00:00",
+      "permalink": "https://www.instagram.com/p/DgOV_Z_jYU4/",
+      "reach": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "skip_rate": null,
+      "score": 0.0,
+      "judged": true,
+      "hook": "the exact email to send a professor when you're drowning"
     }
   ],
-  "bottom_window": [],
+  "bottom_window": [
+    {
+      "id": "r05",
+      "format": "typing_reel",
+      "hook_pattern": "text_to_send_when",
+      "cluster": "Home & family",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-11-27T01:52:18.587039+00:00",
+      "permalink": "https://www.instagram.com/reel/DgOiryrSkgs/",
+      "reach": 119,
+      "views": 150,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 63.9,
+      "score": 0.0,
+      "judged": true,
+      "hook": "the text to send your parents before you come home for break"
+    },
+    {
+      "id": "c04",
+      "format": "mail_carousel",
+      "hook_pattern": "exact_words",
+      "cluster": "School stress & procrastination",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-11-27T00:01:05.728252+00:00",
+      "permalink": "https://www.instagram.com/p/DgOV_Z_jYU4/",
+      "reach": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "skip_rate": null,
+      "score": 0.0,
+      "judged": true,
+      "hook": "the exact email to send a professor when you're drowning"
+    },
+    {
+      "id": "c06",
+      "format": "copy_carousel",
+      "hook_pattern": "how_to",
+      "cluster": "Money",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-11-26T20:34:53.866783+00:00",
+      "permalink": "https://www.instagram.com/p/DgN-aMxlaGN/",
+      "reach": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "skip_rate": null,
+      "score": 0.0,
+      "judged": true,
+      "hook": "how to ask a friend to pay you back without it being weird"
+    },
+    {
+      "id": "n04",
+      "format": "notes_carousel",
+      "hook_pattern": "list",
+      "cluster": "Loneliness & friendship",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-11-27T03:33:33.183548+00:00",
+      "permalink": "https://www.instagram.com/p/DgOuTiVm6GU/",
+      "reach": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "skip_rate": null,
+      "score": 0.0,
+      "judged": true,
+      "hook": "questions to ask a new friend that aren't 'what's your major'"
+    },
+    {
+      "id": "c11",
+      "format": "copy_carousel",
+      "hook_pattern": "exact_words",
+      "cluster": "Getting help",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-11-26T18:13:53.899661+00:00",
+      "permalink": "https://www.instagram.com/p/DgNuRVRFEOZ/",
+      "reach": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "skip_rate": null,
+      "score": 0.0,
+      "judged": true,
+      "hook": "the exact message to book your first counseling appointment"
+    }
+  ],
   "tests": [
     {
       "id": "format-P1",
@@ -154,8 +363,8 @@
       "result": null
     }
   ],
-  "backlog_ready": 58,
-  "scheduled": 12,
+  "backlog_ready": 56,
+  "scheduled": 13,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [

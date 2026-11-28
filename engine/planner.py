@@ -122,10 +122,23 @@ def plan(c, days=2, seed=None):
     n_pub = c.execute("select count(*) n from posts where status='published' and kind='regular'").fetchone()["n"]
     planned = []
     today = datetime.now(TZ).date()
+    if not trials_on:  # rebalance already-planned days to the 1-non-reel rule (keep the earliest)
+        soon = (datetime.now(TZ) + timedelta(minutes=20)).isoformat()
+        extra = {}
+        for r in c.execute("select id, scheduled_at from posts where status='scheduled' and kind='regular' and scheduled_at > ? "
+                           "and format not in ('typing_reel','thread_reel') order by scheduled_at", (soon,)).fetchall():
+            d = r["scheduled_at"][:10]
+            if extra.get(d):
+                c.execute("update posts set status='ready', scheduled_at=null where id=?", (r["id"],))
+            extra[d] = True
     for dd in range(days + 1):
         day = (today + timedelta(days=dd)).isoformat()
         taken = {r["scheduled_at"] for r in c.execute("select scheduled_at from posts where scheduled_at like ?", (f"{day}%",))}
         used_pairs = {r["pair"] for r in c.execute("select pair from posts where scheduled_at like ? and pair is not null", (f"{day}%",))}
+        # cold start: Instagram shows a small account's carousels to almost no one (first 4 days: reels ~130 reach,
+        # carousels 0), so until TRIAL_MIN_FOLLOWERS at most one non-reel per day keeps saves-format testing alive
+        non_reels = c.execute("select count(*) n from posts where scheduled_at like ? and format not in ('typing_reel','thread_reel')",
+                              (f"{day}%",)).fetchone()["n"]
         jobs = [("regular", t) for t in _slot_times(day, config.regular_slots(n_pub))]
         if trials_on:
             jobs += [("trial", t) for t in _slot_times(day, config.TRIAL_SLOTS[:config.TRIALS_PER_DAY])]
@@ -138,12 +151,15 @@ def plan(c, days=2, seed=None):
             q = "select * from posts where status='ready' and scheduled_at is null"
             cands = [p for p in c.execute(q) if (kind == "regular" or p["format"] in REEL_FORMATS)
                      and not (p["pair"] and p["pair"] in used_pairs) and eligible(p, kind, day)]
+            if kind == "regular" and not trials_on and non_reels >= 1:
+                cands = [p for p in cands if p["format"] in REEL_FORMATS] or cands
             if not cands:
                 continue
             p = pick(cands, stats, rnd, config.EXPLORE_SHARE)
             c.execute("update posts set scheduled_at=?, kind=?, status='scheduled' where id=?", (iso, kind, p["id"]))
             if p["pair"]:
                 used_pairs.add(p["pair"])
+            non_reels += p["format"] not in REEL_FORMATS
             planned.append((iso, kind, p["id"]))
     c.commit()
     return planned

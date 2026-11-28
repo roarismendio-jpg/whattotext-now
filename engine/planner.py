@@ -34,9 +34,11 @@ def now():
 
 
 def score(m, fmt):
-    if not m or not m["reach"]:
+    if not m:
         return None
-    r = m["reach"]
+    r = m["reach"] or 0
+    if r == 0:
+        return 0.0  # shown to nobody: a real (bad) result, not missing data
     s = ((m["shares"] or 0) * 3 + (m["saves"] or 0) * 2 + (m["follows"] or 0) * 10 +
          (m["comments"] or 0) + (m["likes"] or 0) * 0.5) / r * 1000
     if fmt in REEL_FORMATS and m["skip_rate"] is not None:

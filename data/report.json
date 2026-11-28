@@ -15,7 +15,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 11,
+  "published_window": 12,
   "arms_all_time": {
     "typing_reel x how_to_say_no": {
       "n": 1,
@@ -217,6 +217,25 @@
   ],
   "top_window": [
     {
+      "id": "b2t01",
+      "format": "thread_reel",
+      "hook_pattern": "story_thread",
+      "cluster": "Loneliness & friendship",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-11-28T20:27:39.427698+00:00",
+      "permalink": "https://www.instagram.com/reel/DgTHH3RBOYF/",
+      "reach": 108,
+      "views": 139,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 44.3,
+      "score": 3.6,
+      "judged": false,
+      "hook": "how a friendship comes back, in 4 texts"
+    },
+    {
       "id": "r02",
       "format": "typing_reel",
       "hook_pattern": "how_to_say_no",
@@ -291,25 +310,6 @@
       "score": 0.0,
       "judged": true,
       "hook": "the text to send your parents before you come home for break"
-    },
-    {
-      "id": "c04",
-      "format": "mail_carousel",
-      "hook_pattern": "exact_words",
-      "cluster": "School stress & procrastination",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-11-27T00:01:05.728252+00:00",
-      "permalink": "https://www.instagram.com/p/DgOV_Z_jYU4/",
-      "reach": 0,
-      "views": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "judged": true,
-      "hook": "the exact email to send a professor when you're drowning"
     }
   ],
   "bottom_window": [

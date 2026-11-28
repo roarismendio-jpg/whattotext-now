@@ -15,8 +15,13 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 9,
+  "published_window": 11,
   "arms_all_time": {
+    "typing_reel x how_to_say_no": {
+      "n": 1,
+      "mean": 2.99,
+      "median": 2.99
+    },
     "typing_reel x text_to_send_when": {
       "n": 1,
       "mean": 0.0,
@@ -49,6 +54,11 @@
     }
   },
   "arms_by_cluster": {
+    "Money": {
+      "n": 3,
+      "mean": 0.9966666666666667,
+      "median": 0.0
+    },
     "Home & family": {
       "n": 1,
       "mean": 0.0,
@@ -56,11 +66,6 @@
     },
     "School stress & procrastination": {
       "n": 1,
-      "mean": 0.0,
-      "median": 0.0
-    },
-    "Money": {
-      "n": 2,
       "mean": 0.0,
       "median": 0.0
     },
@@ -76,6 +81,25 @@
     }
   },
   "winners_to_remix": [
+    {
+      "id": "r02",
+      "format": "typing_reel",
+      "hook_pattern": "how_to_say_no",
+      "cluster": "Money",
+      "kind": "regular",
+      "pair": "P2",
+      "published_at": "2026-11-27T20:37:53.676590+00:00",
+      "permalink": "https://www.instagram.com/reel/DgQjgd8NWm-/",
+      "reach": 125,
+      "views": 187,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 50.4,
+      "score": 2.99,
+      "judged": true,
+      "hook": "how to say no to the group trip you can't afford"
+    },
     {
       "id": "r05",
       "format": "typing_reel",
@@ -170,6 +194,25 @@
       "score": 0.0,
       "judged": true,
       "hook": "the exact message to book your first counseling appointment"
+    },
+    {
+      "id": "b2c02",
+      "format": "copy_carousel",
+      "hook_pattern": "how_to_say_no",
+      "cluster": "Money",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-11-27T18:16:16.156116+00:00",
+      "permalink": "https://www.instagram.com/p/DgQTUtYjZpV/",
+      "reach": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "skip_rate": null,
+      "score": 0.0,
+      "judged": true,
+      "hook": "how to tell your friends you can't do the gift exchange this year"
     }
   ],
   "top_window": [
@@ -189,7 +232,7 @@
       "follows": null,
       "skip_rate": 50.4,
       "score": 2.99,
-      "judged": false,
+      "judged": true,
       "hook": "how to say no to the group trip you can't afford"
     },
     {

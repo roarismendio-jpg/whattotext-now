@@ -145,7 +145,8 @@ def cmd_publish(dry=False):
         return
     due = c.execute("select * from posts where status='scheduled' and scheduled_at <= ? order by scheduled_at",
                     (datetime.now(planner.TZ).isoformat(),)).fetchall()
-    since = (now() - timedelta(hours=24)).isoformat()
+    # cap per calendar day in CT (a rolling 24h let yesterday's launch posts block today's slots)
+    since = datetime.now(planner.TZ).replace(hour=0, minute=0, second=0, microsecond=0).astimezone(now().tzinfo).isoformat()
     regular_24h = c.execute("select count(*) n from posts where status='published' and kind='regular' and published_at > ?",
                             (since,)).fetchone()["n"]
     late_cut = datetime.now(planner.TZ) - timedelta(hours=3)

@@ -550,8 +550,8 @@
       "result": null
     }
   ],
-  "backlog_ready": 59,
-  "scheduled": 7,
+  "backlog_ready": 56,
+  "scheduled": 9,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [

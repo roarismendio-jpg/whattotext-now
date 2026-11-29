@@ -32,6 +32,11 @@
       "mean": 0.0,
       "median": 0.0
     },
+    "number_carousel x number_first": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
+    },
     "typing_reel x send_this_to": {
       "n": 1,
       "mean": 2.32,
@@ -60,7 +65,7 @@
   },
   "arms_by_cluster": {
     "Loneliness & friendship": {
-      "n": 2,
+      "n": 3,
       "mean": 0.0,
       "median": 0.0
     },
@@ -414,6 +419,25 @@
       "hook": "the exact email to send a professor when you're drowning"
     },
     {
+      "id": "x01",
+      "format": "number_carousel",
+      "hook_pattern": "number_first",
+      "cluster": "Loneliness & friendship",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-11-28T18:15:50.276886+00:00",
+      "permalink": "https://www.instagram.com/p/DgS4Fb7jtwl/",
+      "reach": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "skip_rate": null,
+      "score": 0.0,
+      "judged": true,
+      "hook": "70% of 18\u201334 year olds wish someone would check in on them"
+    },
+    {
       "id": "c06",
       "format": "copy_carousel",
       "hook_pattern": "how_to",
@@ -431,25 +455,6 @@
       "score": 0.0,
       "judged": true,
       "hook": "how to ask a friend to pay you back without it being weird"
-    },
-    {
-      "id": "n04",
-      "format": "notes_carousel",
-      "hook_pattern": "list",
-      "cluster": "Loneliness & friendship",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-11-27T03:33:33.183548+00:00",
-      "permalink": "https://www.instagram.com/p/DgOuTiVm6GU/",
-      "reach": 0,
-      "views": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "judged": true,
-      "hook": "questions to ask a new friend that aren't 'what's your major'"
     }
   ],
   "tests": [

@@ -15,7 +15,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 13,
+  "published_window": 14,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 2,
@@ -551,7 +551,7 @@
     }
   ],
   "backlog_ready": 56,
-  "scheduled": 9,
+  "scheduled": 8,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [

@@ -32,6 +32,11 @@
       "mean": 0.0,
       "median": 0.0
     },
+    "notes_carousel x exact_words": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
+    },
     "number_carousel x number_first": {
       "n": 1,
       "mean": 0.0,
@@ -90,9 +95,9 @@
       "median": 0.0
     },
     "Getting help": {
-      "n": 2,
-      "mean": 1.16,
-      "median": 1.16
+      "n": 3,
+      "mean": 0.7733333333333333,
+      "median": 0.0
     }
   },
   "winners_to_remix": [
@@ -462,6 +467,25 @@
       "hook": "the exact email to send a professor when you're drowning"
     },
     {
+      "id": "n01",
+      "format": "notes_carousel",
+      "hook_pattern": "exact_words",
+      "cluster": "Getting help",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-11-28T23:41:03.134819+00:00",
+      "permalink": "https://www.instagram.com/p/DgTdTZglYFw/",
+      "reach": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "skip_rate": null,
+      "score": 0.0,
+      "judged": true,
+      "hook": "what to actually say in your first therapy session"
+    },
+    {
       "id": "x01",
       "format": "number_carousel",
       "hook_pattern": "number_first",
@@ -479,25 +503,6 @@
       "score": 0.0,
       "judged": true,
       "hook": "70% of 18\u201334 year olds wish someone would check in on them"
-    },
-    {
-      "id": "c06",
-      "format": "copy_carousel",
-      "hook_pattern": "how_to",
-      "cluster": "Money",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-11-26T20:34:53.866783+00:00",
-      "permalink": "https://www.instagram.com/p/DgN-aMxlaGN/",
-      "reach": 0,
-      "views": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "judged": true,
-      "hook": "how to ask a friend to pay you back without it being weird"
     }
   ],
   "tests": [
@@ -635,7 +640,7 @@
     }
   ],
   "backlog_ready": 82,
-  "scheduled": 8,
+  "scheduled": 7,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [

@@ -130,6 +130,19 @@ METRICS = ["reach", "views", "likes", "comments", "shares", "saved", "follows", 
 
 
 def insights(media_id):
+    out = _insights(media_id)
+    if out.get("likes") is None or out.get("comments") is None:  # some tokens don't return these as insights
+        try:
+            f = get(media_id, {"fields": "like_count,comments_count"})
+            out.setdefault("likes", None)
+            out["likes"] = out["likes"] if out["likes"] is not None else f.get("like_count")
+            out["comments"] = out.get("comments") if out.get("comments") is not None else f.get("comments_count")
+        except IGError:
+            pass
+    return out
+
+
+def _insights(media_id):
     def parse(j):
         out = {}
         for d in j.get("data", []):

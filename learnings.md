@@ -1,5 +1,13 @@
 # learnings (newest first)
 
+## week of 2026-11-29 (batch03)
+- 2026-11-29: 14 posts published in ~3.5 days, followers still 0. Reels (n=6) reached 108–149 (median ~118); every feed post judged so far (copy/notes/mail/number carousels, n=6) reached 0. At 0 followers, feed formats get no distribution (or carousel insights are broken; worth one manual check in the app). Decision: batch03 is 100% reels (20 typing, 6 thread). Non-reel backlog (~30) already covers the planner's 1-per-day cap.
+- 2026-11-29: shares 0 and saves 0 on all 14 posts. Every score comes from likes alone, so arm means are noise. No arm has n≥3, so no conclusions about arms yet.
+- 2026-11-29: skip rate across reels (n=6) ran 40.5–63.9%. The lowest two had a conflict or story opener (roommate apology 40.5%, thread reel 44.3%). The highest two were logistics or "send this to" openers (parents before break 63.9%, quiet during finals 61.7%). This is directional only, with n=1 per pattern. The opening and theme tests now run in regular slots to get real data.
+- 2026-11-29: winners_to_remix is meaningless right now. The 21-day median score and reach are both 0, so the "≥2× median" rule flags almost everything (11 of 14). Remixed only the real top 3 (r07 roommate apology, b2t01 thread, r02 group trip). Needs a fix in planner.flag_winners (ignore 0-reach posts in the median).
+- 2026-11-29: the 4 trial-only tests from batch02 (deletion, opening, theme, hook; 8 posts) can't run until 200 followers. batch03 moves opening and theme into regular slots and adds a format test (typing vs thread, same message).
+- 2026-11-29: pivot check: 0 followers vs the 500-by-Dec-14 milestone. This is the first week behind, so the 2-week rule isn't triggered yet. We're acting early anyway: reel-only batch, more thread reels, new clusters (night, post-grad, low mood, feeling behind). If we're still under ~100 by Dec 6, add a new reel format family next week.
+
 ## open tests from batch01 (pre-registered)
 - format-P1 / P2 / P3: the same situation as a typing reel vs a copy carousel. Hypothesis: carousels win on saves and follows, reels win on reach. Decide at 48h with ≥500 reach each.
 - hook pattern: `text_to_send_when` vs `how_to` across the batch (bandit arms). Hypothesis: "the text to send when…" earns more sends because it names the recipient.

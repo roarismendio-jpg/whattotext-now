@@ -1,0 +1,1286 @@
+[
+ {
+  "id": "b3t01",
+  "format": "thread_reel",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "story_thread",
+  "hook": "how a roommate fight ends, in 5 texts",
+  "contact": "maya",
+  "context": [
+   {
+    "from": "them",
+    "text": "can you please actually do your dishes this time",
+    "stamp": "Today 6:14 PM"
+   },
+   {
+    "from": "me",
+    "text": "wow ok. maybe stop leaving your stuff everywhere first"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 10:52 PM"
+   },
+   {
+    "t": "about earlier, you started it"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 29
+   },
+   {
+    "t": "hey. i was rude earlier and you were right about the dishes."
+   },
+   {
+    "p": 0.5
+   },
+   {
+    "t": " i'm sorry. doing them now"
+   },
+   {
+    "p": 0.5
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "thank you. i was kind of snippy too"
+   },
+   {
+    "them": "finals are making us both feral"
+   },
+   {
+    "t": "truce? i'll get us boba tomorrow"
+   },
+   {
+    "p": 0.4
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "truce"
+   }
+  ],
+  "caption": "own the specific thing and skip the 'but you also'. that's the whole apology.\n\nsend this to your roommate (they'll know why).\n\n#roommates #collegelife #friendship"
+ },
+ {
+  "id": "b3t02",
+  "format": "thread_reel",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "story_thread",
+  "hook": "how a dead group chat comes back to life",
+  "contact": "the 4 of us",
+  "not_after": "2026-12-19",
+  "context": [
+   {
+    "from": "them",
+    "text": "lmaooo",
+    "stamp": "Oct 9",
+    "name": "jordan"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 4:31 PM"
+   },
+   {
+    "t": "does anyone still check this"
+   },
+   {
+    "p": 0.9
+   },
+   {
+    "d": 28
+   },
+   {
+    "t": "ok who's home dec 20-23. i'm hosting a terrible movie night, attendance mandatory"
+   },
+   {
+    "p": 0.5
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "WAIT yes"
+   },
+   {
+    "them": "i'm in. bringing the worst movie i can find"
+   },
+   {
+    "them": "i missed this chat so much"
+   },
+   {
+    "t": "the 21st then. my parents' basement, 7pm"
+   },
+   {
+    "p": 0.4
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "group chats don't die. they wait for someone to name a date.\n\nsend this to the group chat whose last message was in october.\n\n#friendship #winterbreak #20s"
+ },
+ {
+  "id": "b3t03",
+  "format": "thread_reel",
+  "cluster": "School stress & procrastination",
+  "hook_pattern": "story_thread",
+  "hook": "how one text got me a finals study partner",
+  "contact": "sam (orgo)",
+  "not_after": "2026-12-15",
+  "context": [
+   {
+    "from": "them",
+    "text": "do you have the pset 6 answers?",
+    "stamp": "Oct 28"
+   },
+   {
+    "from": "me",
+    "text": "no sorry, still stuck on q3"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 2:17 PM"
+   },
+   {
+    "t": "hey idk if this is weird but"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 28
+   },
+   {
+    "t": "want to study for the orgo final together? library 3rd floor, thursday at 4"
+   },
+   {
+    "p": 0.5
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "ok thank god. i've been studying alone and losing it"
+   },
+   {
+    "them": "thursday works"
+   },
+   {
+    "t": "bringing flashcards and way too many snacks"
+   },
+   {
+    "p": 0.4
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "half your class is studying alone and wishing someone would ask. be the one who asks.\n\nsend this to someone in your hardest class.\n\n#finals #collegelife #studytips"
+ },
+ {
+  "id": "b3t04",
+  "format": "thread_reel",
+  "cluster": "Home & family",
+  "hook_pattern": "story_thread",
+  "hook": "telling my mom the truth about this semester, in 4 texts",
+  "contact": "mom",
+  "not_after": "2026-12-20",
+  "context": [
+   {
+    "from": "them",
+    "text": "how are classes going sweetie?",
+    "stamp": "Nov 18"
+   },
+   {
+    "from": "me",
+    "text": "good!! busy"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 9:40 PM"
+   },
+   {
+    "t": "everything's great just"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 23
+   },
+   {
+    "t": "mom, classes haven't been good this semester. i'm probably failing stats."
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " i wanted to tell you before i'm home, not at dinner"
+   },
+   {
+    "p": 0.5
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "thank you for telling me"
+   },
+   {
+    "them": "we'll figure it out together. proud of you for saying it"
+   },
+   {
+    "t": "that helps a lot. love you"
+   },
+   {
+    "p": 0.4
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "hard news doesn't get easier at the dinner table. a text first gives everyone time to land.\n\nsave this for the week before you go home.\n\n#family #collegelife #winterbreak"
+ },
+ {
+  "id": "b3t05",
+  "format": "thread_reel",
+  "cluster": "Post-grad & new city",
+  "hook_pattern": "story_thread",
+  "hook": "how a friendship survives one of you moving away",
+  "contact": "ellie",
+  "context": [
+   {
+    "from": "them",
+    "text": "landed. it's so weird here",
+    "stamp": "Aug 24"
+   },
+   {
+    "from": "me",
+    "text": "call me when you're settled!"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 7:05 PM"
+   },
+   {
+    "t": "sorry i've been so bad at"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 25
+   },
+   {
+    "t": "proposal: first sunday of every month, 7pm, we call. no rescheduling unless someone's on fire"
+   },
+   {
+    "p": 0.5
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "deal. putting it in my calendar right now"
+   },
+   {
+    "them": "i was scared we'd drift"
+   },
+   {
+    "t": "same. that's why it's a rule now"
+   },
+   {
+    "p": 0.4
+   },
+   {
+    "send": true
+   },
+   {
+    "stamp": "Sunday 7:00 PM"
+   },
+   {
+    "them": "it's 7. pick up"
+   }
+  ],
+  "caption": "'let's stay in touch' isn't a plan. a standing call is.\n\nsend this to the friend who moved away.\n\n#friendship #postgrad #20s"
+ },
+ {
+  "id": "b3r01",
+  "format": "typing_reel",
+  "cluster": "School stress & procrastination",
+  "hook_pattern": "how_to_say_no",
+  "hook": "how to say no to the party the night before your final",
+  "contact": "dani",
+  "not_after": "2026-12-17",
+  "context": [
+   {
+    "from": "them",
+    "text": "party at marco's tomorrow, you're coming right",
+    "stamp": "Today 5:26 PM"
+   }
+  ],
+  "script": [
+   {
+    "t": "ugh i guess i could come for like"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 33
+   },
+   {
+    "t": "i can't tomorrow, my chem final is at 8am and i need to sleep."
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " celebrate with me friday instead?"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "a no with a 'friday instead' is basically a yes. friends hear the second half.\n\nsend this to whoever's planning the night-before party.\n\n#finals #collegelife #friendship"
+ },
+ {
+  "id": "b3r02",
+  "format": "typing_reel",
+  "cluster": "Home & family",
+  "hook_pattern": "how_to_say_no",
+  "hook": "how to say no when your parents want you home a week early",
+  "contact": "dad",
+  "not_after": "2026-12-12",
+  "context": [
+   {
+    "from": "them",
+    "text": "mom and i were thinking you come home the 12th instead. we'll book the flight",
+    "stamp": "Today 1:03 PM"
+   }
+  ],
+  "script": [
+   {
+    "t": "i mean i guess i could just"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 27
+   },
+   {
+    "t": "i love that you want me home. i can't leave before the 18th though, my last final is the 17th."
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " can we make the 18th really count?"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "start with the part that's true (you want to see them too), then the fact. nobody argues with a final exam.\n\nsave this for the 'come home early' text.\n\n#family #winterbreak #collegelife"
+ },
+ {
+  "id": "b3r03",
+  "format": "typing_reel",
+  "cluster": "Money",
+  "hook_pattern": "how_to_say_no",
+  "hook": "how to say no to splitting the airbnb you never agreed to",
+  "contact": "the trip chat",
+  "remix_of": "r02",
+  "context": [
+   {
+    "from": "them",
+    "text": "booked!! $214 each, venmo me by friday",
+    "stamp": "Today 3:47 PM",
+    "name": "marcus"
+   }
+  ],
+  "script": [
+   {
+    "t": "um sure ill send it"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 19
+   },
+   {
+    "t": "hey, i never said yes to this one and $214 isn't in my budget right now."
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " have the best time and send me pics"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "staying quiet is how you end up paying for a trip you never chose. say it before the venmo request.\n\nsend this to the trip chat before friday.\n\n#moneytips #friendship #collegelife"
+ },
+ {
+  "id": "b3r04",
+  "format": "typing_reel",
+  "cluster": "Money",
+  "hook_pattern": "how_to_say_no",
+  "hook": "how to say no when a friend asks to borrow money again",
+  "contact": "theo",
+  "context": [
+   {
+    "from": "them",
+    "text": "hey could you spot me $60 till next week? i'll pay you back for real this time",
+    "stamp": "Today 11:20 AM"
+   }
+  ],
+  "script": [
+   {
+    "t": "you literally still owe me"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 26
+   },
+   {
+    "t": "i can't lend money right now, i'm trying to keep my own stuff on track."
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " happy to help you figure out a plan though"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "you can care about someone and still not be their bank. 'i can't right now' is a full answer.\n\nsave this for the next 'can you spot me'.\n\n#moneytips #friendship #20s"
+ },
+ {
+  "id": "b3r05",
+  "format": "typing_reel",
+  "cluster": "School stress & procrastination",
+  "hook_pattern": "how_to_say_no",
+  "hook": "how to say no to doing the whole group project yourself",
+  "contact": "group 6 (bio 201)",
+  "not_after": "2026-12-16",
+  "context": [
+   {
+    "from": "them",
+    "text": "can someone just do the slides? i'm slammed this week",
+    "stamp": "Today 8:12 PM",
+    "name": "kyle"
+   }
+  ],
+  "script": [
+   {
+    "t": "fine i'll do it"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 15
+   },
+   {
+    "t": "i did the outline and the research, so i'm sitting out slides."
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " kyle, can you take slides 1-4 and priya 5-8 by sunday?"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "in a group chat, 'someone' means you. naming who does what by when is the only thing that works.\n\nsend this to your group project chat.\n\n#collegelife #finals #studytips"
+ },
+ {
+  "id": "b3r06",
+  "format": "typing_reel",
+  "cluster": "Home & family",
+  "hook_pattern": "text_to_send_when",
+  "hook": "the apology text after you snapped at your mom on the phone",
+  "contact": "mom",
+  "remix_of": "r07",
+  "context": [
+   {
+    "from": "them",
+    "text": "you didn't have to hang up on me",
+    "stamp": "Today 6:58 PM"
+   }
+  ],
+  "script": [
+   {
+    "t": "you were being kind of"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 22
+   },
+   {
+    "t": "you're right, i'm sorry. i was stressed about finals and took it out on you."
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " can i call you back tonight and start over?"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "name what you did, name why, and don't let the why turn into an excuse. then ask for a do-over.\n\nsend this before she tells your dad.\n\n#family #finals #collegelife"
+ },
+ {
+  "id": "b3r07",
+  "format": "typing_reel",
+  "cluster": "Money",
+  "hook_pattern": "dont_send",
+  "hook": "don't say 'maybe' to the trip you can't afford",
+  "contact": "ski trip",
+  "remix_of": "r02",
+  "not_after": "2026-12-20",
+  "context": [
+   {
+    "from": "them",
+    "text": "cabin deposit is due monday, who's in??",
+    "stamp": "Today 2:09 PM",
+    "name": "ava"
+   }
+  ],
+  "script": [
+   {
+    "t": "maybe! let me check"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 19
+   },
+   {
+    "t": "i'm out for this one, it's not in my budget this year."
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " but i'm 100% coming to the send-off dinner"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "'maybe' holds a spot that someone else ends up paying for. a clear no is kinder.\n\nsend this to the trip planner before the deposit's due.\n\n#moneytips #friendship #20s"
+ },
+ {
+  "id": "b3x-fmt-a",
+  "format": "typing_reel",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "text_to_send_when",
+  "hook": "the text for the friend who stopped showing up to things",
+  "contact": "jaylen",
+  "test": {
+   "id": "b3-format",
+   "variable": "format (typing_reel vs thread_reel, same situation, hook and message)",
+   "hypothesis": "adding their reply (thread_reel) lowers skip rate and raises sends vs the same message alone, because viewers stay to see if it worked"
+  },
+  "context": [
+   {
+    "from": "me",
+    "text": "we missed you at trivia!",
+    "stamp": "Nov 6"
+   },
+   {
+    "from": "me",
+    "text": "you coming thursday?",
+    "stamp": "Nov 20"
+   }
+  ],
+  "script": [
+   {
+    "t": "did i do something or"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 21
+   },
+   {
+    "t": "hey, haven't seen you in a while and i miss you."
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " no pressure to come to stuff. want to grab food, just us, this week?"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "when someone pulls back, a group invite is easy to ignore. a 1:1 one isn't.\n\nsend this to the friend you haven't seen in a while.\n\n#friendship #collegelife #20s"
+ },
+ {
+  "id": "b3x-fmt-b",
+  "format": "thread_reel",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "text_to_send_when",
+  "hook": "the text for the friend who stopped showing up to things",
+  "contact": "jaylen",
+  "test": {
+   "id": "b3-format",
+   "variable": "format (typing_reel vs thread_reel, same situation, hook and message)",
+   "hypothesis": "adding their reply (thread_reel) lowers skip rate and raises sends vs the same message alone, because viewers stay to see if it worked"
+  },
+  "context": [
+   {
+    "from": "me",
+    "text": "we missed you at trivia!",
+    "stamp": "Nov 6"
+   },
+   {
+    "from": "me",
+    "text": "you coming thursday?",
+    "stamp": "Nov 20"
+   }
+  ],
+  "not_before": "2026-12-04",
+  "script": [
+   {
+    "stamp": "Today 6:22 PM"
+   },
+   {
+    "t": "did i do something or"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 21
+   },
+   {
+    "t": "hey, haven't seen you in a while and i miss you."
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " no pressure to come to stuff. want to grab food, just us, this week?"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "i'm sorry, it's been a rough month"
+   },
+   {
+    "them": "food sounds really good actually"
+   },
+   {
+    "t": "wednesday? i'll come to you"
+   },
+   {
+    "p": 0.4
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "when someone pulls back, a group invite is easy to ignore. a 1:1 one isn't.\n\nsend this to the friend you haven't seen in a while.\n\n#friendship #collegelife #20s"
+ },
+ {
+  "id": "b3x-open-a",
+  "format": "typing_reel",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "text_to_send_when",
+  "hook": "what to text when you can't make their birthday",
+  "contact": "nora",
+  "test": {
+   "id": "b3-opening",
+   "variable": "opening (1.6s hook hold vs start_mid with the draft already typed)",
+   "hypothesis": "on regular (non-follower) reach, opening mid-hesitation cuts 3-second skip rate vs holding on the hook; our skip rates sit at 40-64%"
+  },
+  "context": [
+   {
+    "from": "them",
+    "text": "bday dinner saturday 8pm, you better be there",
+    "stamp": "Today 12:44 PM"
+   }
+  ],
+  "script": [
+   {
+    "t": "omg i'm so sorry i can't i have"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 31
+   },
+   {
+    "t": "i can't make saturday and i'm really bummed."
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " can i take you to birthday breakfast sunday? my treat"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "the over-apology makes it about you. the replacement plan makes it about them.\n\nsend this to the friend whose birthday you'll miss.\n\n#friendship #20s #collegelife"
+ },
+ {
+  "id": "b3x-open-b",
+  "start_mid": true,
+  "not_before": "2026-12-05",
+  "format": "typing_reel",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "text_to_send_when",
+  "hook": "what to text when you can't make their birthday",
+  "contact": "nora",
+  "test": {
+   "id": "b3-opening",
+   "variable": "opening (1.6s hook hold vs start_mid with the draft already typed)",
+   "hypothesis": "on regular (non-follower) reach, opening mid-hesitation cuts 3-second skip rate vs holding on the hook; our skip rates sit at 40-64%"
+  },
+  "context": [
+   {
+    "from": "them",
+    "text": "bday dinner saturday 8pm, you better be there",
+    "stamp": "Today 12:44 PM"
+   }
+  ],
+  "script": [
+   {
+    "t": "omg i'm so sorry i can't i have"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 31
+   },
+   {
+    "t": "i can't make saturday and i'm really bummed."
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " can i take you to birthday breakfast sunday? my treat"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "the over-apology makes it about you. the replacement plan makes it about them.\n\nsend this to the friend whose birthday you'll miss.\n\n#friendship #20s #collegelife"
+ },
+ {
+  "id": "b3x-theme-a",
+  "format": "typing_reel",
+  "cluster": "Sleep & night thoughts",
+  "hook_pattern": "text_to_send_when",
+  "hook": "the text to send at 3am the night before a final",
+  "contact": "priya",
+  "test": {
+   "id": "b3-theme",
+   "variable": "theme (light vs dark) on a night topic",
+   "hypothesis": "dark mode matches the 3am moment and lowers skip rate vs light mode on regular reach (the trial-only version of this test can't run before 200 followers)"
+  },
+  "not_after": "2026-12-17",
+  "context": [
+   {
+    "from": "them",
+    "text": "why are you still online",
+    "stamp": "Today 2:51 AM"
+   }
+  ],
+  "script": [
+   {
+    "t": "i'm so screwed i'm going to"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 27
+   },
+   {
+    "t": "ok i'm stopping. i know enough, and 4 hours of sleep beats 0."
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " text me 'go to bed' if you see me online"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "sleep the night before isn't lost study time. it's when the studying actually sticks.\n\nsend this to your 3am study buddy.\n\n#finals #studytips #collegelife"
+ },
+ {
+  "id": "b3x-theme-b",
+  "theme": "dark",
+  "not_before": "2026-12-03",
+  "format": "typing_reel",
+  "cluster": "Sleep & night thoughts",
+  "hook_pattern": "text_to_send_when",
+  "hook": "the text to send at 3am the night before a final",
+  "contact": "priya",
+  "test": {
+   "id": "b3-theme",
+   "variable": "theme (light vs dark) on a night topic",
+   "hypothesis": "dark mode matches the 3am moment and lowers skip rate vs light mode on regular reach (the trial-only version of this test can't run before 200 followers)"
+  },
+  "not_after": "2026-12-17",
+  "context": [
+   {
+    "from": "them",
+    "text": "why are you still online",
+    "stamp": "Today 2:51 AM"
+   }
+  ],
+  "script": [
+   {
+    "t": "i'm so screwed i'm going to"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 27
+   },
+   {
+    "t": "ok i'm stopping. i know enough, and 4 hours of sleep beats 0."
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " text me 'go to bed' if you see me online"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "sleep the night before isn't lost study time. it's when the studying actually sticks.\n\nsend this to your 3am study buddy.\n\n#finals #studytips #collegelife"
+ },
+ {
+  "id": "b3r08",
+  "format": "typing_reel",
+  "cluster": "Future & feeling behind",
+  "hook_pattern": "identity",
+  "hook": "for the one who moved back home and feels behind",
+  "contact": "kenji",
+  "context": [
+   {
+    "from": "me",
+    "text": "congrats on the new apartment!! so happy for you",
+    "stamp": "Oct 30"
+   },
+   {
+    "from": "them",
+    "text": "thank youuu",
+    "stamp": "Oct 30"
+   }
+  ],
+  "script": [
+   {
+    "t": "lol everyone's doing amazing and i'm"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 36
+   },
+   {
+    "t": "real talk, being back in my childhood bedroom is getting to me."
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " can we get on a call this week? i need a normal conversation"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "the people posting job news aren't keeping score. most of them would love to hear from you.\n\nsend this to whoever's in the 'back home' chapter with you.\n\n#postgrad #20s #friendship"
+ },
+ {
+  "id": "b3r09",
+  "format": "typing_reel",
+  "cluster": "Post-grad & new city",
+  "hook_pattern": "pov",
+  "hook": "pov: you moved to a new city and know exactly one person",
+  "contact": "rachel (work)",
+  "context": [
+   {
+    "from": "them",
+    "text": "welcome to the team! lmk if you need anything",
+    "stamp": "Mon 9:14 AM"
+   }
+  ],
+  "script": [
+   {
+    "t": "hey so this is kind of awkward but"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 34
+   },
+   {
+    "t": "random, but i just moved here and don't know anyone yet."
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " want to get dinner this week? you pick, i'll pay"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "'lmk if you need anything' is an open door. walk through it.\n\nsave this for your first month somewhere new.\n\n#postgrad #newcity #20s"
+ },
+ {
+  "id": "b3r10",
+  "format": "typing_reel",
+  "cluster": "Sleep & night thoughts",
+  "hook_pattern": "what_to_text_back",
+  "hook": "what to text back when a friend sends 'you up?' at 2am",
+  "contact": "eli",
+  "theme": "dark",
+  "context": [
+   {
+    "from": "them",
+    "text": "you up? can't sleep. brain's being loud",
+    "stamp": "Today 2:07 AM"
+   }
+  ],
+  "script": [
+   {
+    "t": "go to sleep"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 11
+   },
+   {
+    "t": "i'm up. what's it being loud about?"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " we can talk or i can just send you dumb videos, your call"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "you don't have to fix anything at 2am. just be awake with them.\n\nif it ever sounds like more than a rough night, call or text 988 (US).\n\n#friendship #latenight #20s"
+ },
+ {
+  "id": "b3r11",
+  "format": "typing_reel",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "exact_words",
+  "hook": "the exact text when you haven't left your room in 2 days",
+  "contact": "sofia",
+  "context": [
+   {
+    "from": "them",
+    "text": "haven't seen you around, you good?",
+    "stamp": "Yesterday 4:22 PM"
+   }
+  ],
+  "script": [
+   {
+    "t": "yeah all good just busy"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 23
+   },
+   {
+    "t": "not really. i haven't left my room in two days."
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " can you come get me for food? i need a reason to put shoes on"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "asking for one tiny, specific thing is easier than explaining everything.\n\nif it's been weeks, your counseling center or 988 (call or text, US) can help.\n\n#collegelife #20s #friendship"
+ },
+ {
+  "id": "b3r12",
+  "format": "typing_reel",
+  "cluster": "Social anxiety (class & social)",
+  "hook_pattern": "text_to_send_when",
+  "hook": "the text to send before a party where you only know the host",
+  "contact": "marisol",
+  "context": [
+   {
+    "from": "them",
+    "text": "you're still coming tonight right?",
+    "stamp": "Today 6:40 PM"
+   }
+  ],
+  "script": [
+   {
+    "t": "actually i might not feel"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 25
+   },
+   {
+    "t": "still coming. fair warning, i'm sticking to you for the first 20 min"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " until i find someone to talk to"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "telling the host the plan takes the pressure off both of you. most hosts love a sidekick.\n\nsend this to whoever invited you.\n\n#collegelife #20s #friendship"
+ },
+ {
+  "id": "b3r13",
+  "format": "typing_reel",
+  "cluster": "Getting help",
+  "hook_pattern": "how_to",
+  "hook": "how to ask your RA for help without making it a whole thing",
+  "contact": "lena (RA)",
+  "not_after": "2026-12-18",
+  "context": [
+   {
+    "from": "them",
+    "text": "floor meeting moved to wed 9pm!",
+    "stamp": "Nov 17"
+   }
+  ],
+  "script": [
+   {
+    "t": "sorry to bother you but"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 23
+   },
+   {
+    "t": "hey, do you have 10 min this week?"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " things have been rough and i don't really know where to start."
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "RAs are trained to point you to the right help, and they'd rather hear early. the text doesn't have to explain everything.\n\nyour counseling center is another first step, and 988 is there 24/7 (call or text, US).\n\n#collegelife #dormlife #20s"
+ },
+ {
+  "id": "b3r14",
+  "format": "typing_reel",
+  "cluster": "Home & family",
+  "hook_pattern": "send_this_to",
+  "hook": "send this to your sibling before you're both home for break",
+  "contact": "rosa",
+  "not_before": "2026-12-05",
+  "not_after": "2026-12-22",
+  "context": [
+   {
+    "from": "them",
+    "text": "mom already made a schedule for us",
+    "stamp": "Today 3:15 PM"
+   },
+   {
+    "from": "them",
+    "text": "there are TIME SLOTS"
+   }
+  ],
+  "script": [
+   {
+    "t": "we need to talk about"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 21
+   },
+   {
+    "t": "ok pact: if dinner gets tense, one of us says 'did you feed the dog' and we both go walk him."
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " deal?"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "every family dinner goes better with an exit plan and an ally.\n\nsend this to your sibling.\n\n#family #winterbreak #siblings"
+ },
+ {
+  "id": "b3r15",
+  "format": "typing_reel",
+  "cluster": "Future & feeling behind",
+  "hook_pattern": "what_to_text_back",
+  "hook": "what to text back when your friend gets the job you wanted",
+  "contact": "ava",
+  "context": [
+   {
+    "from": "them",
+    "text": "I GOT IT. starting in june",
+    "stamp": "Today 10:31 AM"
+   }
+  ],
+  "script": [
+   {
+    "t": "congrats i guess i didn't"
+   },
+   {
+    "p": 1.0
+   },
+   {
+    "d": 25
+   },
+   {
+    "t": "that's huge, congrats. i'm a little jealous and a lot proud of you."
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "t": " celebration dinner on me this weekend?"
+   },
+   {
+    "p": 0.6
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "you can be happy for them and bummed for you at the same time. saying the jealous part lightly keeps it from getting weird.\n\nsend this to the friend who keeps winning.\n\n#postgrad #friendship #20s"
+ }
+]

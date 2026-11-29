@@ -17,15 +17,15 @@
   "phase": "pre-200 (regular only)",
   "published_window": 12,
   "arms_all_time": {
+    "typing_reel x text_to_send_when": {
+      "n": 2,
+      "mean": 0.0,
+      "median": 0.0
+    },
     "typing_reel x how_to_say_no": {
       "n": 1,
       "mean": 2.99,
       "median": 2.99
-    },
-    "typing_reel x text_to_send_when": {
-      "n": 1,
-      "mean": 0.0,
-      "median": 0.0
     },
     "mail_carousel x exact_words": {
       "n": 1,
@@ -54,6 +54,11 @@
     }
   },
   "arms_by_cluster": {
+    "Loneliness & friendship": {
+      "n": 2,
+      "mean": 0.0,
+      "median": 0.0
+    },
     "Money": {
       "n": 3,
       "mean": 0.9966666666666667,
@@ -65,11 +70,6 @@
       "median": 0.0
     },
     "School stress & procrastination": {
-      "n": 1,
-      "mean": 0.0,
-      "median": 0.0
-    },
-    "Loneliness & friendship": {
       "n": 1,
       "mean": 0.0,
       "median": 0.0
@@ -289,7 +289,7 @@
       "follows": null,
       "skip_rate": 47.2,
       "score": 0.0,
-      "judged": false,
+      "judged": true,
       "hook": "the text to send when a friend's gone quiet"
     },
     {
@@ -313,6 +313,25 @@
     }
   ],
   "bottom_window": [
+    {
+      "id": "r01",
+      "format": "typing_reel",
+      "hook_pattern": "text_to_send_when",
+      "cluster": "Loneliness & friendship",
+      "kind": "regular",
+      "pair": "P1",
+      "published_at": "2026-11-28T00:10:46.507226+00:00",
+      "permalink": "https://www.instagram.com/reel/DgQ74CAgaew/",
+      "reach": 109,
+      "views": 144,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 47.2,
+      "score": 0.0,
+      "judged": true,
+      "hook": "the text to send when a friend's gone quiet"
+    },
     {
       "id": "r05",
       "format": "typing_reel",
@@ -388,25 +407,6 @@
       "score": 0.0,
       "judged": true,
       "hook": "questions to ask a new friend that aren't 'what's your major'"
-    },
-    {
-      "id": "c11",
-      "format": "copy_carousel",
-      "hook_pattern": "exact_words",
-      "cluster": "Getting help",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-11-26T18:13:53.899661+00:00",
-      "permalink": "https://www.instagram.com/p/DgNuRVRFEOZ/",
-      "reach": 0,
-      "views": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "judged": true,
-      "hook": "the exact message to book your first counseling appointment"
     }
   ],
   "tests": [

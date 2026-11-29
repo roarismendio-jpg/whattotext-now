@@ -15,7 +15,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 12,
+  "published_window": 13,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 2,
@@ -279,6 +279,25 @@
       "hook": "how a friendship comes back, in 4 texts"
     },
     {
+      "id": "r07",
+      "format": "typing_reel",
+      "hook_pattern": "text_to_send_when",
+      "cluster": "Loneliness & friendship",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-11-29T06:09:22.883016+00:00",
+      "permalink": "https://www.instagram.com/reel/DgUJsItymMb/",
+      "reach": 116,
+      "views": 148,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 40.0,
+      "score": 3.45,
+      "judged": false,
+      "hook": "the apology text after you snapped at your roommate"
+    },
+    {
       "id": "r02",
       "format": "typing_reel",
       "hook_pattern": "how_to_say_no",
@@ -334,25 +353,6 @@
       "score": 0.0,
       "judged": true,
       "hook": "the text to send when a friend's gone quiet"
-    },
-    {
-      "id": "r05",
-      "format": "typing_reel",
-      "hook_pattern": "text_to_send_when",
-      "cluster": "Home & family",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-11-27T01:52:18.587039+00:00",
-      "permalink": "https://www.instagram.com/reel/DgOiryrSkgs/",
-      "reach": 119,
-      "views": 150,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 63.9,
-      "score": 0.0,
-      "judged": true,
-      "hook": "the text to send your parents before you come home for break"
     }
   ],
   "bottom_window": [

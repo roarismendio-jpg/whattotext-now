@@ -173,6 +173,25 @@
       "hook": "the exact email to send a professor when you're drowning"
     },
     {
+      "id": "x01",
+      "format": "number_carousel",
+      "hook_pattern": "number_first",
+      "cluster": "Loneliness & friendship",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-11-28T18:15:50.276886+00:00",
+      "permalink": "https://www.instagram.com/p/DgS4Fb7jtwl/",
+      "reach": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "skip_rate": null,
+      "score": 0.0,
+      "judged": true,
+      "hook": "70% of 18\u201334 year olds wish someone would check in on them"
+    },
+    {
       "id": "r08",
       "format": "typing_reel",
       "hook_pattern": "send_this_to",
@@ -247,6 +266,25 @@
       "score": 0.0,
       "judged": true,
       "hook": "the exact message to book your first counseling appointment"
+    },
+    {
+      "id": "b2t01",
+      "format": "thread_reel",
+      "hook_pattern": "story_thread",
+      "cluster": "Loneliness & friendship",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-11-28T20:27:39.427698+00:00",
+      "permalink": "https://www.instagram.com/reel/DgTHH3RBOYF/",
+      "reach": 108,
+      "views": 139,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 44.3,
+      "score": 3.6,
+      "judged": true,
+      "hook": "how a friendship comes back, in 4 texts"
     },
     {
       "id": "b2c02",

@@ -32,6 +32,11 @@
       "mean": 0.0,
       "median": 0.0
     },
+    "typing_reel x send_this_to": {
+      "n": 1,
+      "mean": 2.32,
+      "median": 2.32
+    },
     "copy_carousel x how_to": {
       "n": 1,
       "mean": 0.0,
@@ -75,9 +80,9 @@
       "median": 0.0
     },
     "Getting help": {
-      "n": 1,
-      "mean": 0.0,
-      "median": 0.0
+      "n": 2,
+      "mean": 1.16,
+      "median": 1.16
     }
   },
   "winners_to_remix": [
@@ -270,7 +275,7 @@
       "follows": null,
       "skip_rate": 61.7,
       "score": 2.32,
-      "judged": false,
+      "judged": true,
       "hook": "send this to someone who's been quiet during finals"
     },
     {

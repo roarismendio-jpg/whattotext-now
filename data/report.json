@@ -19,7 +19,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 15,
+  "published_window": 16,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -218,6 +218,25 @@
       "score": 0.0,
       "judged": true,
       "hook": "70% of 18\u201334 year olds wish someone would check in on them"
+    },
+    {
+      "id": "r07",
+      "format": "typing_reel",
+      "hook_pattern": "text_to_send_when",
+      "cluster": "Loneliness & friendship",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-11-29T06:09:22.883016+00:00",
+      "permalink": "https://www.instagram.com/reel/DgUJsItymMb/",
+      "reach": 117,
+      "views": 149,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 40.5,
+      "score": 3.41,
+      "judged": true,
+      "hook": "the apology text after you snapped at your roommate"
     },
     {
       "id": "r08",

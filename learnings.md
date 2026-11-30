@@ -18,3 +18,8 @@
 - reels_skip_rate (share of viewers who skip in the first 3s) is available in the API and is our hook metric.
 - Hashtags are capped at 5 per post; we use 3.
 - Original content only: aggregator-style accounts lose recommendations (April 2026).
+
+## 2026-11-30
+- reels (n=5 judged) reach 108-149 each, carousels ~0, 0 shares/saves/follows across 16 posts. Followers 0.
+- 3-second skip rate on reels is 38-62% (r08 61.7%, r02 50.4%, b2t01 44.3%, r07 40.5%, r04 38.2%). Cause: 1.6s static hook hold before typing.
+- INTERVENTION (render v3): typing now starts at 0.15s for every unpublished reel. Compare skip rate of reels published after Dec 1 vs the 48.6% mean above (n>=5 before concluding).

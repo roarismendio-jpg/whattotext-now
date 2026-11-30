@@ -16,7 +16,7 @@ Script ops (list, in order):
 Spec options:
   "theme": "light" | "dark"     dark = late-night look (good for night topics)
   "start_mid": true             open mid-sentence (first typed op pre-filled, hook hold 0.3s)
-  "hook_hold": 1.6              seconds before typing starts (default 1.6)
+  "hook_hold": 0.15             seconds before typing starts (default 0.15)
 """
 import random
 import subprocess
@@ -51,7 +51,8 @@ def build_timeline(p, seed):
     rnd = random.Random(seed)
     script = p["script"]
     start_mid = p.get("start_mid", False)
-    t = 0.3 if start_mid else float(p.get("hook_hold", 1.6))
+    # typing starts almost immediately: a still first 1.6s gave 38-62% 3-second skip rates (Nov 30)
+    t = 0.3 if start_mid else float(p.get("hook_hold", 0.15))
     text, ev = "", []
     first_type_done = False
     for op in script:

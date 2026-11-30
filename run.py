@@ -331,7 +331,7 @@ def cmd_prune():
         log(f"pruned {n} old media folders")
 
 
-RENDER_V = "2"  # bump when screens/reels change so unpublished posts get the new look
+RENDER_V = "3"  # bump when screens/reels change so unpublished posts get the new look
 
 
 def _rerender_if_renderer_changed():

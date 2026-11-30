@@ -35,6 +35,11 @@
       "mean": 2.99,
       "median": 2.99
     },
+    "typing_reel x what_to_text_back": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
+    },
     "mail_carousel x exact_words": {
       "n": 1,
       "mean": 0.0,
@@ -92,6 +97,11 @@
       "mean": 0.9966666666666667,
       "median": 0.0
     },
+    "Getting help": {
+      "n": 4,
+      "mean": 0.58,
+      "median": 0.0
+    },
     "Home & family": {
       "n": 1,
       "mean": 0.0,
@@ -100,11 +110,6 @@
     "School stress & procrastination": {
       "n": 1,
       "mean": 0.0,
-      "median": 0.0
-    },
-    "Getting help": {
-      "n": 3,
-      "mean": 0.7733333333333333,
       "median": 0.0
     },
     "Post-grad & new city": {
@@ -309,6 +314,25 @@
       "hook": "the text to send when a friend's gone quiet"
     },
     {
+      "id": "r03",
+      "format": "typing_reel",
+      "hook_pattern": "what_to_text_back",
+      "cluster": "Getting help",
+      "kind": "regular",
+      "pair": "P3",
+      "published_at": "2026-11-29T23:43:33.989611+00:00",
+      "permalink": "https://www.instagram.com/reel/DgWCV51M8xw/",
+      "reach": 107,
+      "views": 124,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 55.6,
+      "score": 0.0,
+      "judged": true,
+      "hook": "what to text back when a friend says 'i'm not doing great'"
+    },
+    {
       "id": "r05",
       "format": "typing_reel",
       "hook_pattern": "text_to_send_when",
@@ -364,25 +388,6 @@
       "score": 0.0,
       "judged": true,
       "hook": "what to actually say in your first therapy session"
-    },
-    {
-      "id": "x01",
-      "format": "number_carousel",
-      "hook_pattern": "number_first",
-      "cluster": "Loneliness & friendship",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-11-28T18:15:50.276886+00:00",
-      "permalink": "https://www.instagram.com/p/DgS4Fb7jtwl/",
-      "reach": 0,
-      "views": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "judged": true,
-      "hook": "70% of 18\u201334 year olds wish someone would check in on them"
     }
   ],
   "tests": [

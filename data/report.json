@@ -22,8 +22,8 @@
   "published_window": 15,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
-      "n": 2,
-      "mean": 0.0,
+      "n": 3,
+      "mean": 1.1366666666666667,
       "median": 0.0
     },
     "typing_reel x how_to_say_no": {
@@ -79,8 +79,8 @@
   },
   "arms_by_cluster": {
     "Loneliness & friendship": {
-      "n": 4,
-      "mean": 0.9,
+      "n": 5,
+      "mean": 1.4020000000000001,
       "median": 0.0
     },
     "Money": {
@@ -370,7 +370,7 @@
       "follows": null,
       "skip_rate": 40.5,
       "score": 3.41,
-      "judged": false,
+      "judged": true,
       "hook": "the apology text after you snapped at your roommate"
     },
     {
@@ -662,8 +662,8 @@
       "result": null
     }
   ],
-  "backlog_ready": 82,
-  "scheduled": 7,
+  "backlog_ready": 79,
+  "scheduled": 9,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [

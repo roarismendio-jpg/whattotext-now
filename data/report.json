@@ -52,7 +52,7 @@
       "median": 2.32
     },
     "copy_carousel x how_to": {
-      "n": 1,
+      "n": 2,
       "mean": 0.0,
       "median": 0.0
     },
@@ -101,6 +101,11 @@
     "Getting help": {
       "n": 3,
       "mean": 0.7733333333333333,
+      "median": 0.0
+    },
+    "Post-grad & new city": {
+      "n": 1,
+      "mean": 0.0,
       "median": 0.0
     }
   },
@@ -511,7 +516,7 @@
     }
   ],
   "backlog_ready": 79,
-  "scheduled": 9,
+  "scheduled": 8,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [

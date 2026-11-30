@@ -19,7 +19,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 14,
+  "published_window": 15,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 2,
@@ -180,6 +180,25 @@
       "score": 0.0,
       "judged": true,
       "hook": "the exact email to send a professor when you're drowning"
+    },
+    {
+      "id": "n01",
+      "format": "notes_carousel",
+      "hook_pattern": "exact_words",
+      "cluster": "Getting help",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-11-28T23:41:03.134819+00:00",
+      "permalink": "https://www.instagram.com/p/DgTdTZglYFw/",
+      "reach": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "skip_rate": null,
+      "score": 0.0,
+      "judged": true,
+      "hook": "what to actually say in your first therapy session"
     },
     {
       "id": "x01",

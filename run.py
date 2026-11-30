@@ -160,10 +160,8 @@ def cmd_publish(dry=False):
     due = [r for r in due if not is_late(r)]
     for row in due[:1]:  # one per tick keeps a natural rhythm
         p = db.spec(row)
-        n_pub = c.execute("select count(*) n from posts where status='published' and kind='regular'").fetchone()["n"]
-        if row["kind"] == "regular" and regular_24h >= len(config.regular_slots(n_pub)):
-            log(f"daily regular cap reached; {row['id']} waits")
-            continue
+        # no separate daily cap: the planner only creates N slots per day. (A publish-time cap let a late evening
+        # post spill past midnight, eat the next day's quota and shift every later post.)
         urls = json.loads(row["media_urls"] or "[]")
         if dry:
             log(f"[dry-run] would publish {row['id']} ({row['kind']} {row['format']}, {len(urls)} media)")

@@ -172,7 +172,10 @@ def flag_winners(c):
         return []
     med_s = statistics.median([r["score"] for r in recent])
     med_r = statistics.median([r["reach"] for r in recent])
-    winners = [r["id"] for r in recent if r["score"] >= 1.5 * med_s or r["reach"] >= 2 * med_r]
+    winners = [r["id"] for r in recent if (r["reach"] or 0) > 0 and (r["score"] or 0) > 0
+               and (r["score"] >= 1.5 * med_s or r["reach"] >= 2 * med_r)]
+    c.execute("update posts set winner=0 where winner=1 and id not in (%s)" % ",".join("?" * len(winners)) if winners
+              else "update posts set winner=0 where winner=1", winners)
     for pid in winners:
         c.execute("update posts set winner=1 where id=?", (pid,))
     c.commit()

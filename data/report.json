@@ -60,7 +60,7 @@
       "median": 0.0
     },
     "number_carousel x number_first": {
-      "n": 1,
+      "n": 2,
       "mean": 0.0,
       "median": 0.0
     },
@@ -97,9 +97,9 @@
   },
   "arms_by_cluster": {
     "Loneliness & friendship": {
-      "n": 6,
-      "mean": 1.7716666666666667,
-      "median": 1.705
+      "n": 7,
+      "mean": 1.5185714285714287,
+      "median": 0.0
     },
     "Money": {
       "n": 3,

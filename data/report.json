@@ -23,7 +23,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 18,
+  "published_window": 19,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,

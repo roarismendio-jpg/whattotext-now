@@ -20,6 +20,10 @@
     {
       "date": "2026-11-30",
       "count": 0
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0
     }
   ],
   "phase": "pre-200 (regular only)",
@@ -82,8 +86,8 @@
     },
     "thread_reel x story_thread": {
       "n": 1,
-      "mean": 3.6,
-      "median": 3.6
+      "mean": 3.58,
+      "median": 3.58
     },
     "copy_carousel x how_to_say_no": {
       "n": 1,
@@ -94,7 +98,7 @@
   "arms_by_cluster": {
     "Loneliness & friendship": {
       "n": 6,
-      "mean": 1.7750000000000001,
+      "mean": 1.7716666666666667,
       "median": 1.705
     },
     "Money": {
@@ -209,13 +213,13 @@
       "pair": null,
       "published_at": "2026-11-28T20:27:39.427698+00:00",
       "permalink": "https://www.instagram.com/reel/DgTHH3RBOYF/",
-      "reach": 108,
-      "views": 139,
+      "reach": 109,
+      "views": 141,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 44.3,
-      "score": 3.6,
+      "skip_rate": 43.9,
+      "score": 3.58,
       "judged": true,
       "hook": "how a friendship comes back, in 4 texts"
     }
@@ -249,13 +253,13 @@
       "pair": null,
       "published_at": "2026-11-28T20:27:39.427698+00:00",
       "permalink": "https://www.instagram.com/reel/DgTHH3RBOYF/",
-      "reach": 108,
-      "views": 139,
+      "reach": 109,
+      "views": 141,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 44.3,
-      "score": 3.6,
+      "skip_rate": 43.9,
+      "score": 3.58,
       "judged": true,
       "hook": "how a friendship comes back, in 4 texts"
     },

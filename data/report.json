@@ -40,6 +40,11 @@
       "mean": 0.0,
       "median": 0.0
     },
+    "typing_reel x how_to": {
+      "n": 1,
+      "mean": 3.64,
+      "median": 3.64
+    },
     "mail_carousel x exact_words": {
       "n": 1,
       "mean": 0.0,
@@ -88,9 +93,9 @@
   },
   "arms_by_cluster": {
     "Loneliness & friendship": {
-      "n": 5,
-      "mean": 1.4020000000000001,
-      "median": 0.0
+      "n": 6,
+      "mean": 1.7750000000000001,
+      "median": 1.705
     },
     "Money": {
       "n": 3,
@@ -213,7 +218,7 @@
       "follows": null,
       "skip_rate": 38.2,
       "score": 3.64,
-      "judged": false,
+      "judged": true,
       "hook": "how to turn a class friend into a real friend"
     },
     {

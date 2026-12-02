@@ -94,9 +94,9 @@
       "median": 0.0
     },
     "thread_reel x story_thread": {
-      "n": 1,
-      "mean": 3.56,
-      "median": 3.56
+      "n": 2,
+      "mean": 1.78,
+      "median": 1.78
     },
     "typing_reel x dont_send": {
       "n": 1,
@@ -126,8 +126,8 @@
       "median": 0.0
     },
     "Getting help": {
-      "n": 4,
-      "mean": 2.89,
+      "n": 5,
+      "mean": 2.3120000000000003,
       "median": 0.0
     },
     "Home & family": {

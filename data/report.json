@@ -63,6 +63,11 @@
       "mean": 0.0,
       "median": 0.0
     },
+    "dont_send x dont_send": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
+    },
     "number_carousel x number_first": {
       "n": 2,
       "mean": 0.0,
@@ -111,8 +116,8 @@
   },
   "arms_by_cluster": {
     "Loneliness & friendship": {
-      "n": 7,
-      "mean": 1.5185714285714287,
+      "n": 8,
+      "mean": 1.32875,
       "median": 0.0
     },
     "Money": {
@@ -577,7 +582,7 @@
     }
   ],
   "backlog_ready": 73,
-  "scheduled": 9,
+  "scheduled": 8,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [

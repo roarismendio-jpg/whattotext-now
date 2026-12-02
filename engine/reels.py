@@ -66,32 +66,32 @@ def build_timeline(p, seed):
             for ch in op["t"]:
                 text += ch
                 ev.append((t, "key", (text, ch)))
-                base = rnd.uniform(0.035, 0.07)
+                base = rnd.uniform(0.022, 0.045)  # fast: 7-15s reels hold watch time (Dec 2026 research)
                 if ch == " ":
-                    base += rnd.uniform(0.01, 0.03)
+                    base += rnd.uniform(0.005, 0.02)
                 if ch in ".,?!":
-                    base += rnd.uniform(0.08, 0.15)
+                    base += rnd.uniform(0.05, 0.1)
                 t += base
         elif "p" in op:
-            t += op["p"]
+            t += op["p"] * 0.6
         elif "d" in op:
             for i in range(op["d"]):
                 text = text[:-1]
                 ev.append((t, "del", text))
-                t += 0.09 if i < 3 else 0.035
+                t += 0.07 if i < 3 else 0.022
         elif op.get("send"):
             ev.append((t, "send", text))
             text = ""
-            t += 0.5
+            t += 0.35
         elif "them" in op:
             ev.append((t, "dots_on", None))
-            t += min(2.2, 0.9 + len(op["them"]) * 0.012)
+            t += min(1.4, 0.6 + len(op["them"]) * 0.008)
             ev.append((t, "them", op["them"]))
-            t += 0.4 + len(op["them"]) * 0.03  # reading time
+            t += 0.3 + len(op["them"]) * 0.022  # reading time
         elif "stamp" in op:
             ev.append((t, "stamp", op["stamp"]))
-            t += 0.6
-    total = t + 2.2
+            t += 0.4
+    total = t + 1.3  # short end hold: a quick loop back to the hook adds rewatches
     return ev, total
 
 
@@ -223,7 +223,7 @@ def compose(d, th, text, kb_top, cursor_on, dry=False, size=46):
 
 
 def hook_box(d, th, text):
-    f, lines, lh = S.fit_text(d, text, "Bold", W - 220, 300, 62, 44, lh=1.18)
+    f, lines, lh = S.fit_text(d, text, "Bold", W - 150, 330, 78, 56, lh=1.15)  # big: the first frame must stop the scroll
     bh = len(lines) * lh + 56
     widest = max(d.textlength(ln, font=f) for ln in lines)
     x0 = (W - widest) / 2 - 36

@@ -82,6 +82,9 @@ def cmd_import(path):
 
 
 def _render_one(p, out_dir):
+    if p["format"] == "notif_reel":
+        from engine import notifreel
+        return [notifreel.render_notif_reel(p, out_dir)]
     if p["format"] in ("typing_reel", "thread_reel"):
         from engine import reels
         return [reels.render_reel(p, out_dir)]
@@ -167,7 +170,7 @@ def cmd_publish(dry=False):
             log(f"[dry-run] would publish {row['id']} ({row['kind']} {row['format']}, {len(urls)} media)")
             continue
         try:
-            if row["format"] in ("typing_reel", "thread_reel"):
+            if row["format"] in planner.REEL_FORMATS:
                 mid, link = ig.publish_reel(urls[0], p["caption"], trial=row["kind"] == "trial", ai_label=config.AI_LABEL)
             else:
                 mid, link = ig.publish_carousel(urls, p["caption"], ai_label=config.AI_LABEL)
@@ -296,6 +299,10 @@ def cmd_report(as_json=False, days=7):
         "winners_to_remix": [r for r in rows if c.execute("select winner from posts where id=?", (r["id"],)).fetchone()["winner"]],
         "top_window": sorted([r for r in recent if r["score"] is not None], key=lambda r: -r["score"])[:5],
         "bottom_window": sorted([r for r in recent if r["judged"]], key=lambda r: r["score"])[:5],
+        # every post of the last 21 days with its numbers, newest first: the weekly agent and dashboard read this
+        "all_recent": [{k: r.get(k) for k in ("id", "format", "hook_pattern", "cluster", "published_at", "permalink", "reach",
+                                               "views", "likes", "shares", "saves", "follows", "skip_rate", "score", "hook")}
+                       for r in sorted(recent, key=lambda r: r["published_at"], reverse=True)],
         "tests": [dict(t) for t in c.execute("select * from tests")],
         "backlog_ready": c.execute("select count(*) n from posts where status='ready' and scheduled_at is null").fetchone()["n"],
         "scheduled": c.execute("select count(*) n from posts where status='scheduled'").fetchone()["n"],
@@ -331,7 +338,7 @@ def cmd_prune():
         log(f"pruned {n} old media folders")
 
 
-RENDER_V = "3"  # bump when screens/reels change so unpublished posts get the new look
+RENDER_V = "4"  # bump when screens/reels change so unpublished posts get the new look
 
 
 def _rerender_if_renderer_changed():

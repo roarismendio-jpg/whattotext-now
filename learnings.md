@@ -23,3 +23,8 @@
 - reels (n=5 judged) reach 108-149 each, carousels ~0, 0 shares/saves/follows across 16 posts. Followers 0.
 - 3-second skip rate on reels is 38-62% (r08 61.7%, r02 50.4%, b2t01 44.3%, r07 40.5%, r04 38.2%). Cause: 1.6s static hook hold before typing.
 - INTERVENTION (render v3): typing now starts at 0.15s for every unpublished reel. Compare skip rate of reels published after Dec 1 vs the 48.6% mean above (n>=5 before concluding).
+
+## 2026-12-02 (overhaul after week 1: 0 followers, 0 shares on ~20 posts)
+- research: reels are ranked by watch time, then sends per reach (DM shares ~3-5x likes for non-followers), then likes per reach. 7-15s reels reach best.
+- INTERVENTION render v4: reels re-timed to ~6-15s (median 8.6s, was 13-28s), hook text ~25% bigger, shorter end hold for loops.
+- NEW FORMAT notif_reel (lock-screen notifications story, 6-10s) + batch04: 14 sends-first posts, boosted to 2 of 3 daily slots. Compare shares/reach and skip vs typing reels after n>=5 each.

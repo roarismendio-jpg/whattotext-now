@@ -463,6 +463,23 @@
   ],
   "all_recent": [
     {
+      "id": "n4-03",
+      "format": "notif_reel",
+      "hook_pattern": "notif_story",
+      "cluster": "Loneliness & friendship",
+      "published_at": "2026-12-03T18:16:00.348884+00:00",
+      "permalink": "https://www.instagram.com/reel/DgfwBFyzM_c/",
+      "reach": 11,
+      "views": 13,
+      "likes": null,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 76.9,
+      "score": 0.0,
+      "hook": "the group chat after someone suggests an actual plan"
+    },
+    {
       "id": "n4-02",
       "format": "notif_reel",
       "hook_pattern": "notif_story",
@@ -852,23 +869,6 @@
       "skip_rate": null,
       "score": 0.0,
       "hook": "the exact email to send a professor when you're drowning"
-    },
-    {
-      "id": "c06",
-      "format": "copy_carousel",
-      "hook_pattern": "how_to",
-      "cluster": "Money",
-      "published_at": "2026-11-26T20:34:53.866783+00:00",
-      "permalink": "https://www.instagram.com/p/DgN-aMxlaGN/",
-      "reach": 0,
-      "views": 0,
-      "likes": null,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "hook": "how to ask a friend to pay you back without it being weird"
     }
   ],
   "tests": [

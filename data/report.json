@@ -1008,8 +1008,8 @@
       "result": null
     }
   ],
-  "backlog_ready": 87,
-  "scheduled": 6,
+  "backlog_ready": 84,
+  "scheduled": 9,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [

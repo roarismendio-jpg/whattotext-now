@@ -35,7 +35,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 24,
+  "published_window": 25,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -121,6 +121,11 @@
       "n": 1,
       "mean": 0.0,
       "median": 0.0
+    },
+    "notif_reel x notif_story": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
     }
   },
   "arms_by_cluster": {
@@ -145,7 +150,7 @@
       "median": 0.0
     },
     "School stress & procrastination": {
-      "n": 1,
+      "n": 2,
       "mean": 0.0,
       "median": 0.0
     },
@@ -463,19 +468,36 @@
   ],
   "all_recent": [
     {
+      "id": "n4-04",
+      "format": "notif_reel",
+      "hook_pattern": "notif_story",
+      "cluster": "Money",
+      "published_at": "2026-12-03T21:13:06.028727+00:00",
+      "permalink": "https://www.instagram.com/reel/DggETAIzZC9/",
+      "reach": 104,
+      "views": 142,
+      "likes": null,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 73.3,
+      "score": 0.0,
+      "hook": "when someone owes you $68 and you're too awkward to ask"
+    },
+    {
       "id": "n4-03",
       "format": "notif_reel",
       "hook_pattern": "notif_story",
       "cluster": "Loneliness & friendship",
       "published_at": "2026-12-03T18:16:00.348884+00:00",
       "permalink": "https://www.instagram.com/reel/DgfwBFyzM_c/",
-      "reach": 11,
-      "views": 13,
+      "reach": 22,
+      "views": 23,
       "likes": null,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 76.9,
+      "skip_rate": 91.3,
       "score": 0.0,
       "hook": "the group chat after someone suggests an actual plan"
     },
@@ -486,13 +508,13 @@
       "cluster": "Loneliness & friendship",
       "published_at": "2026-12-03T03:40:24.776914+00:00",
       "permalink": "https://www.instagram.com/reel/DgeL1T8tHkm/",
-      "reach": 107,
-      "views": 197,
+      "reach": 108,
+      "views": 198,
       "likes": null,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 54.6,
+      "skip_rate": 54.1,
       "score": 0.0,
       "hook": "how a friendship ends without anyone deciding to"
     },

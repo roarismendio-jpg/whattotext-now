@@ -94,9 +94,9 @@
       "median": 0.0
     },
     "thread_reel x story_thread": {
-      "n": 2,
-      "mean": 1.78,
-      "median": 1.78
+      "n": 3,
+      "mean": 1.1866666666666668,
+      "median": 0.0
     },
     "typing_reel x dont_send": {
       "n": 1,
@@ -116,8 +116,8 @@
   },
   "arms_by_cluster": {
     "Loneliness & friendship": {
-      "n": 8,
-      "mean": 1.32125,
+      "n": 9,
+      "mean": 1.1744444444444444,
       "median": 0.0
     },
     "Money": {
@@ -992,7 +992,7 @@
     }
   ],
   "backlog_ready": 87,
-  "scheduled": 7,
+  "scheduled": 6,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [

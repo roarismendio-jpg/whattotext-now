@@ -31,7 +31,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 24,
+  "published_window": 25,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -449,19 +449,36 @@
   ],
   "all_recent": [
     {
+      "id": "n4-02",
+      "format": "notif_reel",
+      "hook_pattern": "notif_story",
+      "cluster": "Loneliness & friendship",
+      "published_at": "2026-12-03T03:40:24.776914+00:00",
+      "permalink": "https://www.instagram.com/reel/DgeL1T8tHkm/",
+      "reach": 104,
+      "views": 193,
+      "likes": null,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 52.8,
+      "score": 0.0,
+      "hook": "how a friendship ends without anyone deciding to"
+    },
+    {
       "id": "n4-01",
       "format": "notif_reel",
       "hook_pattern": "notif_story",
       "cluster": "School stress & procrastination",
       "published_at": "2026-12-02T23:44:58.840603+00:00",
       "permalink": "https://www.instagram.com/reel/Dgdw4pRtL8Q/",
-      "reach": 86,
-      "views": 150,
+      "reach": 106,
+      "views": 151,
       "likes": null,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 48.6,
+      "skip_rate": 61.1,
       "score": 0.0,
       "hook": "the 4 notifications that end every sunday"
     },

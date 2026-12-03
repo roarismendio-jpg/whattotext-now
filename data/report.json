@@ -31,7 +31,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 23,
+  "published_window": 24,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -448,6 +448,23 @@
     }
   ],
   "all_recent": [
+    {
+      "id": "n4-01",
+      "format": "notif_reel",
+      "hook_pattern": "notif_story",
+      "cluster": "School stress & procrastination",
+      "published_at": "2026-12-02T23:44:58.840603+00:00",
+      "permalink": "https://www.instagram.com/reel/Dgdw4pRtL8Q/",
+      "reach": 86,
+      "views": 150,
+      "likes": null,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 48.6,
+      "score": 0.0,
+      "hook": "the 4 notifications that end every sunday"
+    },
     {
       "id": "b3r11",
       "format": "typing_reel",

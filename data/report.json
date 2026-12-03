@@ -116,6 +116,11 @@
       "n": 1,
       "mean": 0.0,
       "median": 0.0
+    },
+    "typing_reel x exact_words": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
     }
   },
   "arms_by_cluster": {
@@ -155,6 +160,11 @@
       "median": 0.0
     },
     "Future & feeling behind": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
+    },
+    "Low mood & daily life": {
       "n": 1,
       "mean": 0.0,
       "median": 0.0

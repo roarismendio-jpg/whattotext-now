@@ -35,7 +35,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 25,
+  "published_window": 24,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -859,23 +859,6 @@
       "skip_rate": null,
       "score": 0.0,
       "hook": "how to ask a friend to pay you back without it being weird"
-    },
-    {
-      "id": "c11",
-      "format": "copy_carousel",
-      "hook_pattern": "exact_words",
-      "cluster": "Getting help",
-      "published_at": "2026-11-26T18:13:53.899661+00:00",
-      "permalink": "https://www.instagram.com/p/DgNuRVRFEOZ/",
-      "reach": 0,
-      "views": 0,
-      "likes": null,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "hook": "the exact message to book your first counseling appointment"
     }
   ],
   "tests": [
@@ -1013,7 +996,7 @@
     }
   ],
   "backlog_ready": 84,
-  "scheduled": 9,
+  "scheduled": 8,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [

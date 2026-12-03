@@ -50,6 +50,7 @@ Rules that apply to every format:
 - Put real times in stamps and hooks ("at 2am", "Today 11:58 PM"); the phone's clock in the status bar follows them.
 - Vary filler words across a batch. Don't let "honestly", "!!" or "lol" land in more than a few posts per week.
 - Never write "made with AI" or similar on the account; the bio stays "the exact words for hard moments. copy, paste, send."
+- Captions start with a one-tap question people answer in the comments ("who's your sam", "how many finals left"); comments are a ranking signal.
 - Captions: 1–3 short lines, one line of extra insight, an ask ("send this to…" / "save this for…" / a question), max 3 hashtags.
 - Heavy topics (someone struggling, crisis, grief) must name a real resource: "call or text 988 (US)".
 - Sources go in the caption (name, year). Never invent numbers.
@@ -64,7 +65,7 @@ Lean on the calendar: finals (early–mid Dec), going home for break, holidays a
 
 ## How the machine runs (run.py on cron every 15 min)
 - `render` → drafts become media hosted on GitHub Pages.
-- `plan` → fills 3 regular slots a day (12:10, 17:40, 21:30 CT). Once followers ≥ 200, it also fills 8 trial-reel slots a day (only `typing_reel`), graduated automatically by Instagram if they perform (`SS_PERFORMANCE`).
+- `plan` → fills 5 regular slots a day (09:20, 12:10, 15:05, 18:00, 21:30 CT); every post gets its own test audience, so volume = more chances to break out. Once followers ≥ 200, it also fills 8 trial-reel slots a day (only `typing_reel`), graduated automatically by Instagram if they perform (`SS_PERFORMANCE`).
 - Selection is explore/exploit: arms = format × hook pattern. 30% of slots go to the least-tested arms and 70% to arms sampled by expected score.
 - `insights` every 3h; a post is **judged** after 48h and ≥500 reach (≥300 for trials).
 - **Score** = (shares×3 + saves×2 + follows×10 + comments + likes×0.5) per 1,000 reach, with reels multiplied by (1 − 0.5 × skip rate).
@@ -75,7 +76,7 @@ Lean on the calendar: finals (early–mid Dec), going home for break, holidays a
 1. Read `data/report.json` (refreshed by the engine every 10 min): arms, winners, `all_recent` (every post with reach, views, likes, shares, saves, skip_rate), tests, backlog, used hooks, comment safety. Rank posts by **shares per reach**, then watch/skip, then likes.
 2. Write 3–6 dated bullets to `learnings.md` (what won, what lost, by how much, with n). Don't conclude from n < 3.
 3. Write next week's batch to `content/batchNN.json`:
-   - **Volume:** enough to keep ≥ 14 days of runway: 21 regular posts, plus 56 typing reels for trials once the trial phase is on (8 a day; trials only reach non-followers, so volume is how we learn).
+   - **Volume:** enough to keep ≥ 14 days of runway: 35 regular posts (5 a day), plus 56 typing reels for trials once the trial phase is on (8 a day; trials only reach non-followers, so volume is how we learn).
    - **Mix:** about 50% from the top 2 arms, 20% remixes of each flagged winner (2–3 variants each: same situation, new hook wording or new format; never a copy), and 30% exploration (new clusters, new patterns, new formats).
    - **Pre-register 2–4 tests:** give each test's posts the same `pair` id and change ONE variable. Write the hypothesis in `notes`.
    - **No repeats:** check `used_hooks` so you never repeat a hook.

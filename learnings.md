@@ -28,3 +28,8 @@
 - research: reels are ranked by watch time, then sends per reach (DM shares ~3-5x likes for non-followers), then likes per reach. 7-15s reels reach best.
 - INTERVENTION render v4: reels re-timed to ~6-15s (median 8.6s, was 13-28s), hook text ~25% bigger, shorter end hold for loops.
 - NEW FORMAT notif_reel (lock-screen notifications story, 6-10s) + batch04: 14 sends-first posts, boosted to 2 of 3 daily slots. Compare shares/reach and skip vs typing reels after n>=5 each.
+
+## 2026-12-03
+- every reel, all formats and hooks, lands at 103-118 reach (n=11); notif_reel n=2 at 107 each, skip 55-61%. No shares, saves, likes or follows yet. Profile status: no reach limits.
+- read: we're inside Instagram's fixed first test pool (~100 viewers) and nothing has outperformed in it yet. The bandit can't separate arms on this data.
+- DECISION: 5 reels a day (more test pools = more shots), every caption opens with a one-tap comment question.

@@ -1,111 +1,434 @@
 [
- {"id": "n4-01", "format": "notif_reel", "boost": true, "hook_pattern": "notif_story", "cluster": "School stress & procrastination",
-  "hook": "the 4 notifications that end every sunday", "clock": "9:41 PM", "date": "Sunday, December 6",
-  "notifs": [{"app": "Canvas", "text": "Problem Set 7 is due tomorrow at 9:00 AM"},
-             {"app": "Venmo", "text": "marcus requested $214.00 for \"airbnb (you said maybe)\""},
-             {"app": "Messages", "from": "mom", "text": "call me when you can. nothing bad"},
-             {"app": "Screen Time", "text": "your screen time was up 41% last week, averaging 7h 12m a day"}],
-  "caption": "\"nothing bad\" is nothing bad most of the time.\nthe text that ends the spiral: \"in the library, can i call you at 8?\"\nsend this to your sunday scaries friend\n#college #sundayscaries #collegelife"},
-
- {"id": "n4-02", "format": "notif_reel", "boost": true, "hook_pattern": "notif_story", "cluster": "Loneliness & friendship",
-  "hook": "how a friendship ends without anyone deciding to", "clock": "11:12 PM", "date": "Thursday, December 3",
-  "notifs": [{"app": "Messages", "from": "jess", "text": "lmk when you're back from break!!", "ago": "Oct 12"},
-             {"app": "Instagram", "text": "jess liked your story", "ago": "3w ago"},
-             {"app": "Calendar", "text": "jess's birthday", "ago": "today"},
-             {"app": "Reminders", "text": "text jess back", "ago": "overdue"}],
-  "caption": "nobody ends it. it just gets quiet.\nthe text: \"happy birthday!! i've been a ghost, that's on me. coffee when i'm back?\"\nsend this to the friend you miss\n#friendship #college #adulting"},
-
- {"id": "n4-03", "format": "notif_reel", "boost": true, "hook_pattern": "notif_story", "cluster": "Loneliness & friendship",
-  "hook": "the group chat after someone suggests an actual plan", "clock": "4:20 PM", "date": "Tuesday, December 8",
-  "notifs": [{"app": "Group", "from": "the group chat", "text": "maya: we need to hang out fr"},
-             {"app": "Group", "from": "the group chat", "text": "dev: fr"},
-             {"app": "Group", "from": "the group chat", "text": "sam: down whenever"},
-             {"app": "Group", "from": "the group chat", "text": "maya: ok this saturday?", "ago": "4h ago"},
-             {"app": "Reminders", "text": "someone has to pick a time. it's you", "ago": "now"}],
-  "caption": "\"whenever\" is how plans die.\nthe text that makes it real: \"saturday 7, my place, i'm making pasta. in or out by thursday\"\nsend this to the group chat\n#groupchat #friends #college"},
-
- {"id": "n4-04", "format": "notif_reel", "boost": true, "hook_pattern": "notif_story", "cluster": "Money",
-  "hook": "when someone owes you $68 and you're too awkward to ask", "clock": "1:37 PM", "date": "Wednesday, December 2",
-  "notifs": [{"app": "Venmo", "text": "you paid sam $68.00 for \"concert tix\"", "ago": "3w ago"},
-             {"app": "Instagram", "text": "sam added to their story", "ago": "2h ago"},
-             {"app": "Venmo", "text": "sam paid alex $15.00 for \"pizza\"", "ago": "now"},
-             {"app": "Reminders", "text": "ask sam about the $68 (4th reminder)", "ago": "now"}],
-  "caption": "no \"sorry to bother you\". you're not bothering anyone.\nthe text: \"hey! venmo for the concert whenever you get a sec, $68\"\nsend this to someone who owes you\n#venmo #money #college"},
-
- {"id": "n4-05", "format": "notif_reel", "boost": true, "hook_pattern": "notif_story", "cluster": "Sleep & night thoughts",
-  "hook": "your phone at 2am, being no help at all", "clock": "2:13 AM", "date": "Friday, December 4",
-  "notifs": [{"app": "Alarm", "text": "7:30 AM alarm in 5 hr 17 min"},
-             {"app": "Group", "from": "the group chat", "text": "34 new messages"},
-             {"app": "Canvas", "text": "Essay 3 is due tomorrow at 11:59 PM"},
-             {"app": "Screen Time", "text": "you've reached your limit on Instagram"}],
-  "caption": "nothing gets solved at 2am. it only gets louder.\nput this in your notes and read it next time: \"it's 2am. none of this gets fixed tonight. phone down.\"\nsend this to your 2am friend\n#cantsleep #college #2am"},
-
- {"id": "n4-06", "format": "notif_reel", "boost": true, "hook_pattern": "notif_story", "cluster": "Home & family",
-  "hook": "day 2 of being home for break", "clock": "10:06 AM", "date": "Thursday, December 17",
-  "not_before": "2026-12-11", "not_after": "2026-12-27",
-  "notifs": [{"app": "Messages", "from": "mom", "text": "can you pick up your brother at 3"},
-             {"app": "Messages", "from": "dad", "text": "the wifi password changed. ask your mother"},
-             {"app": "Messages", "from": "tía carmen", "text": "so are you seeing anyone?? :)"},
-             {"app": "Group", "from": "friends from home", "text": "who's back?? bar tonight"}],
-  "caption": "for the tía question: \"nobody right now, school's been really good though. how's the new house?\"\nanswer, then hand the question back. works every time.\nsend this to whoever's going home\n#homefortheholidays #college #family"},
-
- {"id": "n4-07", "format": "notif_reel", "boost": true, "hook_pattern": "notif_story", "cluster": "School stress & procrastination",
-  "hook": "finals week as told by my lock screen", "clock": "11:48 PM", "date": "Monday, December 14",
-  "not_before": "2026-12-04", "not_after": "2026-12-18",
-  "notifs": [{"app": "Canvas", "text": "Final Exam: tomorrow at 8:00 AM"},
-             {"app": "Screen Time", "text": "daily average: 9h 41m"},
-             {"app": "Uber Eats", "text": "your order is 2 minutes away"},
-             {"app": "Group", "from": "study group", "text": "wait is chapter 9 on it??"}],
-  "caption": "email your professor before the exam, not after.\n\"hi prof. ___, i'm behind on chapters 9 and 10. could i come to office hours wednesday?\"\nsend this to your study group\n#finalsweek #college #studytok"},
-
- {"id": "n4-08", "format": "notif_reel", "boost": true, "hook_pattern": "notif_story", "cluster": "Home & family",
-  "hook": "the roommate texts you've learned to fear", "clock": "6:52 PM", "date": "Wednesday, December 9",
-  "notifs": [{"app": "Messages", "from": "sam (roommate)", "text": "hey quick thing"},
-             {"app": "Messages", "from": "sam (roommate)", "text": "nothing bad"},
-             {"app": "Messages", "from": "sam (roommate)", "text": "just the dishes"},
-             {"app": "Messages", "from": "sam (roommate)", "text": "and the thermostat"}],
-  "caption": "\"quick thing\" is never quick.\nthe reply that keeps the peace: \"totally fair, doing them tonight. thermostat at 69 work for you?\"\nsend this to your roommate (or don't)\n#roommates #college #dorm"},
-
- {"id": "n4-09", "format": "notif_reel", "boost": true, "hook_pattern": "notif_story", "cluster": "Loneliness & friendship",
-  "hook": "the notification your quiet friend is waiting for", "clock": "3:05 PM", "date": "Tuesday, December 8",
-  "notifs": [{"app": "Canvas", "text": "you have 2 missing assignments"},
-             {"app": "Group", "from": "the group chat", "text": "47 new messages"},
-             {"app": "Messages", "from": "maya", "text": "hey you. no need to reply, just thinking about you"}],
-  "caption": "copy maya. no question to answer, no pressure.\nif a friend tells you they're not ok, you can call or text 988 (US) together.\nsend this to the friend who's been quiet\n#friendship #checkonyourfriends #college"},
-
- {"id": "n4-10", "format": "notif_reel", "boost": true, "hook_pattern": "notif_story", "cluster": "Post-grad & new city",
-  "hook": "first month in a new city, lock screen edition", "clock": "8:14 PM", "date": "Friday, December 4",
-  "notifs": [{"app": "Bank", "text": "your balance is below $100"},
-             {"app": "LinkedIn", "text": "3 people from your school started new positions"},
-             {"app": "Messages", "from": "mom", "text": "are you eating real food"},
-             {"app": "Calendar", "text": "nothing scheduled this weekend"}],
-  "caption": "friends in a new city come from repeating the same 3 people.\nthe text to the coworker you like: \"a few of us should get food after work thursday, you in?\"\nsend this to the friend who just moved\n#postgrad #newcity #adulting"},
-
- {"id": "n4-11", "format": "notif_reel", "boost": true, "hook_pattern": "notif_story", "cluster": "Loneliness & friendship",
-  "hook": "when you forget a friend's birthday by one day", "clock": "9:02 AM", "date": "Saturday, December 5",
-  "notifs": [{"app": "Calendar", "text": "jess's birthday", "ago": "yesterday"},
-             {"app": "Instagram", "text": "jess posted 14 photos", "ago": "11h ago"},
-             {"app": "Group", "from": "the group chat", "text": "happy late bday jess!! (jess loved this)"}],
-  "caption": "late is fine. excuses aren't.\nthe text: \"i'm a day late and not making an excuse. happy birthday, dinner's on me this week\"\nsend this to the friend you owe a birthday text\n#birthday #friendship #college"},
-
- {"id": "n4-12", "format": "notif_reel", "boost": true, "hook_pattern": "notif_story", "cluster": "Money",
-  "hook": "the 3 notifications that make rent week", "clock": "7:31 AM", "date": "Monday, December 7",
-  "notifs": [{"app": "Bank", "text": "rent payment of $1,140.00 scheduled for Dec 10"},
-             {"app": "Venmo", "text": "jordan requested $46.13 for \"utilities\""},
-             {"app": "Messages", "from": "dana (landlord)", "text": "hi! reminder the lease renewal is due friday"}],
-  "caption": "you can ask for more time. landlords say yes more than you'd think.\nthe text: \"hi dana, could i have until the 15th to decide on the renewal? want to get it right\"\nsend this to your roommate\n#rent #firstapartment #adulting"},
-
- {"id": "n4-13", "format": "notif_reel", "boost": true, "hook_pattern": "notif_story", "cluster": "Social anxiety (class & social)",
-  "hook": "the best notification you'll get all week", "clock": "6:03 PM", "date": "Thursday, December 10",
-  "notifs": [{"app": "Calendar", "text": "dinner w/ alex in 1 hour"},
-             {"app": "Messages", "from": "alex", "text": "hey would you hate me if we rescheduled"}],
-  "caption": "the relief is real and you're both feeling it.\nthe reply: \"omg no, same. next week, you pick the night\"\nsend this to the friend you cancel on (lovingly)\n#introvert #canceledplans #college"},
-
- {"id": "n4-14", "format": "notif_reel", "boost": true, "hook_pattern": "notif_story", "cluster": "Future & feeling behind",
-  "hook": "every notification after a job interview", "clock": "4:47 PM", "date": "Friday, December 11",
-  "notifs": [{"app": "LinkedIn", "text": "the recruiter viewed your profile", "ago": "3d ago"},
-             {"app": "Mail", "text": "Your application status has been updated", "ago": "1h ago"},
-             {"app": "Messages", "from": "mom", "text": "so??? did they call"},
-             {"app": "Mail", "text": "Thank you for your interest. After careful consideration...", "ago": "now"}],
-  "caption": "the follow-up that keeps the door open: \"thanks so much for the update. i'd love to be considered for future roles on the team\"\nrecruiters remember the people who send this.\nsend this to whoever's job hunting\n#jobhunting #internship #college"}
+ {
+  "id": "n4-01",
+  "format": "notif_reel",
+  "boost": true,
+  "hook_pattern": "notif_story",
+  "cluster": "School stress & procrastination",
+  "hook": "the 4 notifications that end every sunday",
+  "clock": "9:41 PM",
+  "date": "Sunday, December 6",
+  "notifs": [
+   {
+    "app": "Canvas",
+    "text": "Problem Set 7 is due tomorrow at 9:00 AM"
+   },
+   {
+    "app": "Venmo",
+    "text": "marcus requested $214.00 for \"airbnb (you said maybe)\""
+   },
+   {
+    "app": "Messages",
+    "from": "mom",
+    "text": "call me when you can. nothing bad"
+   },
+   {
+    "app": "Screen Time",
+    "text": "your screen time was up 41% last week, averaging 7h 12m a day"
+   }
+  ],
+  "caption": "\"nothing bad\" is nothing bad most of the time.\nthe text that ends the spiral: \"in the library, can i call you at 8?\"\nsend this to your sunday scaries friend\n#college #sundayscaries #collegelife"
+ },
+ {
+  "id": "n4-02",
+  "format": "notif_reel",
+  "boost": true,
+  "hook_pattern": "notif_story",
+  "cluster": "Loneliness & friendship",
+  "hook": "how a friendship ends without anyone deciding to",
+  "clock": "11:12 PM",
+  "date": "Thursday, December 3",
+  "notifs": [
+   {
+    "app": "Messages",
+    "from": "jess",
+    "text": "lmk when you're back from break!!",
+    "ago": "Oct 12"
+   },
+   {
+    "app": "Instagram",
+    "text": "jess liked your story",
+    "ago": "3w ago"
+   },
+   {
+    "app": "Calendar",
+    "text": "jess's birthday",
+    "ago": "today"
+   },
+   {
+    "app": "Reminders",
+    "text": "text jess back",
+    "ago": "overdue"
+   }
+  ],
+  "caption": "nobody ends it. it just gets quiet.\nthe text: \"happy birthday!! i've been a ghost, that's on me. coffee when i'm back?\"\nsend this to the friend you miss\n#friendship #college #adulting"
+ },
+ {
+  "id": "n4-03",
+  "format": "notif_reel",
+  "boost": true,
+  "hook_pattern": "notif_story",
+  "cluster": "Loneliness & friendship",
+  "hook": "the group chat after someone suggests an actual plan",
+  "clock": "4:20 PM",
+  "date": "Tuesday, December 8",
+  "notifs": [
+   {
+    "app": "Group",
+    "from": "the group chat",
+    "text": "maya: we need to hang out fr"
+   },
+   {
+    "app": "Group",
+    "from": "the group chat",
+    "text": "dev: fr"
+   },
+   {
+    "app": "Group",
+    "from": "the group chat",
+    "text": "sam: down whenever"
+   },
+   {
+    "app": "Group",
+    "from": "the group chat",
+    "text": "maya: ok this saturday?",
+    "ago": "4h ago"
+   },
+   {
+    "app": "Reminders",
+    "text": "someone has to pick a time. it's you",
+    "ago": "now"
+   }
+  ],
+  "caption": "\"whenever\" is how plans die.\nthe text that makes it real: \"saturday 7, my place, i'm making pasta. in or out by thursday\"\nsend this to the group chat\n#groupchat #friends #college"
+ },
+ {
+  "id": "n4-04",
+  "format": "notif_reel",
+  "boost": true,
+  "hook_pattern": "notif_story",
+  "cluster": "Money",
+  "hook": "when someone owes you $68 and you're too awkward to ask",
+  "clock": "1:37 PM",
+  "date": "Wednesday, December 2",
+  "notifs": [
+   {
+    "app": "Venmo",
+    "text": "you paid sam $68.00 for \"concert tix\"",
+    "ago": "3w ago"
+   },
+   {
+    "app": "Instagram",
+    "text": "sam added to their story",
+    "ago": "2h ago"
+   },
+   {
+    "app": "Venmo",
+    "text": "sam paid alex $15.00 for \"pizza\"",
+    "ago": "now"
+   },
+   {
+    "app": "Reminders",
+    "text": "ask sam about the $68 (4th reminder)",
+    "ago": "now"
+   }
+  ],
+  "caption": "who's your sam\nno \"sorry to bother you\". you're not bothering anyone.\nthe text: \"hey! venmo for the concert whenever you get a sec, $68\"\nsend this to someone who owes you\n#venmo #money #college"
+ },
+ {
+  "id": "n4-05",
+  "format": "notif_reel",
+  "boost": true,
+  "hook_pattern": "notif_story",
+  "cluster": "Sleep & night thoughts",
+  "hook": "your phone at 2am, being no help at all",
+  "clock": "2:13 AM",
+  "date": "Friday, December 4",
+  "notifs": [
+   {
+    "app": "Alarm",
+    "text": "7:30 AM alarm in 5 hr 17 min"
+   },
+   {
+    "app": "Group",
+    "from": "the group chat",
+    "text": "34 new messages"
+   },
+   {
+    "app": "Canvas",
+    "text": "Essay 3 is due tomorrow at 11:59 PM"
+   },
+   {
+    "app": "Screen Time",
+    "text": "you've reached your limit on Instagram"
+   }
+  ],
+  "caption": "what time is it for you right now\nnothing gets solved at 2am. it only gets louder.\nput this in your notes and read it next time: \"it's 2am. none of this gets fixed tonight. phone down.\"\nsend this to your 2am friend\n#cantsleep #college #2am"
+ },
+ {
+  "id": "n4-06",
+  "format": "notif_reel",
+  "boost": true,
+  "hook_pattern": "notif_story",
+  "cluster": "Home & family",
+  "hook": "day 2 of being home for break",
+  "clock": "10:06 AM",
+  "date": "Thursday, December 17",
+  "not_before": "2026-12-11",
+  "not_after": "2026-12-27",
+  "notifs": [
+   {
+    "app": "Messages",
+    "from": "mom",
+    "text": "can you pick up your brother at 3"
+   },
+   {
+    "app": "Messages",
+    "from": "dad",
+    "text": "the wifi password changed. ask your mother"
+   },
+   {
+    "app": "Messages",
+    "from": "tía carmen",
+    "text": "so are you seeing anyone?? :)"
+   },
+   {
+    "app": "Group",
+    "from": "friends from home",
+    "text": "who's back?? bar tonight"
+   }
+  ],
+  "caption": "what's the first text you get when you're home\nfor the tía question: \"nobody right now, school's been really good though. how's the new house?\"\nanswer, then hand the question back. works every time.\nsend this to whoever's going home\n#homefortheholidays #college #family"
+ },
+ {
+  "id": "n4-07",
+  "format": "notif_reel",
+  "boost": true,
+  "hook_pattern": "notif_story",
+  "cluster": "School stress & procrastination",
+  "hook": "finals week as told by my lock screen",
+  "clock": "11:48 PM",
+  "date": "Monday, December 14",
+  "not_before": "2026-12-04",
+  "not_after": "2026-12-18",
+  "notifs": [
+   {
+    "app": "Canvas",
+    "text": "Final Exam: tomorrow at 8:00 AM"
+   },
+   {
+    "app": "Screen Time",
+    "text": "daily average: 9h 41m"
+   },
+   {
+    "app": "Uber Eats",
+    "text": "your order is 2 minutes away"
+   },
+   {
+    "app": "Group",
+    "from": "study group",
+    "text": "wait is chapter 9 on it??"
+   }
+  ],
+  "caption": "how many finals do you have left\nemail your professor before the exam, not after.\n\"hi prof. ___, i'm behind on chapters 9 and 10. could i come to office hours wednesday?\"\nsend this to your study group\n#finalsweek #college #studytok"
+ },
+ {
+  "id": "n4-08",
+  "format": "notif_reel",
+  "boost": true,
+  "hook_pattern": "notif_story",
+  "cluster": "Home & family",
+  "hook": "the roommate texts you've learned to fear",
+  "clock": "6:52 PM",
+  "date": "Wednesday, December 9",
+  "notifs": [
+   {
+    "app": "Messages",
+    "from": "sam (roommate)",
+    "text": "hey quick thing"
+   },
+   {
+    "app": "Messages",
+    "from": "sam (roommate)",
+    "text": "nothing bad"
+   },
+   {
+    "app": "Messages",
+    "from": "sam (roommate)",
+    "text": "just the dishes"
+   },
+   {
+    "app": "Messages",
+    "from": "sam (roommate)",
+    "text": "and the thermostat"
+   }
+  ],
+  "caption": "what's your roommate's 'quick thing'\n\"quick thing\" is never quick.\nthe reply that keeps the peace: \"totally fair, doing them tonight. thermostat at 69 work for you?\"\nsend this to your roommate (or don't)\n#roommates #college #dorm"
+ },
+ {
+  "id": "n4-09",
+  "format": "notif_reel",
+  "boost": true,
+  "hook_pattern": "notif_story",
+  "cluster": "Loneliness & friendship",
+  "hook": "the notification your quiet friend is waiting for",
+  "clock": "3:05 PM",
+  "date": "Tuesday, December 8",
+  "notifs": [
+   {
+    "app": "Canvas",
+    "text": "you have 2 missing assignments"
+   },
+   {
+    "app": "Group",
+    "from": "the group chat",
+    "text": "47 new messages"
+   },
+   {
+    "app": "Messages",
+    "from": "maya",
+    "text": "hey you. no need to reply, just thinking about you"
+   }
+  ],
+  "caption": "who's your maya\ncopy maya. no question to answer, no pressure.\nif a friend tells you they're not ok, you can call or text 988 (US) together.\nsend this to the friend who's been quiet\n#friendship #checkonyourfriends #college"
+ },
+ {
+  "id": "n4-10",
+  "format": "notif_reel",
+  "boost": true,
+  "hook_pattern": "notif_story",
+  "cluster": "Post-grad & new city",
+  "hook": "first month in a new city, lock screen edition",
+  "clock": "8:14 PM",
+  "date": "Friday, December 4",
+  "notifs": [
+   {
+    "app": "Bank",
+    "text": "your balance is below $100"
+   },
+   {
+    "app": "LinkedIn",
+    "text": "3 people from your school started new positions"
+   },
+   {
+    "app": "Messages",
+    "from": "mom",
+    "text": "are you eating real food"
+   },
+   {
+    "app": "Calendar",
+    "text": "nothing scheduled this weekend"
+   }
+  ],
+  "caption": "how long have you been in your new city\nfriends in a new city come from repeating the same 3 people.\nthe text to the coworker you like: \"a few of us should get food after work thursday, you in?\"\nsend this to the friend who just moved\n#postgrad #newcity #adulting"
+ },
+ {
+  "id": "n4-11",
+  "format": "notif_reel",
+  "boost": true,
+  "hook_pattern": "notif_story",
+  "cluster": "Loneliness & friendship",
+  "hook": "when you forget a friend's birthday by one day",
+  "clock": "9:02 AM",
+  "date": "Saturday, December 5",
+  "notifs": [
+   {
+    "app": "Calendar",
+    "text": "jess's birthday",
+    "ago": "yesterday"
+   },
+   {
+    "app": "Instagram",
+    "text": "jess posted 14 photos",
+    "ago": "11h ago"
+   },
+   {
+    "app": "Group",
+    "from": "the group chat",
+    "text": "happy late bday jess!! (jess loved this)"
+   }
+  ],
+  "caption": "how many days late is your record\nlate is fine. excuses aren't.\nthe text: \"i'm a day late and not making an excuse. happy birthday, dinner's on me this week\"\nsend this to the friend you owe a birthday text\n#birthday #friendship #college"
+ },
+ {
+  "id": "n4-12",
+  "format": "notif_reel",
+  "boost": true,
+  "hook_pattern": "notif_story",
+  "cluster": "Money",
+  "hook": "the 3 notifications that make rent week",
+  "clock": "7:31 AM",
+  "date": "Monday, December 7",
+  "notifs": [
+   {
+    "app": "Bank",
+    "text": "rent payment of $1,140.00 scheduled for Dec 10"
+   },
+   {
+    "app": "Venmo",
+    "text": "jordan requested $46.13 for \"utilities\""
+   },
+   {
+    "app": "Messages",
+    "from": "dana (landlord)",
+    "text": "hi! reminder the lease renewal is due friday"
+   }
+  ],
+  "caption": "what's your rent\nyou can ask for more time. landlords say yes more than you'd think.\nthe text: \"hi dana, could i have until the 15th to decide on the renewal? want to get it right\"\nsend this to your roommate\n#rent #firstapartment #adulting"
+ },
+ {
+  "id": "n4-13",
+  "format": "notif_reel",
+  "boost": true,
+  "hook_pattern": "notif_story",
+  "cluster": "Social anxiety (class & social)",
+  "hook": "the best notification you'll get all week",
+  "clock": "6:03 PM",
+  "date": "Thursday, December 10",
+  "notifs": [
+   {
+    "app": "Calendar",
+    "text": "dinner w/ alex in 1 hour"
+   },
+   {
+    "app": "Messages",
+    "from": "alex",
+    "text": "hey would you hate me if we rescheduled"
+   }
+  ],
+  "caption": "be honest: who cancelled first\nthe relief is real and you're both feeling it.\nthe reply: \"omg no, same. next week, you pick the night\"\nsend this to the friend you cancel on (lovingly)\n#introvert #canceledplans #college"
+ },
+ {
+  "id": "n4-14",
+  "format": "notif_reel",
+  "boost": true,
+  "hook_pattern": "notif_story",
+  "cluster": "Future & feeling behind",
+  "hook": "every notification after a job interview",
+  "clock": "4:47 PM",
+  "date": "Friday, December 11",
+  "notifs": [
+   {
+    "app": "LinkedIn",
+    "text": "the recruiter viewed your profile",
+    "ago": "3d ago"
+   },
+   {
+    "app": "Mail",
+    "text": "Your application status has been updated",
+    "ago": "1h ago"
+   },
+   {
+    "app": "Messages",
+    "from": "mom",
+    "text": "so??? did they call"
+   },
+   {
+    "app": "Mail",
+    "text": "Thank you for your interest. After careful consideration...",
+    "ago": "now"
+   }
+  ],
+  "caption": "how many \"after careful consideration\"s this month\nthe follow-up that keeps the door open: \"thanks so much for the update. i'd love to be considered for future roles on the team\"\nrecruiters remember the people who send this.\nsend this to whoever's job hunting\n#jobhunting #internship #college"
+ }
 ]

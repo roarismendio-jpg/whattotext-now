@@ -35,7 +35,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 25,
+  "published_window": 24,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -428,25 +428,6 @@
       "hook": "the text to send your parents before you come home for break"
     },
     {
-      "id": "c04",
-      "format": "mail_carousel",
-      "hook_pattern": "exact_words",
-      "cluster": "School stress & procrastination",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-11-27T00:01:05.728252+00:00",
-      "permalink": "https://www.instagram.com/p/DgOV_Z_jYU4/",
-      "reach": 0,
-      "views": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "judged": true,
-      "hook": "the exact email to send a professor when you're drowning"
-    },
-    {
       "id": "n01",
       "format": "notes_carousel",
       "hook_pattern": "exact_words",
@@ -464,6 +445,25 @@
       "score": 0.0,
       "judged": true,
       "hook": "what to actually say in your first therapy session"
+    },
+    {
+      "id": "d01",
+      "format": "dont_send",
+      "hook_pattern": "dont_send",
+      "cluster": "Loneliness & friendship",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-01T18:10:43.922189+00:00",
+      "permalink": "https://www.instagram.com/p/Dgal3iriTso/",
+      "reach": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "skip_rate": null,
+      "score": 0.0,
+      "judged": true,
+      "hook": "don't send 'sorry if i upset you'"
     }
   ],
   "all_recent": [
@@ -874,23 +874,6 @@
       "skip_rate": 63.3,
       "score": 0.0,
       "hook": "the text to send your parents before you come home for break"
-    },
-    {
-      "id": "c04",
-      "format": "mail_carousel",
-      "hook_pattern": "exact_words",
-      "cluster": "School stress & procrastination",
-      "published_at": "2026-11-27T00:01:05.728252+00:00",
-      "permalink": "https://www.instagram.com/p/DgOV_Z_jYU4/",
-      "reach": 0,
-      "views": 0,
-      "likes": null,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "hook": "the exact email to send a professor when you're drowning"
     }
   ],
   "tests": [
@@ -1028,7 +1011,7 @@
     }
   ],
   "backlog_ready": 79,
-  "scheduled": 12,
+  "scheduled": 11,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [

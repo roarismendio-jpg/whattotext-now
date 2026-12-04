@@ -35,7 +35,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 24,
+  "published_window": 23,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -857,23 +857,6 @@
       "skip_rate": null,
       "score": 0.0,
       "hook": "how to tell your friends you can't do the gift exchange this year"
-    },
-    {
-      "id": "n04",
-      "format": "notes_carousel",
-      "hook_pattern": "list",
-      "cluster": "Loneliness & friendship",
-      "published_at": "2026-11-27T03:33:33.183548+00:00",
-      "permalink": "https://www.instagram.com/p/DgOuTiVm6GU/",
-      "reach": 0,
-      "views": 0,
-      "likes": null,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "hook": "questions to ask a new friend that aren't 'what's your major'"
     }
   ],
   "tests": [
@@ -1011,7 +994,7 @@
     }
   ],
   "backlog_ready": 79,
-  "scheduled": 11,
+  "scheduled": 10,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [

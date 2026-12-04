@@ -35,7 +35,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 23,
+  "published_window": 24,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -468,6 +468,23 @@
   ],
   "all_recent": [
     {
+      "id": "c03",
+      "format": "copy_carousel",
+      "hook_pattern": "what_to_text_back",
+      "cluster": "Getting help",
+      "published_at": "2026-12-04T03:37:49.295240+00:00",
+      "permalink": "https://www.instagram.com/p/DggwWnQoZ1e/",
+      "reach": 0,
+      "views": 0,
+      "likes": null,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "skip_rate": null,
+      "score": 0.0,
+      "hook": "what to text back when a friend says 'i'm not doing great'"
+    },
+    {
       "id": "b3t02",
       "format": "thread_reel",
       "hook_pattern": "story_thread",
@@ -508,13 +525,13 @@
       "cluster": "Loneliness & friendship",
       "published_at": "2026-12-03T18:16:00.348884+00:00",
       "permalink": "https://www.instagram.com/reel/DgfwBFyzM_c/",
-      "reach": 25,
-      "views": 27,
+      "reach": 27,
+      "views": 31,
       "likes": null,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 92.6,
+      "skip_rate": 86.7,
       "score": 0.0,
       "hook": "the group chat after someone suggests an actual plan"
     },
@@ -993,8 +1010,8 @@
       "result": null
     }
   ],
-  "backlog_ready": 79,
-  "scheduled": 10,
+  "backlog_ready": 74,
+  "scheduled": 15,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [

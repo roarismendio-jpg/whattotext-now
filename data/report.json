@@ -123,15 +123,15 @@
       "median": 0.0
     },
     "notif_reel x notif_story": {
-      "n": 1,
+      "n": 2,
       "mean": 0.0,
       "median": 0.0
     }
   },
   "arms_by_cluster": {
     "Loneliness & friendship": {
-      "n": 9,
-      "mean": 1.1744444444444444,
+      "n": 10,
+      "mean": 1.057,
       "median": 0.0
     },
     "Money": {

@@ -35,7 +35,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 25,
+  "published_window": 24,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -350,23 +350,23 @@
       "hook": "the apology text after you snapped at your roommate"
     },
     {
-      "id": "r02",
-      "format": "typing_reel",
-      "hook_pattern": "how_to_say_no",
-      "cluster": "Money",
+      "id": "b3t02",
+      "format": "thread_reel",
+      "hook_pattern": "story_thread",
+      "cluster": "Loneliness & friendship",
       "kind": "regular",
-      "pair": "P2",
-      "published_at": "2026-11-27T20:37:53.676590+00:00",
-      "permalink": "https://www.instagram.com/reel/DgQjgd8NWm-/",
-      "reach": 126,
-      "views": 188,
+      "pair": null,
+      "published_at": "2026-12-04T00:09:47.768498+00:00",
+      "permalink": "https://www.instagram.com/reel/DggYhQhueVR/",
+      "reach": 138,
+      "views": 180,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 50.0,
-      "score": 2.98,
-      "judged": true,
-      "hook": "how to say no to the group trip you can't afford"
+      "skip_rate": 40.6,
+      "score": 2.89,
+      "judged": false,
+      "hook": "how a dead group chat comes back to life"
     }
   ],
   "bottom_window": [
@@ -874,23 +874,6 @@
       "skip_rate": 46.8,
       "score": 0.0,
       "hook": "the text to send when a friend's gone quiet"
-    },
-    {
-      "id": "r02",
-      "format": "typing_reel",
-      "hook_pattern": "how_to_say_no",
-      "cluster": "Money",
-      "published_at": "2026-11-27T20:37:53.676590+00:00",
-      "permalink": "https://www.instagram.com/reel/DgQjgd8NWm-/",
-      "reach": 126,
-      "views": 188,
-      "likes": null,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 50.0,
-      "score": 2.98,
-      "hook": "how to say no to the group trip you can't afford"
     }
   ],
   "tests": [

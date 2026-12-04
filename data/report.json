@@ -35,7 +35,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 23,
+  "published_window": 24,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -468,6 +468,23 @@
   ],
   "all_recent": [
     {
+      "id": "b3t02",
+      "format": "thread_reel",
+      "hook_pattern": "story_thread",
+      "cluster": "Loneliness & friendship",
+      "published_at": "2026-12-04T00:09:47.768498+00:00",
+      "permalink": "https://www.instagram.com/reel/DggYhQhueVR/",
+      "reach": 138,
+      "views": 180,
+      "likes": null,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 40.6,
+      "score": 2.89,
+      "hook": "how a dead group chat comes back to life"
+    },
+    {
       "id": "n4-04",
       "format": "notif_reel",
       "hook_pattern": "notif_story",
@@ -491,13 +508,13 @@
       "cluster": "Loneliness & friendship",
       "published_at": "2026-12-03T18:16:00.348884+00:00",
       "permalink": "https://www.instagram.com/reel/DgfwBFyzM_c/",
-      "reach": 22,
-      "views": 23,
+      "reach": 25,
+      "views": 27,
       "likes": null,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 91.3,
+      "skip_rate": 92.6,
       "score": 0.0,
       "hook": "the group chat after someone suggests an actual plan"
     },

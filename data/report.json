@@ -35,7 +35,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 24,
+  "published_window": 23,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -409,25 +409,6 @@
       "hook": "what to text back when a friend says 'i'm not doing great'"
     },
     {
-      "id": "r05",
-      "format": "typing_reel",
-      "hook_pattern": "text_to_send_when",
-      "cluster": "Home & family",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-11-27T01:52:18.587039+00:00",
-      "permalink": "https://www.instagram.com/reel/DgOiryrSkgs/",
-      "reach": 120,
-      "views": 151,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 63.3,
-      "score": 0.0,
-      "judged": true,
-      "hook": "the text to send your parents before you come home for break"
-    },
-    {
       "id": "n01",
       "format": "notes_carousel",
       "hook_pattern": "exact_words",
@@ -464,6 +445,25 @@
       "score": 0.0,
       "judged": true,
       "hook": "don't send 'sorry if i upset you'"
+    },
+    {
+      "id": "x01",
+      "format": "number_carousel",
+      "hook_pattern": "number_first",
+      "cluster": "Loneliness & friendship",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-11-28T18:15:50.276886+00:00",
+      "permalink": "https://www.instagram.com/p/DgS4Fb7jtwl/",
+      "reach": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "skip_rate": null,
+      "score": 0.0,
+      "judged": true,
+      "hook": "70% of 18\u201334 year olds wish someone would check in on them"
     }
   ],
   "all_recent": [
@@ -857,23 +857,6 @@
       "skip_rate": null,
       "score": 0.0,
       "hook": "questions to ask a new friend that aren't 'what's your major'"
-    },
-    {
-      "id": "r05",
-      "format": "typing_reel",
-      "hook_pattern": "text_to_send_when",
-      "cluster": "Home & family",
-      "published_at": "2026-11-27T01:52:18.587039+00:00",
-      "permalink": "https://www.instagram.com/reel/DgOiryrSkgs/",
-      "reach": 120,
-      "views": 151,
-      "likes": null,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 63.3,
-      "score": 0.0,
-      "hook": "the text to send your parents before you come home for break"
     }
   ],
   "tests": [

@@ -35,7 +35,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 24,
+  "published_window": 25,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -123,15 +123,15 @@
       "median": 0.0
     },
     "notif_reel x notif_story": {
-      "n": 2,
+      "n": 3,
       "mean": 0.0,
       "median": 0.0
     }
   },
   "arms_by_cluster": {
     "Loneliness & friendship": {
-      "n": 10,
-      "mean": 1.057,
+      "n": 11,
+      "mean": 0.9609090909090909,
       "median": 0.0
     },
     "Money": {
@@ -468,6 +468,40 @@
   ],
   "all_recent": [
     {
+      "id": "n4-07",
+      "format": "notif_reel",
+      "hook_pattern": "notif_story",
+      "cluster": "School stress & procrastination",
+      "published_at": "2026-12-04T18:11:39.642530+00:00",
+      "permalink": "https://www.instagram.com/reel/DgiUUyUgZFa/",
+      "reach": 0,
+      "views": 0,
+      "likes": null,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 0.0,
+      "score": 0.0,
+      "hook": "finals week as told by my lock screen"
+    },
+    {
+      "id": "n4-05",
+      "format": "notif_reel",
+      "hook_pattern": "notif_story",
+      "cluster": "Sleep & night thoughts",
+      "published_at": "2026-12-04T15:27:58.889878+00:00",
+      "permalink": "https://www.instagram.com/reel/DgiBllNIOWB/",
+      "reach": 101,
+      "views": 135,
+      "likes": null,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 64.8,
+      "score": 0.0,
+      "hook": "your phone at 2am, being no help at all"
+    },
+    {
       "id": "c03",
       "format": "copy_carousel",
       "hook_pattern": "what_to_text_back",
@@ -525,13 +559,13 @@
       "cluster": "Loneliness & friendship",
       "published_at": "2026-12-03T18:16:00.348884+00:00",
       "permalink": "https://www.instagram.com/reel/DgfwBFyzM_c/",
-      "reach": 33,
-      "views": 40,
+      "reach": 35,
+      "views": 42,
       "likes": null,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 83.3,
+      "skip_rate": 81.6,
       "score": 0.0,
       "hook": "the group chat after someone suggests an actual plan"
     },
@@ -857,23 +891,6 @@
       "skip_rate": 50.0,
       "score": 2.98,
       "hook": "how to say no to the group trip you can't afford"
-    },
-    {
-      "id": "b2c02",
-      "format": "copy_carousel",
-      "hook_pattern": "how_to_say_no",
-      "cluster": "Money",
-      "published_at": "2026-11-27T18:16:16.156116+00:00",
-      "permalink": "https://www.instagram.com/p/DgQTUtYjZpV/",
-      "reach": 0,
-      "views": 0,
-      "likes": null,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "hook": "how to tell your friends you can't do the gift exchange this year"
     }
   ],
   "tests": [

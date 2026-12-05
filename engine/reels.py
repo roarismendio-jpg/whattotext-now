@@ -111,7 +111,7 @@ def draw_header(d, th, name):
     d.text((40, 70), "‹", font=S.font("Regular", 72), fill=S.BLUE)
     cx, r = W // 2, 52
     d.ellipse((cx - r, 50, cx + r, 50 + 2 * r), fill=th["avatar"])
-    ini = (name.strip()[:1] or "?").upper()
+    ini = (next((ch for ch in name if ch.isalpha()), "") or "?").upper()  # "(312) 555..." -> "?" not "("
     fi = S.font("SemiBold", 48)
     d.text((cx - d.textlength(ini, font=fi) / 2, 50 + r - 30), ini, font=fi, fill="white")
     fn = S.font("Regular", 30)

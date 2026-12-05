@@ -108,3 +108,90 @@ def render(seconds, out_mp4: Path, w=1080, h=640, seed=0):
     wav = out_mp4.with_suffix(".wav")
     _tone_track(bounces, seconds, wav, seed)
     return out_mp4, wav
+
+
+# ---- style 2: "escape the ring": a spinning ring with a gap; every ball that escapes spawns two more ----
+
+def simulate_escape(seconds, w, h, seed, cap=70):
+    rng = random.Random(seed)
+    cx, cy, R = w / 2, h / 2 + 12, min(w, h) / 2 - 40
+    gap = math.radians(rng.uniform(52, 64))  # wide enough that the first escape comes in ~2s
+    spin = rng.choice([-1, 1]) * rng.uniform(1.0, 1.5)
+    br = R * 0.065
+    g = R * 2.0
+    steps, dt = 6, 1 / FPS / 6
+    rnd = lambda: np.array([math.cos(a := rng.uniform(0, 2 * math.pi)), math.sin(a)]) * R * rng.uniform(1.4, 1.9)
+    P = np.array([[cx - 20, cy - R * 0.2], [cx + 20, cy - R * 0.1]])
+    V = np.array([rnd(), rnd()])
+    H = np.array([rng.random(), rng.random()])
+    frames, bounces, escapes = [], [], []
+    count = 2
+    for fi in range(int(seconds * FPS)):
+        t = fi / FPS
+        rot = (spin * t) % (2 * math.pi)
+        for _ in range(steps):
+            V[:, 1] += g * dt
+            P += V * dt
+            D = P - np.array([cx, cy])
+            dist = np.hypot(D[:, 0], D[:, 1])
+            ang = (np.arctan2(D[:, 1], D[:, 0]) - rot) % (2 * math.pi)
+            in_gap = ang < gap
+            hit = (dist + br >= R) & (dist < R + br) & ~in_gap
+            for i in np.nonzero(hit)[0]:
+                n = D[i] / dist[i]
+                V[i] = V[i] - 2 * (V[i] @ n) * n
+                sp = np.hypot(*V[i])
+                V[i] = V[i] / sp * max(sp, R * 1.7)
+                P[i] = np.array([cx, cy]) + n * (R - br - 0.5)
+                if not bounces or t - bounces[-1] > 0.06:
+                    bounces.append(t)
+            gone = dist > R + br * 3
+            if gone.any():
+                keep = ~gone
+                k = int(gone.sum())
+                P, V, H = P[keep], V[keep], H[keep]
+                new = min(2 * k, max(cap - len(P), 0))
+                if new:
+                    P = np.vstack([P, np.tile([cx, cy - R * 0.15], (new, 1)) + np.array([[rng.uniform(-8, 8), rng.uniform(-8, 8)] for _ in range(new)])])
+                    V = np.vstack([V, np.array([rnd() for _ in range(new)])])
+                    H = np.concatenate([H, np.array([rng.random() for _ in range(new)])])
+                count += new
+                escapes.append(t)
+                if len(P) == 0:
+                    P, V, H = np.array([[cx, cy]]), np.array([rnd()]), np.array([rng.random()])
+        frames.append((rot, P.copy(), H.copy(), count))
+    return frames, bounces, escapes, (cx, cy, R, gap, br)
+
+
+def render_escape(seconds, out_mp4: Path, w=1080, h=640, seed=0):
+    from engine import screens as S
+    rng = random.Random(seed + 7)
+    st = _styles(rng)
+    frames, bounces, escapes, (cx, cy, R, gap, br) = simulate_escape(seconds, w, h, seed)
+    f = S.font("Bold", 40)
+    proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
+                             "-s", f"{w}x{h}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
+                             "-crf", "20", "-pix_fmt", "yuv420p", str(out_mp4)], stdin=subprocess.PIPE)
+    for rot, P, Hs, count in frames:
+        frame = Image.new("RGB", (w, h), st["bg"])
+        d = ImageDraw.Draw(frame)
+        a0 = math.degrees(rot + gap)
+        d.arc((cx - R - 5, cy - R - 5, cx + R + 5, cy + R + 5), start=a0, end=a0 + 360 - math.degrees(gap),
+              fill=st["ring"], width=9)
+        for (x, y), hu in zip(P, Hs):
+            col = tuple(int(c * 255) for c in colorsys.hsv_to_rgb(hu, st["sat"], st["val"]))
+            d.ellipse((x - br, y - br, x + br, y + br), fill=col)
+        label = f"balls: {count}"
+        d.text((w - 40 - d.textlength(label, font=f), 26), label, font=f, fill=st["ring"])
+        proc.stdin.write(frame.tobytes())
+    proc.stdin.close()
+    proc.wait()
+    wav = out_mp4.with_suffix(".wav")
+    # pings on bounces, a higher double note on every escape
+    _tone_track(sorted(bounces + escapes), seconds, wav, seed)
+    return out_mp4, wav
+
+
+def render_any(seconds, out_mp4: Path, w=1080, h=640, seed=0, style=None):
+    style = style or ("escape" if seed % 2 else "grow")
+    return (render_escape if style == "escape" else render)(seconds, out_mp4, w, h, seed)

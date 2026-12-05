@@ -369,6 +369,26 @@ def _rerender_if_renderer_changed():
     log(f"renderer v{RENDER_V}: {n} unpublished posts queued to re-render")
 
 
+SPLIT_V = "2"  # story_split renderer version: bumping it re-renders only story_split posts not due in the next 2h
+
+
+def _rerender_split_if_changed():
+    c = db.conn()
+    row = c.execute("select v from kv where k='split_v'").fetchone()
+    if (row["v"] if row else None) == SPLIT_V:
+        return
+    soon = datetime.now(timezone.utc) + timedelta(hours=2)
+    n = 0
+    for r in c.execute("select id, status, scheduled_at from posts where format='story_split' "
+                       "and status in ('ready','scheduled')").fetchall():
+        if r["status"] == "ready" or datetime.fromisoformat(r["scheduled_at"]) > soon:  # datetimes, not strings
+            c.execute("update posts set status='draft', scheduled_at=null where id=?", (r["id"],))
+            n += 1
+    c.execute("insert or replace into kv(k, v) values('split_v', ?)", (SPLIT_V,))
+    c.commit()
+    log(f"story_split v{SPLIT_V}: {n} posts queued to re-render")
+
+
 def cmd_ci():
     """One GitHub Actions run: restore encrypted state, import content, tick, save state, push."""
     import os
@@ -385,6 +405,7 @@ def cmd_ci():
     for f in sorted((ROOT / "content").glob("*.json")):
         cmd_import(str(f))
     _rerender_if_renderer_changed()
+    _rerender_split_if_changed()
     if tok:
         cmd_tick()
     else:

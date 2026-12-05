@@ -13,6 +13,19 @@ import requests
 from . import config
 
 
+
+def _sync_push(git, must=True, tries=5):
+    """Pull (rebase, autostash: the runner always has a dirty log/db) then push; retry when main moved meanwhile."""
+    import time
+    for i in range(tries):
+        subprocess.run(git + ["pull", "-q", "--rebase", "--autostash", "origin", "main"], check=False)
+        if subprocess.run(git + ["push", "-q", "origin", "HEAD:main"]).returncode == 0:
+            return True
+        time.sleep(3 + 4 * i)
+    if must:
+        raise RuntimeError("git push failed after retries")
+    return False
+
 def publish_batch(groups):
     """groups: {subdir: [paths]} -> {subdir: [urls]}. One commit, one push, one wait."""
     repo = Path(config.get("MEDIA_REPO_DIR", ".")).expanduser()
@@ -30,8 +43,7 @@ def publish_batch(groups):
     git = ["git", "-C", str(repo)]
     subprocess.run(git + ["add", "media"], check=True)
     subprocess.run(git + ["commit", "-q", "-m", f"media: {len(out)} posts"], check=False)
-    subprocess.run(git + ["pull", "-q", "--rebase", "origin", "main"], check=False)
-    subprocess.run(git + ["push", "-q", "origin", "HEAD:main"], check=True)
+    _sync_push(git)
     wait_live([u for us in out.values() for u in us], timeout=900)
     return out
 
@@ -84,5 +96,5 @@ def prune(keep_days=10):
         git = ["git", "-C", str(repo.parent)]
         subprocess.run(git + ["add", "-A", "media"], check=True)
         subprocess.run(git + ["commit", "-q", "-m", "prune old media"], check=False)
-        subprocess.run(git + ["push", "-q", "origin", "HEAD:main"], check=False)
+        _sync_push(git, must=False)
     return removed

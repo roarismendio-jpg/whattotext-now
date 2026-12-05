@@ -15,6 +15,7 @@
 """
 import argparse
 import json
+import subprocess
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -27,6 +28,19 @@ LOG = ROOT / "data" / "engine.log"
 REQUIRED = {"id", "format", "cluster", "hook_pattern", "hook", "caption"}
 CAROUSELS = {"copy_carousel", "mail_carousel", "notes_carousel", "dont_send", "number_carousel"}
 
+
+
+def _sync_push(git, must=True, tries=5):
+    """Pull (rebase, autostash: the runner always has a dirty log/db) then push; retry when main moved meanwhile."""
+    import time
+    for i in range(tries):
+        subprocess.run(git + ["pull", "-q", "--rebase", "--autostash", "origin", "main"], check=False)
+        if subprocess.run(git + ["push", "-q", "origin", "HEAD:main"]).returncode == 0:
+            return True
+        time.sleep(3 + 4 * i)
+    if must:
+        raise RuntimeError("git push failed after retries")
+    return False
 
 def log(msg):
     line = f"{datetime.now(planner.TZ):%Y-%m-%d %H:%M} {msg}"
@@ -395,8 +409,7 @@ def cmd_ci():
     keep = [p for p in keep if (ROOT / p).exists()]  # a missing path makes `git add` add nothing at all
     subprocess.run(git + ["add", "--"] + keep, check=True)
     subprocess.run(git + ["commit", "-q", "-m", "state"], check=False)
-    subprocess.run(git + ["pull", "-q", "--rebase", "origin", "main"], check=False)
-    subprocess.run(git + ["push", "-q", "origin", "HEAD:main"], check=True)
+    _sync_push(git)
 
 
 def cmd_status():

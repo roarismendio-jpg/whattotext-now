@@ -35,7 +35,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 24,
+  "published_window": 25,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -270,6 +270,25 @@
       "score": 3.56,
       "judged": true,
       "hook": "how a friendship comes back, in 4 texts"
+    },
+    {
+      "id": "b3t02",
+      "format": "thread_reel",
+      "hook_pattern": "story_thread",
+      "cluster": "Loneliness & friendship",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-04T00:09:47.768498+00:00",
+      "permalink": "https://www.instagram.com/reel/DggYhQhueVR/",
+      "reach": 138,
+      "views": 180,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 40.6,
+      "score": 2.89,
+      "judged": true,
+      "hook": "how a dead group chat comes back to life"
     }
   ],
   "top_window": [
@@ -468,6 +487,23 @@
   ],
   "all_recent": [
     {
+      "id": "b3r07",
+      "format": "typing_reel",
+      "hook_pattern": "dont_send",
+      "cluster": "Money",
+      "published_at": "2026-12-05T00:04:48.510905+00:00",
+      "permalink": "https://www.instagram.com/reel/Dgi8vt1qb2j/",
+      "reach": 0,
+      "views": 10,
+      "likes": null,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 0.0,
+      "score": 0.0,
+      "hook": "don't say 'maybe' to the trip you can't afford"
+    },
+    {
       "id": "n03",
       "format": "notes_carousel",
       "hook_pattern": "how_to",
@@ -508,13 +544,13 @@
       "cluster": "Sleep & night thoughts",
       "published_at": "2026-12-04T15:27:58.889878+00:00",
       "permalink": "https://www.instagram.com/reel/DgiBllNIOWB/",
-      "reach": 102,
-      "views": 136,
+      "reach": 103,
+      "views": 137,
       "likes": null,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 64.2,
+      "skip_rate": 64.5,
       "score": 0.0,
       "hook": "your phone at 2am, being no help at all"
     },

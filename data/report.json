@@ -1057,8 +1057,8 @@
       "result": null
     }
   ],
-  "backlog_ready": 0,
-  "scheduled": 0,
+  "backlog_ready": 112,
+  "scheduled": 11,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [
@@ -1204,6 +1204,19 @@
     "pov: your sibling texts the night before you're both home",
     "pov: the trip is $400 and you have $90",
     "pov: it's 2am and you want to text your ex",
-    "pov: you're the friend who studies best on facetime"
+    "pov: you're the friend who studies best on facetime",
+    "the group chat, ep 1: dev just left the chat",
+    "the group chat, ep 2: texting dev after he left",
+    "the group chat, ep 3: maya wants the tea on dev",
+    "the group chat, ep 4: jordan noticed the budget changed",
+    "the group chat, ep 5: adding dev back",
+    "the group chat, ep 6: jordan's news",
+    "the group chat, ep 7: maya is mad at jordan",
+    "the group chat, ep 8: the night before the last final",
+    "the group chat, ep 9: dev finally says it",
+    "the group chat, ep 10: how dev tells the group",
+    "the group chat, ep 11: dev told everyone",
+    "the group chat, ep 12: jordan's last week",
+    "the group chat, finale: the last text of the semester"
   ]
 }

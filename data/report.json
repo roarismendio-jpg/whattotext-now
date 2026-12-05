@@ -1101,8 +1101,8 @@
       "result": null
     }
   ],
-  "backlog_ready": 137,
-  "scheduled": 14,
+  "backlog_ready": 155,
+  "scheduled": 2,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [
@@ -1291,6 +1291,12 @@
     "pov: you wave back at someone who wasn't waving at you",
     "pov: your childhood best friend texts you after 6 years",
     "pov: you send your friend a 'rate my day' and it's bad",
-    "pov: your grandpa texts you for the first time ever"
+    "pov: your grandpa texts you for the first time ever",
+    "pov: your best friend has texted you '4:44' every day at 4:44 for a year",
+    "pov: your dad has texted you one word every morning for a month",
+    "pov: you get a text from your own number",
+    "pov: your little brother asks you how to text a girl",
+    "pov: you find out your friends have a group chat called 'operation sofia'",
+    "pov: a stranger texts your mom from your phone"
   ]
 }

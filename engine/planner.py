@@ -127,10 +127,7 @@ def plan(c, days=2, seed=None):
         extra = {}
         for r in c.execute("select id, scheduled_at from posts where status='scheduled' and kind='regular' and scheduled_at > ? "
                            "and format not in ('typing_reel','thread_reel','notif_reel') order by scheduled_at", (soon,)).fetchall():
-            d = r["scheduled_at"][:10]
-            if extra.get(d):
-                c.execute("update posts set status='ready', scheduled_at=null where id=?", (r["id"],))
-            extra[d] = True
+            c.execute("update posts set status='ready', scheduled_at=null where id=?", (r["id"],))
     for dd in range(days + 1):
         day = (today + timedelta(days=dd)).isoformat()
         taken = {r["scheduled_at"] for r in c.execute("select scheduled_at from posts where scheduled_at like ?", (f"{day}%",))}
@@ -156,8 +153,8 @@ def plan(c, days=2, seed=None):
                               if json.loads(r["spec"]).get("boost"))
             if boosted and day_boosted < 2:  # "boost" = a new bet we want data on fast: up to 2 of the day's slots,
                 cands = boosted              # the rest stays with the bandit so there's always a comparison
-            if kind == "regular" and not trials_on and non_reels >= 1:
-                cands = [p for p in cands if p["format"] in REEL_FORMATS] or cands
+            if kind == "regular" and not trials_on:  # carousels: 0 reach on all 12 posted pre-200 -> reels only
+                cands = [p for p in cands if p["format"] in REEL_FORMATS]
             if not cands:
                 continue
             p = pick(cands, stats, rnd, config.EXPLORE_SHARE)

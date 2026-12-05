@@ -127,6 +127,7 @@
  },
  {
   "id": "b3t03",
+  "boost": true,
   "format": "thread_reel",
   "cluster": "School stress & procrastination",
   "hook_pattern": "story_thread",
@@ -186,6 +187,7 @@
  },
  {
   "id": "b3t04",
+  "boost": true,
   "format": "thread_reel",
   "cluster": "Home & family",
   "hook_pattern": "story_thread",
@@ -251,6 +253,7 @@
  },
  {
   "id": "b3t05",
+  "boost": true,
   "format": "thread_reel",
   "cluster": "Post-grad & new city",
   "hook_pattern": "story_thread",
@@ -671,6 +674,7 @@
  },
  {
   "id": "b3x-fmt-b",
+  "boost": true,
   "format": "thread_reel",
   "cluster": "Loneliness & friendship",
   "hook_pattern": "text_to_send_when",

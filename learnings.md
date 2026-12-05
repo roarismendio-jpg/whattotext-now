@@ -33,3 +33,9 @@
 - every reel, all formats and hooks, lands at 103-118 reach (n=11); notif_reel n=2 at 107 each, skip 55-61%. No shares, saves, likes or follows yet. Profile status: no reach limits.
 - read: we're inside Instagram's fixed first test pool (~100 viewers) and nothing has outperformed in it yet. The bandit can't separate arms on this data.
 - DECISION: 5 reels a day (more test pools = more shots), every caption opens with a one-tap comment question.
+
+## 2026-12-04
+- notif_reel loses on watch: 3-second skip 54-90% (avg ~71%, n=6) vs thread_reel ~49% (n=3) and typing_reel ~52% (n=6). Reach is the same ~105 test pool for all. Boost moved from the 11 queued notif reels to 4 thread reels.
+- thread_reel b3t02 is the best post so far: 138 reach, 40.6% skip. The story opening (a real thread with a reply coming) holds people better than a lock screen.
+- carousels/notes/dont_send: 0 reach on every one posted pre-200 (n=12). Planner now posts reels only until 200 followers.
+- still 0 shares, 0 follows after ~30 posts. The bottleneck is the first 3 seconds; next batch must open mid-story, not on a hook card.

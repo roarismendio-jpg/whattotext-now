@@ -2,7 +2,6 @@
  {
   "id": "n4-01",
   "format": "notif_reel",
-  "boost": true,
   "hook_pattern": "notif_story",
   "cluster": "School stress & procrastination",
   "hook": "the 4 notifications that end every sunday",
@@ -32,7 +31,6 @@
  {
   "id": "n4-02",
   "format": "notif_reel",
-  "boost": true,
   "hook_pattern": "notif_story",
   "cluster": "Loneliness & friendship",
   "hook": "how a friendship ends without anyone deciding to",
@@ -66,7 +64,6 @@
  {
   "id": "n4-03",
   "format": "notif_reel",
-  "boost": true,
   "hook_pattern": "notif_story",
   "cluster": "Loneliness & friendship",
   "hook": "the group chat after someone suggests an actual plan",
@@ -105,7 +102,6 @@
  {
   "id": "n4-04",
   "format": "notif_reel",
-  "boost": true,
   "hook_pattern": "notif_story",
   "cluster": "Money",
   "hook": "when someone owes you $68 and you're too awkward to ask",
@@ -138,7 +134,6 @@
  {
   "id": "n4-05",
   "format": "notif_reel",
-  "boost": true,
   "hook_pattern": "notif_story",
   "cluster": "Sleep & night thoughts",
   "hook": "your phone at 2am, being no help at all",
@@ -168,7 +163,6 @@
  {
   "id": "n4-06",
   "format": "notif_reel",
-  "boost": true,
   "hook_pattern": "notif_story",
   "cluster": "Home & family",
   "hook": "day 2 of being home for break",
@@ -203,7 +197,6 @@
  {
   "id": "n4-07",
   "format": "notif_reel",
-  "boost": true,
   "hook_pattern": "notif_story",
   "cluster": "School stress & procrastination",
   "hook": "finals week as told by my lock screen",
@@ -235,7 +228,6 @@
  {
   "id": "n4-08",
   "format": "notif_reel",
-  "boost": true,
   "hook_pattern": "notif_story",
   "cluster": "Home & family",
   "hook": "the roommate texts you've learned to fear",
@@ -268,7 +260,6 @@
  {
   "id": "n4-09",
   "format": "notif_reel",
-  "boost": true,
   "hook_pattern": "notif_story",
   "cluster": "Loneliness & friendship",
   "hook": "the notification your quiet friend is waiting for",
@@ -295,7 +286,6 @@
  {
   "id": "n4-10",
   "format": "notif_reel",
-  "boost": true,
   "hook_pattern": "notif_story",
   "cluster": "Post-grad & new city",
   "hook": "first month in a new city, lock screen edition",
@@ -325,7 +315,6 @@
  {
   "id": "n4-11",
   "format": "notif_reel",
-  "boost": true,
   "hook_pattern": "notif_story",
   "cluster": "Loneliness & friendship",
   "hook": "when you forget a friend's birthday by one day",
@@ -353,7 +342,6 @@
  {
   "id": "n4-12",
   "format": "notif_reel",
-  "boost": true,
   "hook_pattern": "notif_story",
   "cluster": "Money",
   "hook": "the 3 notifications that make rent week",
@@ -379,7 +367,6 @@
  {
   "id": "n4-13",
   "format": "notif_reel",
-  "boost": true,
   "hook_pattern": "notif_story",
   "cluster": "Social anxiety (class & social)",
   "hook": "the best notification you'll get all week",
@@ -401,7 +388,6 @@
  {
   "id": "n4-14",
   "format": "notif_reel",
-  "boost": true,
   "hook_pattern": "notif_story",
   "cluster": "Future & feeling behind",
   "hook": "every notification after a job interview",

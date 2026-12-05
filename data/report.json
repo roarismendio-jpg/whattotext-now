@@ -100,6 +100,11 @@
       "mean": 0.0,
       "median": 0.0
     },
+    "notes_carousel x how_to": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
+    },
     "notes_carousel x list": {
       "n": 1,
       "mean": 0.0,
@@ -143,8 +148,8 @@
   },
   "arms_by_cluster": {
     "Loneliness & friendship": {
-      "n": 12,
-      "mean": 1.1216666666666666,
+      "n": 13,
+      "mean": 1.0353846153846153,
       "median": 0.0
     },
     "Money": {
@@ -503,14 +508,14 @@
       "hook": "don't send 'sorry if i upset you'"
     },
     {
-      "id": "c07",
-      "format": "copy_carousel",
+      "id": "n03",
+      "format": "notes_carousel",
       "hook_pattern": "how_to",
-      "cluster": "Post-grad & new city",
+      "cluster": "Loneliness & friendship",
       "kind": "regular",
       "pair": null,
-      "published_at": "2026-11-29T18:11:09.996832+00:00",
-      "permalink": "https://www.instagram.com/p/DgVcWBIDQ3U/",
+      "published_at": "2026-12-04T21:08:25.184016+00:00",
+      "permalink": "https://www.instagram.com/p/DgiolpjkohA/",
       "reach": 0,
       "views": 0,
       "shares": 0,
@@ -519,7 +524,7 @@
       "skip_rate": null,
       "score": 0.0,
       "judged": true,
-      "hook": "how to tell your manager you're overwhelmed (without sounding like you can't handle it)"
+      "hook": "how to eat alone in the dining hall (and actually be ok with it)"
     }
   ],
   "all_recent": [

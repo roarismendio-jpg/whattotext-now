@@ -1,0 +1,801 @@
+[
+ {
+  "id": "s9-01",
+  "format": "story_split",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: your friend has been 'busy' every weekend for 2 months",
+  "contact": "lena",
+  "context": [
+   {
+    "from": "me",
+    "text": "brunch saturday?",
+    "stamp": "Last week"
+   },
+   {
+    "from": "them",
+    "text": "busy, sorry!!"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 6:02 PM"
+   },
+   {
+    "them": "can't this weekend either, sorry!!"
+   },
+   {
+    "t": "lena that's 9 weekends"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "i know i know"
+   },
+   {
+    "t": "did i do something"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "no!! i promise"
+   },
+   {
+    "t": "then what"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "ok you can't tell anyone"
+   },
+   {
+    "them": "i've been learning to drive. i'm 22 and i was embarrassed"
+   },
+   {
+    "t": "LENA"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "i passed this morning"
+   },
+   {
+    "them": "so this weekend i'm picking YOU up"
+   }
+  ],
+  "caption": "who's been secretly busy\n\nsometimes 'busy' is just embarrassed.\n\nsend this to your lena\n\n#friendship #drivingtest #friends",
+  "theme": "dark"
+ },
+ {
+  "id": "s9-02",
+  "format": "story_split",
+  "cluster": "Home & family",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: your mom accidentally sends a voice memo meant for your aunt",
+  "contact": "mom",
+  "context": [
+   {
+    "from": "them",
+    "text": "did you get the package",
+    "stamp": "Thursday"
+   },
+   {
+    "from": "me",
+    "text": "yes thank you!"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 12:44 PM"
+   },
+   {
+    "them": "[voice memo · 0:52]"
+   },
+   {
+    "t": "mom i think that was for tia rosa"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "DON'T LISTEN"
+   },
+   {
+    "t": "too late"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "how much did you hear"
+   },
+   {
+    "t": "the part where you said you're proud of me and i don't call enough"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "well"
+   },
+   {
+    "them": "both are true"
+   },
+   {
+    "t": "calling you right now"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "finally"
+   }
+  ],
+  "caption": "when did you last call your mom\n\nthe voice memo said what the texts never do.\n\nsend this to your mom\n\n#mom #family #callyourmom",
+  "theme": "light"
+ },
+ {
+  "id": "s9-03",
+  "format": "story_split",
+  "cluster": "School stress & procrastination",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: your professor emails 'quick question about your final' at 11pm",
+  "contact": "rachel (roommate)",
+  "context": [
+   {
+    "from": "them",
+    "text": "how was the final",
+    "stamp": "Tuesday"
+   },
+   {
+    "from": "me",
+    "text": "don't ask"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 11:06 PM"
+   },
+   {
+    "t": "my professor just emailed 'quick question about your final'"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "open it"
+   },
+   {
+    "t": "i can't. what if i failed"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "open it"
+   },
+   {
+    "t": "opening"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "t": "..."
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "WELL"
+   },
+   {
+    "t": "she wants to know if she can use my essay as the example for next year's class"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "i'm screaming"
+   },
+   {
+    "t": "i almost threw up for nothing"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "what's the scariest email subject line\n\nthe 'quick question' email always means the worst. until it doesn't.\n\nsend this to someone with a final this week\n\n#finals #college #professor",
+  "theme": "dark"
+ },
+ {
+  "id": "s9-04",
+  "format": "story_split",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: someone keeps leaving coffee on your desk at the library",
+  "contact": "mia",
+  "context": [
+   {
+    "from": "them",
+    "text": "library 3rd floor?",
+    "stamp": "Yesterday"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 3:15 PM"
+   },
+   {
+    "t": "someone left a coffee on my library desk again"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "that's day 4"
+   },
+   {
+    "t": "it has my exact order on it"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "who knows your order"
+   },
+   {
+    "t": "only you and the barista"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "not me"
+   },
+   {
+    "t": "then i'm being stalked by a kind person"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "check the cup"
+   },
+   {
+    "t": "it says 'you look stressed. good luck on finals. -the night shift barista'"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "who knows your coffee order by heart\n\nsmall kindness, finals week edition.\n\nsend this to someone who needs a coffee\n\n#finals #kindness #library",
+  "theme": "dark"
+ },
+ {
+  "id": "s9-05",
+  "format": "story_split",
+  "cluster": "Money",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: your friend owes you $40 and just posted from a concert",
+  "contact": "chris",
+  "context": [
+   {
+    "from": "them",
+    "text": "i'll venmo you tomorrow!!",
+    "stamp": "Oct 14"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 10:22 PM"
+   },
+   {
+    "t": "how's the concert"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "how did you know"
+   },
+   {
+    "t": "you posted 6 stories"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "oh"
+   },
+   {
+    "t": "remember the $40 from october"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "i was literally about to send it"
+   },
+   {
+    "t": "chris"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "ok sending now"
+   },
+   {
+    "stamp": "Chris sent you $40"
+   },
+   {
+    "them": "plus $5 interest because i'm a good person"
+   },
+   {
+    "t": "you owe me 5 more stories of the encore"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "who owes you money right now\n\nthe exact words: \"remember the $40 from october?\" no apology needed.\n\nsend this to the one who owes you\n\n#money #venmo #friends",
+  "theme": "dark"
+ },
+ {
+  "id": "s9-06",
+  "format": "story_split",
+  "cluster": "Home & family",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: you come home for break and your dog doesn't recognize you",
+  "contact": "mom",
+  "context": [
+   {
+    "from": "me",
+    "text": "landing at 4!",
+    "stamp": "Today 12:10 PM"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 4:48 PM"
+   },
+   {
+    "t": "mom why is buddy barking at me"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "he doesn't know you"
+   },
+   {
+    "t": "i've been gone 3 months"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "you've changed"
+   },
+   {
+    "t": "he's hiding behind the couch"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "give him your hoodie"
+   },
+   {
+    "t": "he's sniffing it"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "t": "HE'S DOING THE SPIN"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "he remembered"
+   },
+   {
+    "them": "now come hug your mother, i also didn't recognize you"
+   }
+  ],
+  "caption": "who missed you more, your dog or your mom\n\ncoming home for break, round one.\n\nsend this to someone going home this week\n\n#dog #winterbreak #home",
+  "theme": "light"
+ },
+ {
+  "id": "s9-07",
+  "format": "story_split",
+  "cluster": "Social anxiety (class & social)",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: you wave back at someone who wasn't waving at you",
+  "contact": "jo",
+  "context": [
+   {
+    "from": "them",
+    "text": "lunch at 1?",
+    "stamp": "Today 11:40 AM"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 1:33 PM"
+   },
+   {
+    "t": "i need to transfer schools"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "what happened"
+   },
+   {
+    "t": "someone waved at me in the dining hall. i waved back. full wave"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "and?"
+   },
+   {
+    "t": "she was waving at the person behind me"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "lol"
+   },
+   {
+    "t": "it gets worse"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "how"
+   },
+   {
+    "t": "the person behind me was her girlfriend. they both waved at me after. out of pity"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "this is the best thing you've ever told me"
+   }
+  ],
+  "caption": "what's your most embarrassing wave\n\nthe full wave. we've all done the full wave.\n\nsend this to someone who'd do this\n\n#awkward #college #socialanxiety",
+  "theme": "dark"
+ },
+ {
+  "id": "s9-08",
+  "format": "story_split",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: your childhood best friend texts you after 6 years",
+  "contact": "unknown",
+  "context": [],
+  "script": [
+   {
+    "stamp": "Today 9:17 PM"
+   },
+   {
+    "them": "is this still the number of the kid who gave me half his sandwich every day in 3rd grade"
+   },
+   {
+    "t": "...daniel??"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "YES"
+   },
+   {
+    "t": "how did you find me"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "your mom still has the same landline"
+   },
+   {
+    "t": "of course she does"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "i'm in your city next week for work"
+   },
+   {
+    "them": "i owe you about 180 sandwiches"
+   },
+   {
+    "t": "i'll take it in tacos"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "deal. some things don't change"
+   }
+  ],
+  "caption": "who do you owe 180 sandwiches\n\nsome friendships pick up exactly where they left off.\n\nsend this to your oldest friend\n\n#friendship #childhoodfriends #reunion",
+  "theme": "dark"
+ },
+ {
+  "id": "s9-09",
+  "format": "story_split",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: you send your friend a 'rate my day' and it's bad",
+  "contact": "nina",
+  "context": [
+   {
+    "from": "them",
+    "text": "how's the week going",
+    "stamp": "Monday"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 7:55 PM"
+   },
+   {
+    "t": "rate my day: missed the bus, spilled coffee, failed a quiz, rained on"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "2/10"
+   },
+   {
+    "t": "wow"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "the 2 is for still texting me"
+   },
+   {
+    "t": "thanks"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "ok i'm upgrading it"
+   },
+   {
+    "them": "i'm at your door with soup and the bad movie we love"
+   },
+   {
+    "t": "you're lying"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "open the door"
+   },
+   {
+    "them": "8/10. final answer"
+   }
+  ],
+  "caption": "who would show up at your door\n\nbad days get a little better when you say them out loud.\n\nsend this to the friend who'd bring soup\n\n#baddays #friendship #wholesome",
+  "theme": "dark"
+ },
+ {
+  "id": "s9-10",
+  "format": "story_split",
+  "cluster": "Home & family",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: your grandpa texts you for the first time ever",
+  "contact": "grandpa",
+  "context": [],
+  "script": [
+   {
+    "stamp": "Today 8:00 AM"
+   },
+   {
+    "them": "TEST"
+   },
+   {
+    "t": "grandpa?? is that you"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "YES. YOUR SISTER SET IT UP"
+   },
+   {
+    "them": "HOW DO I MAKE IT QUIET"
+   },
+   {
+    "t": "turn off caps lock"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "better?"
+   },
+   {
+    "t": "perfect"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "ok. i just wanted to say i'm proud of you. i never say it"
+   },
+   {
+    "t": "grandpa i'm crying in class"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "good. now how do i send a picture of my tomatoes"
+   }
+  ],
+  "caption": "who in your family texts in all caps\n\nthe first text took him 81 years.\n\nsend this to your grandparent\n\n#grandpa #family #wholesome",
+  "theme": "light"
+ }
+]

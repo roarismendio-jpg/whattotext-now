@@ -43,7 +43,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 24,
+  "published_window": 23,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -470,25 +470,6 @@
       "hook": "what to text back when a friend says 'i'm not doing great'"
     },
     {
-      "id": "n01",
-      "format": "notes_carousel",
-      "hook_pattern": "exact_words",
-      "cluster": "Getting help",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-11-28T23:41:03.134819+00:00",
-      "permalink": "https://www.instagram.com/p/DgTdTZglYFw/",
-      "reach": 0,
-      "views": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "judged": true,
-      "hook": "what to actually say in your first therapy session"
-    },
-    {
       "id": "d01",
       "format": "dont_send",
       "hook_pattern": "dont_send",
@@ -525,6 +506,25 @@
       "score": 0.0,
       "judged": true,
       "hook": "how to eat alone in the dining hall (and actually be ok with it)"
+    },
+    {
+      "id": "c07",
+      "format": "copy_carousel",
+      "hook_pattern": "how_to",
+      "cluster": "Post-grad & new city",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-11-29T18:11:09.996832+00:00",
+      "permalink": "https://www.instagram.com/p/DgVcWBIDQ3U/",
+      "reach": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "skip_rate": null,
+      "score": 0.0,
+      "judged": true,
+      "hook": "how to tell your manager you're overwhelmed (without sounding like you can't handle it)"
     }
   ],
   "all_recent": [
@@ -918,23 +918,6 @@
       "skip_rate": 40.2,
       "score": 3.39,
       "hook": "the apology text after you snapped at your roommate"
-    },
-    {
-      "id": "n01",
-      "format": "notes_carousel",
-      "hook_pattern": "exact_words",
-      "cluster": "Getting help",
-      "published_at": "2026-11-28T23:41:03.134819+00:00",
-      "permalink": "https://www.instagram.com/p/DgTdTZglYFw/",
-      "reach": 0,
-      "views": 0,
-      "likes": null,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "hook": "what to actually say in your first therapy session"
     }
   ],
   "tests": [

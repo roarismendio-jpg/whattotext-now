@@ -35,7 +35,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 25,
+  "published_window": 24,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -98,9 +98,9 @@
       "median": 0.0
     },
     "thread_reel x story_thread": {
-      "n": 3,
-      "mean": 1.1866666666666668,
-      "median": 0.0
+      "n": 4,
+      "mean": 1.6125,
+      "median": 1.445
     },
     "typing_reel x dont_send": {
       "n": 1,
@@ -130,8 +130,8 @@
   },
   "arms_by_cluster": {
     "Loneliness & friendship": {
-      "n": 11,
-      "mean": 0.9609090909090909,
+      "n": 12,
+      "mean": 1.1216666666666666,
       "median": 0.0
     },
     "Money": {
@@ -365,30 +365,11 @@
       "follows": null,
       "skip_rate": 40.6,
       "score": 2.89,
-      "judged": false,
+      "judged": true,
       "hook": "how a dead group chat comes back to life"
     }
   ],
   "bottom_window": [
-    {
-      "id": "r01",
-      "format": "typing_reel",
-      "hook_pattern": "text_to_send_when",
-      "cluster": "Loneliness & friendship",
-      "kind": "regular",
-      "pair": "P1",
-      "published_at": "2026-11-28T00:10:46.507226+00:00",
-      "permalink": "https://www.instagram.com/reel/DgQ74CAgaew/",
-      "reach": 110,
-      "views": 145,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 46.8,
-      "score": 0.0,
-      "judged": true,
-      "hook": "the text to send when a friend's gone quiet"
-    },
     {
       "id": "r03",
       "format": "typing_reel",
@@ -464,6 +445,25 @@
       "score": 0.0,
       "judged": true,
       "hook": "70% of 18\u201334 year olds wish someone would check in on them"
+    },
+    {
+      "id": "c07",
+      "format": "copy_carousel",
+      "hook_pattern": "how_to",
+      "cluster": "Post-grad & new city",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-11-29T18:11:09.996832+00:00",
+      "permalink": "https://www.instagram.com/p/DgVcWBIDQ3U/",
+      "reach": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "skip_rate": null,
+      "score": 0.0,
+      "judged": true,
+      "hook": "how to tell your manager you're overwhelmed (without sounding like you can't handle it)"
     }
   ],
   "all_recent": [
@@ -874,23 +874,6 @@
       "skip_rate": 61.3,
       "score": 11.56,
       "hook": "send this to someone who's been quiet during finals"
-    },
-    {
-      "id": "r01",
-      "format": "typing_reel",
-      "hook_pattern": "text_to_send_when",
-      "cluster": "Loneliness & friendship",
-      "published_at": "2026-11-28T00:10:46.507226+00:00",
-      "permalink": "https://www.instagram.com/reel/DgQ74CAgaew/",
-      "reach": 110,
-      "views": 145,
-      "likes": null,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 46.8,
-      "score": 0.0,
-      "hook": "the text to send when a friend's gone quiet"
     }
   ],
   "tests": [

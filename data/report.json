@@ -39,7 +39,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 25,
+  "published_window": 24,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -297,25 +297,6 @@
   ],
   "top_window": [
     {
-      "id": "r08",
-      "format": "typing_reel",
-      "hook_pattern": "send_this_to",
-      "cluster": "Getting help",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-11-28T02:02:14.628278+00:00",
-      "permalink": "https://www.instagram.com/reel/DgRInkWh-Fu/",
-      "reach": 150,
-      "views": 175,
-      "shares": 0,
-      "saves": 1,
-      "follows": null,
-      "skip_rate": 61.3,
-      "score": 11.56,
-      "judged": true,
-      "hook": "send this to someone who's been quiet during finals"
-    },
-    {
       "id": "r04",
       "format": "typing_reel",
       "hook_pattern": "how_to",
@@ -390,6 +371,25 @@
       "score": 2.89,
       "judged": true,
       "hook": "how a dead group chat comes back to life"
+    },
+    {
+      "id": "n4-07",
+      "format": "notif_reel",
+      "hook_pattern": "notif_story",
+      "cluster": "School stress & procrastination",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-04T18:11:39.642530+00:00",
+      "permalink": "https://www.instagram.com/reel/DgiUUyUgZFa/",
+      "reach": 104,
+      "views": 121,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 90.3,
+      "score": 2.64,
+      "judged": false,
+      "hook": "finals week as told by my lock screen"
     }
   ],
   "bottom_window": [
@@ -897,23 +897,6 @@
       "skip_rate": null,
       "score": 0.0,
       "hook": "70% of 18\u201334 year olds wish someone would check in on them"
-    },
-    {
-      "id": "r08",
-      "format": "typing_reel",
-      "hook_pattern": "send_this_to",
-      "cluster": "Getting help",
-      "published_at": "2026-11-28T02:02:14.628278+00:00",
-      "permalink": "https://www.instagram.com/reel/DgRInkWh-Fu/",
-      "reach": 150,
-      "views": 175,
-      "likes": null,
-      "shares": 0,
-      "saves": 1,
-      "follows": null,
-      "skip_rate": 61.3,
-      "score": 11.56,
-      "hook": "send this to someone who's been quiet during finals"
     }
   ],
   "tests": [

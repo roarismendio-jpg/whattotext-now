@@ -26,7 +26,7 @@ def _bars(c):
 
 def _has_followers(c):
     return c.execute("select 1 from sqlite_master where type='table' and name='followers'").fetchone() is not None
-REEL_FORMATS = {"typing_reel", "thread_reel", "notif_reel"}
+REEL_FORMATS = {"typing_reel", "thread_reel", "notif_reel", "story_split"}
 
 
 def now():
@@ -147,6 +147,15 @@ def plan(c, days=2, seed=None):
         for r in c.execute("select id, scheduled_at from posts where status='scheduled' and kind='regular' and scheduled_at > ? "
                            "and format not in ('typing_reel','thread_reel','notif_reel') order by scheduled_at", (soon,)).fetchall():
             c.execute("update posts set status='ready', scheduled_at=null where id=?", (r["id"],))
+    # FOCUS_FORMATS: the current bet owns every regular slot while it has stock (the old queue waits as a fallback)
+    focus = [f for f in config.FOCUS_FORMATS if f]
+    has_focus = bool(focus) and c.execute(
+        f"select count(*) n from posts where status in ('ready','scheduled') and format in ({','.join('?' * len(focus))})",
+        focus).fetchone()["n"] >= 3
+    if has_focus:
+        soon = (datetime.now(TZ) + timedelta(minutes=20)).isoformat()
+        c.execute(f"update posts set status='ready', scheduled_at=null where status='scheduled' and kind='regular' "
+                  f"and scheduled_at > ? and format not in ({','.join('?' * len(focus))})", (soon, *focus))
     for dd in range(days + 1):
         day = (today + timedelta(days=dd)).isoformat()
         taken = {r["scheduled_at"] for r in c.execute("select scheduled_at from posts where scheduled_at like ?", (f"{day}%",))}
@@ -168,6 +177,8 @@ def plan(c, days=2, seed=None):
             cands = [p for p in c.execute(q) if (kind == "regular" or p["format"] in REEL_FORMATS)
                      and not (p["pair"] and p["pair"] in used_pairs) and eligible(p, kind, day)]
             cands = [p for p in cands if series_ok(c, json.loads(p["spec"]), day)]
+            if kind == "regular" and has_focus:
+                cands = [p for p in cands if p["format"] in focus]
             series = sorted((p for p in cands if json.loads(p["spec"]).get("series")),
                             key=lambda p: json.loads(p["spec"])["series"]["ep"])
             if series and kind == "regular" and t.strftime("%H:%M") == config.SERIES_SLOT:

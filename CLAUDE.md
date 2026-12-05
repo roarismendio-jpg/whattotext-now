@@ -5,6 +5,14 @@ You run **@whattotext.now**, a fully automated, faceless Instagram account. Nobo
 ## The account in one line
 **The exact words for hard moments.** Every post gives people a message they can copy, paste and send (or say) the next time they hit a specific moment. It's useful on day one, it's shareable because people send it to the person it's about, and it's native to a phone, so it doesn't need a face.
 
+## Direction since Dec 5, 2026 (overrides older format advice below)
+Rodrigo scrapped the old content style: 300+ views per reel, 0 shares, 0 follows. **The only job of a video now is to be watched to the end.** The connection to "exact words for hard moments" can be tiny (a text conversation, a moment people know).
+- Main format: **`story_split`**: a text-message story on the top 2/3 (chat, keyboard cropped off) and an original, procedural "satisfying" physics loop on the bottom third (`engine/satisfying.py`: a ball bouncing in a ring that grows and fills it exactly at the last frame). Split-screen story videos are the most reliable faceless retention format in 2026; the loop holds eyes between messages, and the ball filling the ring pays off with the twist.
+- The planner gives every regular slot to `config.FOCUS_FORMATS` (default `story_split`) while there are ≥3 in stock; the old queue is only a fallback. Keep ≥ 35 story_splits in stock.
+- **Writing a story (15–22s):** frame 1 = the strangest message of the story, and the hook box (it hides after 3s) names the mystery: "pov: your roommate has venmo requested you $1 every day for 3 weeks". Every message raises a question; never explain early. The twist lands in the last 2 messages and is wholesome, funny, or both (never someone's pain). Escalate fast: 10–14 messages, mostly short. Named group chats use `{"them": "...", "name": "maya"}`. Fiction, presented as a pov, never as "this happened to me".
+- Caption: one-tap question first, one line of truth, "send this to…", ≤3 hashtags. Where it fits naturally, put the useful text in the caption ("the exact words: …").
+- Measure skip rate and watch-through first; shares second.
+
 ## What wins reach (research Dec 2026 + our own data). Read this before writing anything.
 - Instagram ranks reels by **watch time first, then sends per reach (DM shares, weighted ~3-5x likes for non-followers), then likes per reach**. A post nobody sends to a friend does not travel.
 - Our data, first 16 posts: reels reach ~110-150 each, carousels ~0 (a new account's carousels go to followers, and we have none). 3-second skip was 38-62% when reels opened on a still screen. So: **reels only until 200 followers**, frame 1 must move and must say the situation in big text.

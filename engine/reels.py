@@ -310,11 +310,14 @@ def render_reel(p, out_dir: Path, seed=None):
         if last_sent_at is not None and items and items[-1][0] == "me":
             f = S.font("Regular", 26)
             d.text((W - 40 - d.textlength("Delivered", font=f), y_end - 18), "Delivered", font=f, fill=th["sub"])
-        d.rectangle((0, 250, W, hook_bottom + 24), fill=th["bg"])  # scrolled messages tuck under the hook
+        show_hook = not p.get("hook_until") or t < p["hook_until"]  # stories free the space once the hook has landed
+        if show_hook:
+            d.rectangle((0, 250, W, hook_bottom + 24), fill=th["bg"])  # scrolled messages tuck under the hook
         draw_header(d, th, p.get("contact", ""))  # header stays on top of scrolled messages
         draw_keyboard(d, th, kb_top, pressed if t < pressed_until else None)
         compose(d, th, text, kb_top, cursor_on=(int(t * 2) % 2 == 0))
-        hook_box(d, th, p["hook"])
+        if show_hook:
+            hook_box(d, th, p["hook"])
         proc.stdin.write(img.tobytes())
     proc.stdin.close()
     proc.wait()

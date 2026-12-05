@@ -1,0 +1,775 @@
+[
+ {
+  "id": "s7-01",
+  "format": "story_split",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: your roommate has venmo requested you $1 every day for 3 weeks",
+  "contact": "maddie (roommate)",
+  "context": [
+   {
+    "from": "them",
+    "text": "we're out of dish soap",
+    "stamp": "Monday"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 9:02 AM"
+   },
+   {
+    "them": "did you pay today's dollar"
+   },
+   {
+    "t": "maddie it's been 21 days. what is the dollar for"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "you'll see"
+   },
+   {
+    "t": "i'm genuinely scared"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "tomorrow's the last one"
+   },
+   {
+    "stamp": "Tomorrow 8:30 AM"
+   },
+   {
+    "them": "ok. open your door"
+   },
+   {
+    "t": "why is there a cake"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "21 dollars. 21st birthday. you paid for your own cake and didn't even notice"
+   },
+   {
+    "t": "i hate you. i love you"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "happy birthday. venmo me $1 for the candles"
+   }
+  ],
+  "caption": "who would do this for you\n\nthe best friends plan the joke 3 weeks out.\n\nsend this to your maddie\n\n#roommates #birthday #friends",
+  "theme": "dark"
+ },
+ {
+  "id": "s7-02",
+  "format": "story_split",
+  "cluster": "Home & family",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: mom keeps asking what time you're 'free' saturday",
+  "contact": "mom",
+  "context": [
+   {
+    "from": "me",
+    "text": "love you, talk sunday",
+    "stamp": "Wednesday"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 7:14 PM"
+   },
+   {
+    "them": "what time are you free saturday"
+   },
+   {
+    "t": "why"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "no reason"
+   },
+   {
+    "t": "mom you never say no reason"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "just tell me if 2pm works"
+   },
+   {
+    "t": "is someone sick"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "no!! 2pm?"
+   },
+   {
+    "t": "fine. 2pm"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "stamp": "Saturday 1:58 PM"
+   },
+   {
+    "them": "look outside"
+   },
+   {
+    "t": "MOM. you drove 4 hours??"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "you sounded tired on the phone. i brought soup. and the dog"
+   }
+  ],
+  "caption": "what did your mom do the last time you sounded tired\n\nsome people hear what you don't say.\n\nsend this to your mom\n\n#mom #college #family",
+  "theme": "dark"
+ },
+ {
+  "id": "s7-03",
+  "format": "story_split",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: the group chat went silent the second you were added",
+  "contact": "the 6 of us",
+  "context": [],
+  "script": [
+   {
+    "stamp": "Today 4:40 PM"
+   },
+   {
+    "stamp": "jordan added you to the conversation"
+   },
+   {
+    "stamp": "Read by 5"
+   },
+   {
+    "t": "hi?"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "uh",
+    "name": "jordan"
+   },
+   {
+    "them": "who added her",
+    "name": "maya"
+   },
+   {
+    "t": "...should i leave"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "NO wait",
+    "name": "dev"
+   },
+   {
+    "them": "jordan you were supposed to add her TOMORROW",
+    "name": "maya"
+   },
+   {
+    "them": "ok so. this is the surprise party chat",
+    "name": "jordan"
+   },
+   {
+    "them": "for you. it's friday",
+    "name": "jordan"
+   },
+   {
+    "t": "i'm in my own surprise party chat"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "act surprised friday or we all go down",
+    "name": "maya"
+   }
+  ],
+  "caption": "who in your group would add you by accident\n\nevery friend group has a jordan.\n\nsend this to your jordan\n\n#groupchat #friends #surprise",
+  "theme": "dark"
+ },
+ {
+  "id": "s7-04",
+  "format": "story_split",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: a number you don't know texts 'are you the one who returned my wallet?'",
+  "contact": "(312) 555-0148",
+  "context": [],
+  "script": [
+   {
+    "stamp": "Today 11:26 AM"
+   },
+   {
+    "them": "hi, sorry if this is weird. are you the person who returned my wallet at target in march?"
+   },
+   {
+    "t": "...yes? how did you get my number"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "you left a sticky note in it with your name. 'found this by the carts, it's all there. have a good day'"
+   },
+   {
+    "them": "i was about to miss rent that month. that cash was all of it"
+   },
+   {
+    "t": "i'm really glad it got back to you"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "i've been trying to find you for 9 months to say thank you"
+   },
+   {
+    "them": "i own a bakery now. you're getting free bread for life"
+   },
+   {
+    "t": "this is the best text i've ever gotten"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "have you ever found someone's wallet\n\nyou never know what a small thing was for someone else.\n\nsend this to someone who'd return the wallet\n\n#kindness #wholesome #storytime",
+  "theme": "dark"
+ },
+ {
+  "id": "s7-05",
+  "format": "story_split",
+  "cluster": "Home & family",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: your dad just learned 'lol' and it's going badly",
+  "contact": "dad",
+  "context": [
+   {
+    "from": "me",
+    "text": "can you drop the car at the shop?",
+    "stamp": "Yesterday"
+   },
+   {
+    "from": "them",
+    "text": "yes"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 3:12 PM"
+   },
+   {
+    "them": "got your car's oil changed lol"
+   },
+   {
+    "t": "thank you?? why lol"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "also it got towed from the shop lot lol"
+   },
+   {
+    "t": "DAD"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "they said 2 days lol"
+   },
+   {
+    "t": "dad what do you think lol means"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "lots of love"
+   },
+   {
+    "t": "it means laughing out loud"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "oh no"
+   },
+   {
+    "them": "i told your aunt about the funeral lol"
+   },
+   {
+    "t": "DAD"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "what has your dad been saying lol to\n\nevery family has the lol talk eventually.\n\nsend this to your dad (he'll learn)\n\n#dad #parents #texting",
+  "theme": "light"
+ },
+ {
+  "id": "s7-06",
+  "format": "story_split",
+  "cluster": "Social anxiety (class & social)",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: the person from your 2:15 lab texts 'can i ask you something weird'",
+  "contact": "green hoodie (lab)",
+  "context": [
+   {
+    "from": "them",
+    "text": "hey it's ezra from lab, do you have the slides",
+    "stamp": "Sep 9"
+   },
+   {
+    "from": "me",
+    "text": "sent!"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 9:48 PM"
+   },
+   {
+    "them": "can i ask you something weird"
+   },
+   {
+    "t": "...yes"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "you sit in front of me in the 2:15 lab right"
+   },
+   {
+    "t": "yes??"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "i've been trying to say hi to you for the whole semester and i keep chickening out"
+   },
+   {
+    "t": "wait are you green hoodie"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "you noticed the hoodie??"
+   },
+   {
+    "t": "i noticed the hoodie"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "ok. coffee after lab tomorrow, before i lose my nerve"
+   },
+   {
+    "t": "after lab"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "who's your green hoodie\n\nthe whole semester was just one text away.\n\nsend this to someone who needs to send the text\n\n#crush #college #shy",
+  "theme": "dark"
+ },
+ {
+  "id": "s7-07",
+  "format": "story_split",
+  "cluster": "Home & family",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: you texted 'we need to talk' to the wrong person",
+  "contact": "mom",
+  "context": [
+   {
+    "from": "them",
+    "text": "did you eat today",
+    "stamp": "Monday"
+   },
+   {
+    "from": "me",
+    "text": "yes mom"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 6:31 PM"
+   },
+   {
+    "t": "we need to talk about the dishes. tonight."
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "I KNOW."
+   },
+   {
+    "them": "i've been saying it for 22 years"
+   },
+   {
+    "t": "mom that was for my roommate"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "tell her i'm on her side"
+   },
+   {
+    "t": "she's the one who doesn't do them"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "oh"
+   },
+   {
+    "them": "then tell her i said 22 years of this is how it starts"
+   }
+  ],
+  "caption": "who have you sent a text to by accident\n\nmoms have been waiting for this text.\n\nsend this to your mom\n\n#mom #roommates #wrongchat",
+  "theme": "light"
+ },
+ {
+  "id": "s7-08",
+  "format": "story_split",
+  "cluster": "Home & family",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: your little sister found your middle school journal",
+  "contact": "lucy (sister)",
+  "context": [
+   {
+    "from": "them",
+    "text": "mom's turning your room into an office",
+    "stamp": "Nov 20"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 8:05 PM"
+   },
+   {
+    "them": "'dear diary. jake k sat next to me on the bus today'"
+   },
+   {
+    "t": "put it down"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "'i will marry jake k by 2024'"
+   },
+   {
+    "t": "LUCY i will get on a plane"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "page 7 has a drawing of the wedding"
+   },
+   {
+    "t": "i'm calling mom"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "ok but you should know something"
+   },
+   {
+    "t": "what"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "jake k is my bio teacher now"
+   },
+   {
+    "t": "no"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "can i show him page 7"
+   }
+  ],
+  "caption": "who has the evidence on you\n\nsiblings never lose anything. they just wait.\n\nsend this to your sibling\n\n#siblings #middleschool #family",
+  "theme": "dark"
+ },
+ {
+  "id": "s7-09",
+  "format": "story_split",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: you finally text the friend you ghosted 8 months ago",
+  "contact": "nora",
+  "context": [
+   {
+    "from": "them",
+    "text": "are you coming tonight?",
+    "stamp": "Apr 3"
+   },
+   {
+    "from": "them",
+    "text": "hello??"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 2:12 PM"
+   },
+   {
+    "t": "hey sorry i've been so busy lately"
+   },
+   {
+    "p": 0.8
+   },
+   {
+    "d": 34
+   },
+   {
+    "t": "i disappeared on you and i'm sorry. i missed you every week"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "stamp": "Read 2:14 PM"
+   },
+   {
+    "p": 2.2
+   },
+   {
+    "them": "i was so mad at you"
+   },
+   {
+    "them": "for like a month"
+   },
+   {
+    "them": "then i just missed you"
+   },
+   {
+    "t": "can i make it up to you"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "i still have your hoodie"
+   },
+   {
+    "them": "come get it saturday. i'm making the pasta"
+   }
+  ],
+  "caption": "who do you need to text\n\nthe exact words: \"i disappeared on you and i'm sorry. i missed you every week.\"\n\nsend this to the friend you owe a text\n\n#friendship #ghosting #reconnect",
+  "theme": "dark"
+ },
+ {
+  "id": "s7-10",
+  "format": "story_split",
+  "cluster": "Home & family",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: grandma joined the family group chat",
+  "contact": "the family",
+  "context": [],
+  "script": [
+   {
+    "stamp": "Today 10:01 AM"
+   },
+   {
+    "stamp": "aunt rosa added grandma"
+   },
+   {
+    "them": "HELLO IS THIS THE GROUP",
+    "name": "grandma"
+   },
+   {
+    "them": "HOW DO I MAKE THE LETTERS SMALL",
+    "name": "grandma"
+   },
+   {
+    "them": "ok i fixed it",
+    "name": "grandma"
+   },
+   {
+    "t": "hi grandma!!"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "hello my love. now",
+    "name": "grandma"
+   },
+   {
+    "them": "who is dating who",
+    "name": "grandma"
+   },
+   {
+    "them": "grandma please",
+    "name": "aunt rosa"
+   },
+   {
+    "them": "your cousin already told me everything",
+    "name": "grandma"
+   },
+   {
+    "t": "what did she tell you"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "we will talk at christmas",
+    "name": "grandma"
+   }
+  ],
+  "caption": "who's the grandma in your family chat\n\nthe family chat was never the same.\n\nsend this to your family group chat\n\n#grandma #family #groupchat",
+  "theme": "light"
+ }
+]

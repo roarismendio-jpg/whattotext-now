@@ -60,3 +60,4 @@ EXPLORE_SHARE = float(get("EXPLORE_SHARE", "0.3"))
 AI_LABEL = get("AI_LABEL_SYNTHETIC_MEDIA", "false").lower() == "true"
 
 SERIES_SLOT = os.environ.get("SERIES_SLOT", "18:00")  # serialized story: one episode a day, same time
+FOCUS_FORMATS = os.environ.get("FOCUS_FORMATS", "story_split").split(",")  # see planner.plan

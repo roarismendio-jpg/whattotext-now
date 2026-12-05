@@ -1,0 +1,760 @@
+[
+ {
+  "id": "s7-11",
+  "format": "story_split",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: your best friend texts 'don't open instagram'",
+  "contact": "jess",
+  "context": [
+   {
+    "from": "me",
+    "text": "goodnight!!",
+    "stamp": "Yesterday"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 7:41 AM"
+   },
+   {
+    "them": "don't open instagram"
+   },
+   {
+    "t": "why"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "just don't. trust me"
+   },
+   {
+    "t": "jess what did you do"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "nothing!! i'm protecting you"
+   },
+   {
+    "t": "i'm opening it"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "WAIT"
+   },
+   {
+    "t": "you posted the photo of me asleep on the train"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "it has 400 likes"
+   },
+   {
+    "them": "you're famous now. i made you famous"
+   },
+   {
+    "t": "delete it"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "one of the likes is your crush"
+   }
+  ],
+  "caption": "who has the worst photo of you\n\nthe friend who posts it and the friend who warns you are the same friend.\n\nsend this to her\n\n#bestfriend #instagram #friends",
+  "theme": "dark"
+ },
+ {
+  "id": "s7-12",
+  "format": "story_split",
+  "cluster": "Home & family",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: your dad texts 'we need to talk about the bill'",
+  "contact": "dad",
+  "context": [
+   {
+    "from": "them",
+    "text": "call your grandmother",
+    "stamp": "Sunday"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 5:20 PM"
+   },
+   {
+    "them": "we need to talk about the phone bill"
+   },
+   {
+    "t": "ok..."
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "who is using 40gb of data"
+   },
+   {
+    "t": "not me"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "it's your phone"
+   },
+   {
+    "t": "dad i'm on campus wifi"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "then who is it"
+   },
+   {
+    "them": "oh"
+   },
+   {
+    "them": "it's me. i've been watching golf videos at the gym"
+   },
+   {
+    "t": "40gb of golf"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "we don't need to talk about the bill"
+   }
+  ],
+  "caption": "who's the 40gb in your family\n\nthe phone bill conversation always ends the same way.\n\nsend this to your dad\n\n#dad #family #phonebill",
+  "theme": "light"
+ },
+ {
+  "id": "s7-13",
+  "format": "story_split",
+  "cluster": "Social anxiety (class & social)",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: you accidentally liked your crush's photo from 2019",
+  "contact": "maya",
+  "context": [
+   {
+    "from": "them",
+    "text": "goodnight don't do anything stupid",
+    "stamp": "Today 12:12 AM"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 1:07 AM"
+   },
+   {
+    "t": "i need you to stay calm"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "what did you do"
+   },
+   {
+    "t": "i liked a photo. from 2019. it's him at a lake."
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "UNLIKE IT"
+   },
+   {
+    "t": "i did. 4 seconds"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "he got the notification"
+   },
+   {
+    "t": "how do you know"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "because he just liked YOUR photo from 2018"
+   },
+   {
+    "t": "which one"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "the one with the bangs"
+   }
+  ],
+  "caption": "how deep have you scrolled\n\nthe 4 seconds that change everything.\n\nsend this to the friend who'd talk you down\n\n#crush #instagram #2am",
+  "theme": "dark"
+ },
+ {
+  "id": "s7-14",
+  "format": "story_split",
+  "cluster": "Money",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: the group dinner bill came and someone says 'just split it evenly'",
+  "contact": "dinner squad",
+  "context": [
+   {
+    "from": "them",
+    "name": "priya",
+    "text": "7:30 at the steak place!",
+    "stamp": "Today 2:00 PM"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 9:46 PM"
+   },
+   {
+    "them": "ok bill is $312, just split evenly? $52 each",
+    "name": "tyler"
+   },
+   {
+    "t": "i had a side salad and water"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "lol it all evens out",
+    "name": "tyler"
+   },
+   {
+    "them": "tyler you had 3 steaks",
+    "name": "priya"
+   },
+   {
+    "them": "2 steaks",
+    "name": "tyler"
+   },
+   {
+    "them": "and the lobster",
+    "name": "priya"
+   },
+   {
+    "t": "i'll venmo $14"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "same, $19 for me",
+    "name": "priya"
+   },
+   {
+    "them": "ok i'll cover the rest",
+    "name": "tyler"
+   },
+   {
+    "them": "that's $244 tyler",
+    "name": "priya"
+   },
+   {
+    "them": "…",
+    "name": "tyler"
+   }
+  ],
+  "caption": "who's the tyler in your friend group\n\nthe exact words: \"i had the salad, i'll venmo $14.\" say it before anyone says evenly.\n\nsend this to your dinner group\n\n#money #friends #splitthebill",
+  "theme": "dark"
+ },
+ {
+  "id": "s7-15",
+  "format": "story_split",
+  "cluster": "Post-grad & new city",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: you moved to a new city and the neighbor slides a note under your door",
+  "contact": "unknown",
+  "context": [],
+  "script": [
+   {
+    "stamp": "Today 6:12 PM"
+   },
+   {
+    "them": "hi, this is ruth from 4B. i got your number from the note you left about the package"
+   },
+   {
+    "t": "hi ruth! did it get to you ok"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "it did. you're new right? you play guitar at 11pm"
+   },
+   {
+    "t": "oh no. i'm so sorry"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "don't be sorry"
+   },
+   {
+    "them": "i'm 74 and i haven't heard someone play since my husband passed"
+   },
+   {
+    "them": "could you leave your door open a little next time"
+   },
+   {
+    "t": "i'll play earlier. and i'll leave it open"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "who's your ruth\n\nyou never know who's listening through the wall.\n\nsend this to someone who just moved\n\n#newcity #neighbors #wholesome",
+  "theme": "dark"
+ },
+ {
+  "id": "s7-16",
+  "format": "story_split",
+  "cluster": "School stress & procrastination",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: your group project partner texts at 3am 'i did something'",
+  "contact": "kev (group project)",
+  "context": [
+   {
+    "from": "me",
+    "text": "meeting thursday?",
+    "stamp": "Nov 30"
+   },
+   {
+    "from": "them",
+    "text": "yes"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 3:04 AM"
+   },
+   {
+    "them": "i did something"
+   },
+   {
+    "t": "kev it's 3am"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "i did the whole project"
+   },
+   {
+    "t": "what"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "all 20 slides. the speaker notes. the bibliography"
+   },
+   {
+    "t": "why"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "i couldn't sleep and i panicked"
+   },
+   {
+    "t": "kev i love you"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "ok but i put your name on the slide about the mitochondria"
+   },
+   {
+    "t": "it's an economics project"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "who's the kev in your group project\n\nfinals week does things to people.\n\nsend this to your group chat\n\n#finals #groupproject #college",
+  "theme": "dark"
+ },
+ {
+  "id": "s7-17",
+  "format": "story_split",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: your friend texts 'are you mad at me' for no reason",
+  "contact": "sam",
+  "context": [],
+  "script": [
+   {
+    "stamp": "Today 4:33 PM"
+   },
+   {
+    "them": "are you mad at me"
+   },
+   {
+    "t": "no?? why"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "you said 'ok.' with a period"
+   },
+   {
+    "t": "i was in class"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "a PERIOD sam"
+   },
+   {
+    "t": "i'm sam. you're sam"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "oh this is the wrong sam"
+   },
+   {
+    "them": "but now that we're talking. are YOU mad at me"
+   },
+   {
+    "t": "i don't think i've ever met you"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "perfect, then we're good"
+   }
+  ],
+  "caption": "who reads into your punctuation\n\nthe period is doing a lot of damage.\n\nsend this to someone who overthinks every text\n\n#overthinking #texting #friends",
+  "theme": "dark"
+ },
+ {
+  "id": "s7-18",
+  "format": "story_split",
+  "cluster": "Home & family",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: mom finds out you've been home for 2 hours and didn't come downstairs",
+  "contact": "mom",
+  "context": [
+   {
+    "from": "me",
+    "text": "home friday!",
+    "stamp": "Monday"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 8:40 PM"
+   },
+   {
+    "them": "are you home"
+   },
+   {
+    "t": "yes"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "since when"
+   },
+   {
+    "t": "6"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "it's 8:40"
+   },
+   {
+    "them": "i am in the kitchen. 14 steps away"
+   },
+   {
+    "t": "i was decompressing"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "i made your soup at 5"
+   },
+   {
+    "t": "coming down"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "too late. your brother ate it"
+   }
+  ],
+  "caption": "how long do you hide in your room when you get home\n\nthe soup waits for no one.\n\nsend this to your mom\n\n#winterbreak #mom #homefortheholidays",
+  "theme": "light"
+ },
+ {
+  "id": "s7-19",
+  "format": "story_split",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: your friend ghosts the group chat for a week, then sends one photo",
+  "contact": "the 5 of us",
+  "context": [
+   {
+    "from": "them",
+    "name": "maya",
+    "text": "dev??",
+    "stamp": "Monday"
+   },
+   {
+    "from": "them",
+    "name": "maya",
+    "text": "hello??"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 2:12 PM"
+   },
+   {
+    "them": "[photo]",
+    "name": "dev"
+   },
+   {
+    "t": "dev where have you been"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "is that a dog",
+    "name": "maya"
+   },
+   {
+    "them": "i adopted a dog",
+    "name": "dev"
+   },
+   {
+    "them": "his name is tuesday",
+    "name": "dev"
+   },
+   {
+    "t": "why tuesday"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "i adopted him on a tuesday and couldn't think",
+    "name": "dev"
+   },
+   {
+    "them": "we're coming over",
+    "name": "maya"
+   },
+   {
+    "them": "he's already asleep on my laptop",
+    "name": "dev"
+   },
+   {
+    "them": "i can't do my final. this is my life now",
+    "name": "dev"
+   }
+  ],
+  "caption": "who in your group would disappear for a dog\n\nthe best excuse for ghosting.\n\nsend this to your group chat\n\n#dog #groupchat #friends",
+  "theme": "dark"
+ },
+ {
+  "id": "s7-20",
+  "format": "story_split",
+  "cluster": "Getting help",
+  "hook_pattern": "story_mystery",
+  "hook": "pov: you text your sister 'can you call me' at 1am",
+  "contact": "ana (sister)",
+  "context": [
+   {
+    "from": "them",
+    "text": "mom says call her",
+    "stamp": "Sunday"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 1:12 AM"
+   },
+   {
+    "t": "can you call me"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "calling"
+   },
+   {
+    "stamp": "Call · 46 min"
+   },
+   {
+    "them": "thank you for calling me instead of sitting with it"
+   },
+   {
+    "t": "thank you for picking up"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "always. even at 1am. especially at 1am"
+   },
+   {
+    "t": "i feel lighter"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "same time never, but if you need it, same time"
+   }
+  ],
+  "caption": "who picks up at 1am for you\n\nthe whole text is four words: \"can you call me.\"\nif it's more than a bad night, call or text 988 (US), any time.\n\nsend this to the person who'd pick up\n\n#siblings #latenight #support",
+  "theme": "dark"
+ }
+]

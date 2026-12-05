@@ -42,3 +42,6 @@
 - frame check (b3t02 vs n4-07): the first frame was mostly empty, with small chat text and a title-card hook ("as told by my lock screen") that names a format, not a situation. Renderer v5: chat text 44->54px, bubbles 80% wide, their message lands at 0.5s when a reel opens on it.
 - batch05 (25 typing reels, 7-12s): hooks are "pov: <the exact moment>", frame 1 shows the message that starts it, every caption carries the text to copy. Tests: b5_open (their message first vs my half-typed message, 6 vs 2+) and b5_payoff (reply after send vs none). 6 boosted.
 - 2026-12-04 new bet, "the group chat" (series gc1, 13 episodes, one a day at 18:00 from Dec 5): one friend group, one story (dev goes quiet, the trip, jordan transfers), each episode teaches one exact text and ends on a cliffhanger. Why: a template account gives no reason to follow; a story does. Measure follows per reach and returning viewers vs the standalone reels.
+
+## 2026-12-05
+- Rodrigo scrapped the content style (0 shares, 0 follows after ~30 reels). New single bet: story_split (text story on top, original procedural physics loop below, 13-22s, twist ending). 20 stories in batch07/08; the planner gives them every regular slot (FOCUS_FORMATS). Old queue and the gc1 series wait as fallback. Judge on skip rate + views/reach vs the ~105-reach, ~55%-skip baseline.

@@ -152,10 +152,22 @@ def plan(c, days=2, seed=None):
     has_focus = bool(focus) and c.execute(
         f"select count(*) n from posts where status in ('ready','scheduled') and format in ({','.join('?' * len(focus))})",
         focus).fetchone()["n"] >= 3
+    has_tag = bool(config.FOCUS_TAG) and any(
+        json.loads(r["spec"]).get(config.FOCUS_TAG)
+        for r in c.execute("select spec from posts where status in ('ready','scheduled')"))
     if has_focus:
         soon = (datetime.now(TZ) + timedelta(minutes=20)).isoformat()
         c.execute(f"update posts set status='ready', scheduled_at=null where status='scheduled' and kind='regular' "
                   f"and scheduled_at > ? and format not in ({','.join('?' * len(focus))})", (soon, *focus))
+    # drop regular slots that are no longer in the plan (wrong time or day), so a schedule change applies at once
+    allowed = set(config.regular_slots(n_pub))
+    soon = datetime.now(TZ) + timedelta(minutes=20)
+    for r in c.execute("select id, scheduled_at from posts where status='scheduled' and kind='regular'").fetchall():
+        at = datetime.fromisoformat(r["scheduled_at"]).astimezone(TZ)
+        if at > soon and (at.strftime("%H:%M") not in allowed or at.weekday() not in config.POST_WEEKDAYS
+                          or (config.FOCUS_TAG and has_tag and not json.loads(c.execute(
+                              "select spec from posts where id=?", (r["id"],)).fetchone()["spec"]).get(config.FOCUS_TAG))):
+            c.execute("update posts set status='ready', scheduled_at=null where id=?", (r["id"],))
     for dd in range(days + 1):
         day = (today + timedelta(days=dd)).isoformat()
         taken = {r["scheduled_at"] for r in c.execute("select scheduled_at from posts where scheduled_at like ?", (f"{day}%",))}
@@ -165,6 +177,8 @@ def plan(c, days=2, seed=None):
         non_reels = c.execute("select count(*) n from posts where scheduled_at like ? and format not in ('typing_reel','thread_reel','notif_reel')",
                               (f"{day}%",)).fetchone()["n"]
         jobs = [("regular", t) for t in _slot_times(day, config.regular_slots(n_pub))]
+        if (today + timedelta(days=dd)).weekday() not in config.POST_WEEKDAYS:
+            jobs = []
         if trials_on:
             jobs += [("trial", t) for t in _slot_times(day, config.TRIAL_SLOTS[:config.TRIALS_PER_DAY])]
         for kind, t in jobs:
@@ -179,6 +193,8 @@ def plan(c, days=2, seed=None):
             cands = [p for p in cands if series_ok(c, json.loads(p["spec"]), day)]
             if kind == "regular" and has_focus:
                 cands = [p for p in cands if p["format"] in focus]
+            if kind == "regular" and has_tag:
+                cands = [p for p in cands if json.loads(p["spec"]).get(config.FOCUS_TAG)]
             series = sorted((p for p in cands if json.loads(p["spec"]).get("series")),
                             key=lambda p: json.loads(p["spec"])["series"]["ep"])
             if series and kind == "regular" and t.strftime("%H:%M") == config.SERIES_SLOT:

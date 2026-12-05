@@ -1,0 +1,489 @@
+[
+ {
+  "id": "f1-01",
+  "format": "story_split",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "story_loop",
+  "hook": "pov: your best friend has texted you '4:44' every day at 4:44 for a year",
+  "contact": "ellie",
+  "context": [
+   {
+    "from": "them",
+    "text": "4:44",
+    "stamp": "Yesterday 4:44 PM"
+   },
+   {
+    "from": "them",
+    "text": "4:44",
+    "stamp": "Monday 4:44 PM"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 4:44 PM"
+   },
+   {
+    "them": "4:44"
+   },
+   {
+    "t": "ok it's been a year. what is 4:44"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "you'll find out today"
+   },
+   {
+    "t": "ellie i'm scared"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "what time did the bus get us from school every day"
+   },
+   {
+    "t": "4:44"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "every day for 8 years"
+   },
+   {
+    "t": "ok but you moved to london"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "i did"
+   },
+   {
+    "them": "look outside"
+   },
+   {
+    "t": "ELLIE"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "i moved back. it's 4:44 here too now"
+   }
+  ],
+  "caption": "who's your 4:44 person\n\nsome friendships have a time of day.\n\nsend this to your best friend\n\n#bestfriend #longdistance #friendship",
+  "theme": "dark",
+  "flagship": true
+ },
+ {
+  "id": "f1-02",
+  "format": "story_split",
+  "cluster": "Home & family",
+  "hook_pattern": "story_loop",
+  "hook": "pov: your dad has texted you one word every morning for a month",
+  "contact": "dad",
+  "context": [
+   {
+    "from": "me",
+    "text": "finals start monday, wish me luck",
+    "stamp": "Nov 30"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Mon 7:02 AM"
+   },
+   {
+    "them": "you"
+   },
+   {
+    "stamp": "Tue 7:01 AM"
+   },
+   {
+    "them": "are"
+   },
+   {
+    "stamp": "Wed 7:03 AM"
+   },
+   {
+    "them": "going"
+   },
+   {
+    "stamp": "Thu 7:00 AM"
+   },
+   {
+    "them": "to"
+   },
+   {
+    "t": "dad are you ok"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "stamp": "Fri 7:02 AM"
+   },
+   {
+    "them": "crush"
+   },
+   {
+    "stamp": "Sat 7:01 AM"
+   },
+   {
+    "them": "every"
+   },
+   {
+    "t": "is this a ransom note"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "stamp": "Today 7:00 AM"
+   },
+   {
+    "them": "final."
+   },
+   {
+    "them": "it took me a month to learn how to text. love, dad"
+   },
+   {
+    "t": "i'm crying in the library"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   }
+  ],
+  "caption": "read the words in order\n\nhe practiced for a month to send one sentence.\n\nsend this to your dad\n\n#dad #finals #wholesome",
+  "theme": "light",
+  "flagship": true
+ },
+ {
+  "id": "f1-03",
+  "format": "story_split",
+  "cluster": "Future & feeling behind",
+  "hook_pattern": "story_loop",
+  "hook": "pov: you get a text from your own number",
+  "contact": "Me",
+  "context": [],
+  "script": [
+   {
+    "stamp": "Today 9:00 AM"
+   },
+   {
+    "them": "hi. it's you. from 4 years ago"
+   },
+   {
+    "t": "what"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "i scheduled this the night before senior year"
+   },
+   {
+    "them": "did we get into college"
+   },
+   {
+    "t": "...yes"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "are we still scared of everything"
+   },
+   {
+    "t": "less. not none"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "ok"
+   },
+   {
+    "them": "last thing. did you ever thank mom for driving us to every practice"
+   },
+   {
+    "t": "not yet"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "stamp": "You → Mom: thank you for every practice. i never said it"
+   }
+  ],
+  "caption": "what would 16-year-old you ask\n\nsome texts take 4 years to deliver.\n\nsend this to your mom (or your 16-year-old self)\n\n#future #mom #nostalgia",
+  "theme": "dark",
+  "flagship": true
+ },
+ {
+  "id": "f1-04",
+  "format": "story_split",
+  "cluster": "Social anxiety (class & social)",
+  "hook_pattern": "story_loop",
+  "hook": "pov: your little brother asks you how to text a girl",
+  "contact": "leo (brother)",
+  "context": [
+   {
+    "from": "them",
+    "text": "can i borrow your charger",
+    "stamp": "Yesterday"
+   },
+   {
+    "from": "me",
+    "text": "no"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 8:41 PM"
+   },
+   {
+    "them": "how do i ask maya to the winter dance. be fast she's online"
+   },
+   {
+    "t": "say: hey, want to go to the dance with me? (be chill, don't double text)"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "sent"
+   },
+   {
+    "t": "leo did you send the part in brackets"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "..."
+   },
+   {
+    "them": "yes"
+   },
+   {
+    "t": "LEO"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "WAIT she replied"
+   },
+   {
+    "t": "what did she say"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "'yes. tell your sister i'll be chill'"
+   }
+  ],
+  "caption": "who needed this help in 8th grade\n\nthe brackets were not part of the message.\n\nsend this to your sibling\n\n#siblings #crush #texting",
+  "theme": "dark",
+  "flagship": true
+ },
+ {
+  "id": "f1-05",
+  "format": "story_split",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "story_loop",
+  "hook": "pov: you find out your friends have a group chat called 'operation sofia'",
+  "contact": "maya",
+  "context": [
+   {
+    "from": "them",
+    "text": "dinner tonight?",
+    "stamp": "Today 11:02 AM"
+   },
+   {
+    "from": "me",
+    "text": "yes!!"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 2:17 PM"
+   },
+   {
+    "t": "why is there a group chat called 'operation sofia'"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "how do you know about that"
+   },
+   {
+    "t": "your phone lit up on the table"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "ok don't be mad"
+   },
+   {
+    "t": "i'm already mad"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "you said you couldn't afford to fly home for christmas"
+   },
+   {
+    "t": "..."
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "so 6 of us put in $40 each"
+   },
+   {
+    "them": "your flight is the 19th. operation complete"
+   }
+  ],
+  "caption": "who would do this for you\n\nthe best group chat you'll never be in.\n\nsend this to your group chat\n\n#friends #christmas #wholesome",
+  "theme": "dark",
+  "flagship": true
+ },
+ {
+  "id": "f1-06",
+  "format": "story_split",
+  "cluster": "Home & family",
+  "hook_pattern": "story_loop",
+  "hook": "pov: a stranger texts your mom from your phone",
+  "contact": "mom",
+  "context": [
+   {
+    "from": "me",
+    "text": "boarding! love you",
+    "stamp": "Today 2:05 PM"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 6:12 PM"
+   },
+   {
+    "them": "why does your phone say 'i think we switched phones at gate 14'"
+   },
+   {
+    "t": "mom it's me. i have HIS phone"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "who is HE"
+   },
+   {
+    "t": "a guy at the airport. same case"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "he says he's 23 and you have a lot of photos of a cat"
+   },
+   {
+    "t": "tell him to stop looking"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "he says the cat is very handsome"
+   },
+   {
+    "them": "he's meeting you at baggage claim 3"
+   },
+   {
+    "them": "also he's single. i asked"
+   }
+  ],
+  "caption": "who's your mom asking about\n\nmoms will turn a lost phone into a wedding.\n\nsend this to your mom\n\n#mom #airport #holidaytravel",
+  "theme": "light",
+  "flagship": true
+ }
+]

@@ -42,7 +42,7 @@ def set_value(key, value):
 
 TZ = get("TIMEZONE", "America/Chicago")
 GRAPH = get("GRAPH_VERSION", "v24.0")
-REGULAR_SLOTS = [s.strip() for s in get("REGULAR_SLOTS", "09:20,12:10,15:05,18:00,21:30").split(",")]
+REGULAR_SLOTS = [s.strip() for s in get("REGULAR_SLOTS", "19:40").split(",")]  # Dec 5: 5 flagship posts a week, one prime-time slot
 TRIAL_SLOTS = [s.strip() for s in get("TRIAL_SLOTS", "08:40,10:20,12:55,14:50,16:25,19:05,22:40,23:55").split(",")]
 TRIALS_PER_DAY = int(get("TRIALS_PER_DAY", "8"))
 TRIAL_MIN_FOLLOWERS = int(get("TRIAL_MIN_FOLLOWERS", "200"))
@@ -61,3 +61,6 @@ AI_LABEL = get("AI_LABEL_SYNTHETIC_MEDIA", "false").lower() == "true"
 
 SERIES_SLOT = os.environ.get("SERIES_SLOT", "18:00")  # serialized story: one episode a day, same time
 FOCUS_FORMATS = os.environ.get("FOCUS_FORMATS", "story_split").split(",")  # see planner.plan
+# days with a regular post (Mon=0 .. Sun=6). Sun-Thu evenings: 5 a week, each one made to travel
+POST_WEEKDAYS = {int(x) for x in os.environ.get("POST_WEEKDAYS", "6,0,1,2,3").split(",") if x.strip()}
+FOCUS_TAG = os.environ.get("FOCUS_TAG", "flagship")  # spec key: when >=1 flagged post is in stock, only those post

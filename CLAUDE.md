@@ -13,6 +13,16 @@ Rodrigo scrapped the old content style: 300+ views per reel, 0 shares, 0 follows
 - Caption: one-tap question first, one line of truth, "send this to…", ≤3 hashtags. Where it fits naturally, put the useful text in the caption ("the exact words: …").
 - Measure skip rate and watch-through first; shares second.
 
+### Since Dec 5 (later): 5 flagship posts a week, nothing else
+Rodrigo: "5 posts a week that all go super viral beat 1,000 that don't." The planner posts **one video a day at 19:40 CT, Sun–Thu** (`REGULAR_SLOTS`, `POST_WEEKDAYS`), and only posts with `"flagship": true` while any are in stock. Every flagship must pass this checklist (research Dec 2026: curiosity gaps hold viewers, loops earn rewatches, DM shares above ~2% of reach signal virality):
+1. **Planted clue / rewatch loop:** something in the first 2 seconds only makes sense after the twist (the "day 21" on the venmo request, the 4:44 timestamps, the one-word-a-day texts). Viewers rewatch to catch it.
+2. **Curiosity gap in frame 1:** the hook names an impossible-sounding situation ("a text from your own number"). The first message arrives in under 0.6s.
+3. **Every message opens a new question;** never explain early. 10–14 messages, 15–19s.
+4. **The twist recontextualizes the start** and is high-emotion (laugh-out-loud, or a lump in the throat), never someone's pain.
+5. **An obvious person to send it to** (best friend, mom, dad, sibling, roommate, the group chat). Caption says who.
+6. **Render it and watch the frames** (0.6s, midpoint, last 2s): the hook readable, the twist on screen at the end.
+If a video wouldn't make you send it to someone, don't post it.
+
 ## What wins reach (research Dec 2026 + our own data). Read this before writing anything.
 - Instagram ranks reels by **watch time first, then sends per reach (DM shares, weighted ~3-5x likes for non-followers), then likes per reach**. A post nobody sends to a friend does not travel.
 - Our data, first 16 posts: reels reach ~110-150 each, carousels ~0 (a new account's carousels go to followers, and we have none). 3-second skip was 38-62% when reels opened on a still screen. So: **reels only until 200 followers**, frame 1 must move and must say the situation in big text.

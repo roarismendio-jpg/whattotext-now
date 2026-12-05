@@ -39,7 +39,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 24,
+  "published_window": 25,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -52,6 +52,11 @@
       "median": 2.98
     },
     "typing_reel x what_to_text_back": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
+    },
+    "copy_carousel x what_to_text_back": {
       "n": 1,
       "mean": 0.0,
       "median": 0.0
@@ -144,8 +149,8 @@
       "median": 0.0
     },
     "Getting help": {
-      "n": 5,
-      "mean": 2.3120000000000003,
+      "n": 6,
+      "mean": 1.9266666666666667,
       "median": 0.0
     },
     "Home & family": {
@@ -413,6 +418,25 @@
       "hook": "what to text back when a friend says 'i'm not doing great'"
     },
     {
+      "id": "c03",
+      "format": "copy_carousel",
+      "hook_pattern": "what_to_text_back",
+      "cluster": "Getting help",
+      "kind": "regular",
+      "pair": "P3",
+      "published_at": "2026-12-04T03:37:49.295240+00:00",
+      "permalink": "https://www.instagram.com/p/DggwWnQoZ1e/",
+      "reach": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "skip_rate": null,
+      "score": 0.0,
+      "judged": true,
+      "hook": "what to text back when a friend says 'i'm not doing great'"
+    },
+    {
       "id": "n01",
       "format": "notes_carousel",
       "hook_pattern": "exact_words",
@@ -468,28 +492,26 @@
       "score": 0.0,
       "judged": true,
       "hook": "70% of 18\u201334 year olds wish someone would check in on them"
-    },
-    {
-      "id": "c07",
-      "format": "copy_carousel",
-      "hook_pattern": "how_to",
-      "cluster": "Post-grad & new city",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-11-29T18:11:09.996832+00:00",
-      "permalink": "https://www.instagram.com/p/DgVcWBIDQ3U/",
-      "reach": 0,
-      "views": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "judged": true,
-      "hook": "how to tell your manager you're overwhelmed (without sounding like you can't handle it)"
     }
   ],
   "all_recent": [
+    {
+      "id": "b2r02",
+      "format": "typing_reel",
+      "hook_pattern": "what_to_text_back",
+      "cluster": "Loneliness & friendship",
+      "published_at": "2026-12-05T03:39:37.658383+00:00",
+      "permalink": "https://www.instagram.com/reel/DgjVUfVzXgD/",
+      "reach": 0,
+      "views": 0,
+      "likes": null,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 0.0,
+      "score": 0.0,
+      "hook": "what to text your friend right after their breakup"
+    },
     {
       "id": "b3r07",
       "format": "typing_reel",
@@ -497,13 +519,13 @@
       "cluster": "Money",
       "published_at": "2026-12-05T00:04:48.510905+00:00",
       "permalink": "https://www.instagram.com/reel/Dgi8vt1qb2j/",
-      "reach": 0,
-      "views": 10,
+      "reach": 103,
+      "views": 141,
       "likes": null,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 0.0,
+      "skip_rate": 47.1,
       "score": 0.0,
       "hook": "don't say 'maybe' to the trip you can't afford"
     },
@@ -933,8 +955,8 @@
       "min_reach": 500,
       "window_h": 48,
       "decision_rule": "winner if score ratio >= 1.3 after both judged; else inconclusive",
-      "status": "running",
-      "result": null
+      "status": "done",
+      "result": "r03 won on format (0.0 vs 0.0, xinf)"
     },
     {
       "id": "b2-deletion",
@@ -1058,7 +1080,7 @@
     }
   ],
   "backlog_ready": 112,
-  "scheduled": 11,
+  "scheduled": 10,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [

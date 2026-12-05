@@ -41,6 +41,7 @@ Affirmations, "gentle reminder", "you're allowed", "it's okay to not be okay", "
 - `"not_before"` / `"not_after"` (`YYYY-MM-DD`): timely posts (finals, break, holidays, NYE) only get scheduled inside their window.
 - `"test": {"id", "variable", "hypothesis"}`: every post sharing a test id is an arm, and import pre-registers the test. Change exactly one thing between arms.
 - `"to"` (mail formats): the recipient line, e.g. "Dana (landlord)".
+- `"series": {"id": "gc1", "ep": 1}`: a serialized story. Episodes post in order, one a day in the 18:00 slot. Each episode teaches one exact text and ends on a cliffhanger; caption ends "ep N tomorrow, 6pm. follow so you don't miss it". Group chats can name senders in the script: `{"them": "text", "name": "jordan"}`; system lines like "dev left the conversation" are `{"stamp": ...}`. Keep the cast (me, maya, jordan, dev) across seasons; when a season ends, write the next one (new arc, same people) so the evening slot never goes empty.
 - `"boost": true`: the planner posts boosted posts first. Use it for a new bet you want data on fast (a new format or angle), never for a whole batch.
 
 Rules that apply to every format:
@@ -56,7 +57,7 @@ Rules that apply to every format:
 - Sources go in the caption (name, year). Never invent numbers.
 
 ## Hook patterns (field `hook_pattern`; these are bandit arms, so keep them consistent)
-`text_to_send_when` · `how_to` · `how_to_say_no` · `what_to_text_back` · `send_this_to` · `exact_words` · `dont_send` · `number_first` · `list` · `story_thread` · `identity` ("for the friend who always listens…").
+`text_to_send_when` · `how_to` · `how_to_say_no` · `what_to_text_back` · `send_this_to` · `exact_words` · `dont_send` · `number_first` · `list` · `story_thread` · `pov_open` ("pov: <the exact moment>") · `series_episode` · `identity` ("for the friend who always listens…").
 You may add a new pattern when testing something genuinely new. Give it a new name; don't reuse an old one for a different idea.
 
 ## Topic clusters (field `cluster`, from the Phase 1 problem bank)

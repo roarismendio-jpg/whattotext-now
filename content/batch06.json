@@ -1,0 +1,757 @@
+[
+ {
+  "id": "gc1-01",
+  "format": "thread_reel",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "series_episode",
+  "hook": "the group chat, ep 1: dev just left the chat",
+  "contact": "the 4 of us",
+  "context": [
+   {
+    "from": "them",
+    "name": "jordan",
+    "text": "who's coming friday",
+    "stamp": "Today 9:14 PM"
+   },
+   {
+    "from": "them",
+    "name": "maya",
+    "text": "me!!"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 11:42 PM"
+   },
+   {
+    "stamp": "dev left the conversation"
+   },
+   {
+    "them": "wait what",
+    "name": "jordan"
+   },
+   {
+    "them": "did someone say something??",
+    "name": "maya"
+   },
+   {
+    "t": "ok who did something to dev"
+   },
+   {
+    "p": 0.9
+   },
+   {
+    "d": 27
+   },
+   {
+    "t": "nobody pile on him. i'll text him myself, just me."
+   },
+   {
+    "p": 0.4
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "ok but he unfollowed me too",
+    "name": "maya"
+   }
+  ],
+  "caption": "who's the dev in your group\n\nwhen someone goes quiet, the whole group chat asking \"what happened??\" feels like a spotlight. one person reaching out alone feels like a friend.\n\nep 2 tomorrow, 6pm. follow so you don't miss it\n\n#groupchat #friendship #series",
+  "series": {
+   "id": "gc1",
+   "ep": 1
+  },
+  "not_before": "2026-12-05",
+  "theme": "dark"
+ },
+ {
+  "id": "gc1-02",
+  "format": "thread_reel",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "series_episode",
+  "hook": "the group chat, ep 2: texting dev after he left",
+  "contact": "dev",
+  "context": [
+   {
+    "from": "them",
+    "text": "you coming to the game?",
+    "stamp": "Oct 28"
+   },
+   {
+    "from": "me",
+    "text": "obviously"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 12:03 AM"
+   },
+   {
+    "t": "why'd you leave the gc lol"
+   },
+   {
+    "p": 0.9
+   },
+   {
+    "d": 26
+   },
+   {
+    "t": "not asking about the chat. just checking on you. food tomorrow, just us?"
+   },
+   {
+    "p": 0.4
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "maybe"
+   },
+   {
+    "them": "it's not you guys. it's kind of a lot right now"
+   }
+  ],
+  "caption": "what would you have sent him\n\nthe text that doesn't ask for an explanation:\n\"not asking about the chat. just checking on you. food tomorrow, just us?\"\n\nep 3 tomorrow, 6pm. follow so you don't miss it\n\n#friendship #checkingin #series",
+  "series": {
+   "id": "gc1",
+   "ep": 2
+  },
+  "not_before": "2026-12-05",
+  "theme": "dark"
+ },
+ {
+  "id": "gc1-03",
+  "format": "thread_reel",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "series_episode",
+  "hook": "the group chat, ep 3: maya wants the tea on dev",
+  "contact": "maya",
+  "context": [
+   {
+    "from": "me",
+    "text": "saw dev at the dining hall",
+    "stamp": "Today 1:15 PM"
+   }
+  ],
+  "script": [
+   {
+    "them": "SO?? what's going on with him"
+   },
+   {
+    "t": "ok so basically his family stuff is"
+   },
+   {
+    "p": 0.9
+   },
+   {
+    "d": 35
+   },
+   {
+    "t": "he's ok. it's his to share, not mine. but can we make the trip cheaper?"
+   },
+   {
+    "p": 0.4
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "say less. redoing the budget now"
+   }
+  ],
+  "caption": "be honest, would you have told maya\n\nprotecting a friend's story is the whole job:\n\"he's ok. it's his to share, not mine. but can we make the trip cheaper?\"\n\nep 4 tomorrow, 6pm. follow so you don't miss it\n\n#friendship #loyalty #series",
+  "series": {
+   "id": "gc1",
+   "ep": 3
+  },
+  "not_before": "2026-12-05"
+ },
+ {
+  "id": "gc1-04",
+  "format": "thread_reel",
+  "cluster": "Money",
+  "hook_pattern": "series_episode",
+  "hook": "the group chat, ep 4: jordan noticed the budget changed",
+  "contact": "the 4 of us",
+  "context": [
+   {
+    "from": "them",
+    "name": "maya",
+    "text": "updated the trip doc",
+    "stamp": "Today 3:40 PM"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 4:02 PM"
+   },
+   {
+    "them": "why is the airbnb suddenly $150?? we picked the lake house",
+    "name": "jordan"
+   },
+   {
+    "t": "because not everyone is rich jordan"
+   },
+   {
+    "p": 0.9
+   },
+   {
+    "d": 35
+   },
+   {
+    "t": "i asked maya to. cheaper place = everyone can come. lake house next year, i'll plan it"
+   },
+   {
+    "p": 0.4
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "...fine. but i'm picking the playlist",
+    "name": "jordan"
+   },
+   {
+    "them": "ok now someone add dev back",
+    "name": "maya"
+   }
+  ],
+  "caption": "who's the jordan in your group (affectionate)\n\nyou can make the trip cheaper without making anyone explain why:\n\"cheaper place = everyone can come. lake house next year, i'll plan it\"\n\nep 5 tomorrow, 6pm. follow so you don't miss it\n\n#money #friends #series",
+  "series": {
+   "id": "gc1",
+   "ep": 4
+  },
+  "not_before": "2026-12-05"
+ },
+ {
+  "id": "gc1-05",
+  "format": "thread_reel",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "series_episode",
+  "hook": "the group chat, ep 5: adding dev back",
+  "contact": "the 4 of us",
+  "context": [
+   {
+    "from": "them",
+    "name": "jordan",
+    "text": "the playlist is non-negotiable",
+    "stamp": "Yesterday"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 6:10 PM"
+   },
+   {
+    "stamp": "you added dev to the conversation"
+   },
+   {
+    "them": "hi",
+    "name": "dev"
+   },
+   {
+    "them": "DEV",
+    "name": "jordan"
+   },
+   {
+    "t": "omg dev we were so worried"
+   },
+   {
+    "p": 0.9
+   },
+   {
+    "d": 26
+   },
+   {
+    "t": "welcome back. no speeches. thursday dinner, who's in"
+   },
+   {
+    "p": 0.4
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "in",
+    "name": "dev"
+   },
+   {
+    "them": "also i have news and nobody's going to like it",
+    "name": "jordan"
+   }
+  ],
+  "caption": "has anyone ever added you back to a chat\n\nthe best welcome back is not a big deal:\n\"welcome back. no speeches. thursday dinner, who's in\"\n\nep 6 tomorrow, 6pm. follow so you don't miss it\n\n#groupchat #friendship #series",
+  "series": {
+   "id": "gc1",
+   "ep": 5
+  },
+  "not_before": "2026-12-05"
+ },
+ {
+  "id": "gc1-06",
+  "format": "thread_reel",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "series_episode",
+  "hook": "the group chat, ep 6: jordan's news",
+  "contact": "the 4 of us",
+  "context": [
+   {
+    "from": "them",
+    "name": "dev",
+    "text": "in",
+    "stamp": "Today 6:10 PM"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 6:12 PM"
+   },
+   {
+    "them": "i'm transferring next semester. i'm moving home",
+    "name": "jordan"
+   },
+   {
+    "stamp": "Read by maya, dev"
+   },
+   {
+    "t": "wait you can't just leave"
+   },
+   {
+    "p": 0.9
+   },
+   {
+    "d": 25
+   },
+   {
+    "t": "that's huge. i'm sad and happy for you at the same time. real goodbye before break"
+   },
+   {
+    "p": 0.4
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "don't make me cry in the library",
+    "name": "jordan"
+   },
+   {
+    "them": "i'm not ok with this",
+    "name": "maya"
+   }
+  ],
+  "caption": "who in your life is moving away\n\nsad and happy can go in the same text:\n\"that's huge. i'm sad and happy for you at the same time. real goodbye before break\"\n\nep 7 tomorrow, 6pm. follow so you don't miss it\n\n#friendship #movingaway #series",
+  "series": {
+   "id": "gc1",
+   "ep": 6
+  },
+  "not_before": "2026-12-05"
+ },
+ {
+  "id": "gc1-07",
+  "format": "thread_reel",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "series_episode",
+  "hook": "the group chat, ep 7: maya is mad at jordan",
+  "contact": "maya",
+  "context": [
+   {
+    "from": "them",
+    "text": "i'm not ok with this",
+    "stamp": "Today 6:12 PM"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 10:48 PM"
+   },
+   {
+    "them": "am i a bad friend for being mad he's leaving"
+   },
+   {
+    "t": "kinda yeah"
+   },
+   {
+    "p": 0.9
+   },
+   {
+    "d": 10
+   },
+   {
+    "t": "no. you're sad and it's coming out as mad. tell him you'll miss him, not that you're mad"
+   },
+   {
+    "p": 0.4
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "ugh. you're right"
+   },
+   {
+    "them": "also i think i failed my orgo final"
+   }
+  ],
+  "caption": "ever been mad at someone for leaving\n\nmad is usually sad in a jacket:\n\"tell him you'll miss him, not that you're mad\"\n\nep 8 tomorrow, 6pm. follow so you don't miss it\n\n#friendship #feelings #series",
+  "series": {
+   "id": "gc1",
+   "ep": 7
+  },
+  "not_before": "2026-12-05",
+  "theme": "dark"
+ },
+ {
+  "id": "gc1-08",
+  "format": "thread_reel",
+  "cluster": "School stress & procrastination",
+  "hook_pattern": "series_episode",
+  "hook": "the group chat, ep 8: the night before the last final",
+  "contact": "the 4 of us",
+  "context": [
+   {
+    "from": "them",
+    "name": "maya",
+    "text": "orgo is over. i'm choosing peace",
+    "stamp": "Today 2:30 PM"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 11:51 PM"
+   },
+   {
+    "them": "can't sleep",
+    "name": "maya"
+   },
+   {
+    "them": "same",
+    "name": "dev"
+   },
+   {
+    "them": "same",
+    "name": "jordan"
+   },
+   {
+    "t": "lol we're all doomed"
+   },
+   {
+    "p": 0.9
+   },
+   {
+    "d": 20
+   },
+   {
+    "t": "facetime till 1, mics muted, then everyone sleeps. nobody's doing this alone"
+   },
+   {
+    "p": 0.4
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "calling",
+    "name": "jordan"
+   },
+   {
+    "them": "thanks for not giving up on me btw",
+    "name": "dev"
+   }
+  ],
+  "caption": "how many finals left\n\nstudying alone at midnight turns into 3am. together, it ends at 1:\n\"facetime till 1, mics muted, then everyone sleeps. nobody's doing this alone\"\n\nep 9 tomorrow, 6pm. follow so you don't miss it\n\n#finals #studywithme #series",
+  "series": {
+   "id": "gc1",
+   "ep": 8
+  },
+  "not_before": "2026-12-05",
+  "theme": "dark"
+ },
+ {
+  "id": "gc1-09",
+  "format": "thread_reel",
+  "cluster": "Getting help",
+  "hook_pattern": "series_episode",
+  "hook": "the group chat, ep 9: dev finally says it",
+  "contact": "dev",
+  "context": [
+   {
+    "from": "them",
+    "text": "thanks for not giving up on me btw",
+    "stamp": "Today 11:58 PM"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 12:04 AM"
+   },
+   {
+    "t": "lol it's nothing"
+   },
+   {
+    "p": 0.9
+   },
+   {
+    "d": 16
+   },
+   {
+    "t": "you'd do the same. you've got me, for real. even when it's bad"
+   },
+   {
+    "p": 0.4
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "it's been bad. my dad lost his job in october and i didn't know how to say it"
+   },
+   {
+    "them": "can i tell the others? i don't know how"
+   }
+  ],
+  "caption": "who would you tell first\n\nwhen someone opens up, you don't need the perfect thing to say. you need to stay:\n\"you've got me, for real. even when it's bad\"\n\nif it's heavier than a bad stretch, call or text 988 (US), any time.\n\nep 10 tomorrow, 6pm. follow so you don't miss it\n\n#friendship #showingup #series",
+  "series": {
+   "id": "gc1",
+   "ep": 9
+  },
+  "not_before": "2026-12-05",
+  "theme": "dark"
+ },
+ {
+  "id": "gc1-10",
+  "format": "thread_reel",
+  "cluster": "Getting help",
+  "hook_pattern": "series_episode",
+  "hook": "the group chat, ep 10: how dev tells the group",
+  "contact": "dev",
+  "context": [
+   {
+    "from": "them",
+    "text": "can i tell the others? i don't know how",
+    "stamp": "Today 12:06 AM"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 12:09 AM"
+   },
+   {
+    "t": "idk just say it i guess"
+   },
+   {
+    "p": 0.9
+   },
+   {
+    "d": 23
+   },
+   {
+    "t": "you can just send: \"things have been rough at home since october, that's why i went quiet. don't need anything, just wanted you to know\""
+   },
+   {
+    "p": 0.4
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "ok"
+   },
+   {
+    "them": "sending it"
+   }
+  ],
+  "caption": "save this one\n\nthe text for when you went quiet and want your people back:\n\"things have been rough at home since october, that's why i went quiet. don't need anything, just wanted you to know\"\n\nif it's heavier than rough: call or text 988 (US).\n\nep 11 tomorrow, 6pm. follow so you don't miss it\n\n#friendship #openingup #series",
+  "series": {
+   "id": "gc1",
+   "ep": 10
+  },
+  "not_before": "2026-12-05",
+  "theme": "dark"
+ },
+ {
+  "id": "gc1-11",
+  "format": "thread_reel",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "series_episode",
+  "hook": "the group chat, ep 11: dev told everyone",
+  "contact": "the 4 of us",
+  "context": [
+   {
+    "from": "them",
+    "name": "maya",
+    "text": "goodnight losers",
+    "stamp": "Today 11:30 PM"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 12:14 AM"
+   },
+   {
+    "them": "things have been rough at home since october, that's why i went quiet. don't need anything, just wanted you to know",
+    "name": "dev"
+   },
+   {
+    "them": "dev. we love you",
+    "name": "jordan"
+   },
+   {
+    "them": "i'm so glad you told us",
+    "name": "maya"
+   },
+   {
+    "t": "omg dev"
+   },
+   {
+    "p": 0.9
+   },
+   {
+    "d": 7
+   },
+   {
+    "t": "nothing changes except you don't have to pretend anymore"
+   },
+   {
+    "p": 0.4
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "ok i need to say something too",
+    "name": "jordan"
+   }
+  ],
+  "caption": "who would you send this to\n\nwhat to say when a friend finally tells the group:\n\"nothing changes except you don't have to pretend anymore\"\n\nep 12 tomorrow, 6pm. follow so you don't miss it\n\n#groupchat #friendship #series",
+  "series": {
+   "id": "gc1",
+   "ep": 11
+  },
+  "not_before": "2026-12-05",
+  "theme": "dark"
+ },
+ {
+  "id": "gc1-12",
+  "format": "thread_reel",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "series_episode",
+  "hook": "the group chat, ep 12: jordan's last week",
+  "contact": "the 4 of us",
+  "context": [
+   {
+    "from": "them",
+    "name": "jordan",
+    "text": "ok i need to say something too",
+    "stamp": "Today 12:20 AM"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 12:21 AM"
+   },
+   {
+    "them": "i'm transferring partly bc i was lonely here before you guys. didn't want to say it",
+    "name": "jordan"
+   },
+   {
+    "them": "jordan...",
+    "name": "maya"
+   },
+   {
+    "t": "wait you were lonely??"
+   },
+   {
+    "p": 0.9
+   },
+   {
+    "d": 22
+   },
+   {
+    "t": "you're not lonely anymore. and you're not getting rid of us by moving. weekly facetime, i'm calling it"
+   },
+   {
+    "p": 0.4
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "ok now i'm crying in the library",
+    "name": "jordan"
+   },
+   {
+    "them": "lake house next year. all 4 of us",
+    "name": "dev"
+   }
+  ],
+  "caption": "who's your weekly facetime\n\nmoving away doesn't end a friendship. no plan does:\n\"you're not getting rid of us by moving. weekly facetime, i'm calling it\"\n\nthe finale tomorrow, 6pm. follow so you don't miss it\n\n#friendship #longdistance #series",
+  "series": {
+   "id": "gc1",
+   "ep": 12
+  },
+  "not_before": "2026-12-05"
+ },
+ {
+  "id": "gc1-13",
+  "format": "thread_reel",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "series_episode",
+  "hook": "the group chat, finale: the last text of the semester",
+  "contact": "the 4 of us",
+  "context": [
+   {
+    "from": "them",
+    "name": "dev",
+    "text": "lake house next year. all 4 of us",
+    "stamp": "Yesterday"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 8:02 PM"
+   },
+   {
+    "them": "last night on campus",
+    "name": "maya"
+   },
+   {
+    "them": "dining hall one last time?",
+    "name": "jordan"
+   },
+   {
+    "t": "ok who's crying"
+   },
+   {
+    "p": 0.9
+   },
+   {
+    "d": 15
+   },
+   {
+    "t": "7pm, our table. jordan, you're not allowed to leave without a group photo"
+   },
+   {
+    "p": 0.4
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "on my way",
+    "name": "dev"
+   },
+   {
+    "them": "bringing the playlist",
+    "name": "jordan"
+   }
+  ],
+  "caption": "who's your 4\n\nthe whole season, one rule: someone has to name the plan.\n\"7pm, our table\"\n\nsend this to your group chat. season 2 in january\n\n#groupchat #friendship #series",
+  "series": {
+   "id": "gc1",
+   "ep": 13
+  },
+  "not_before": "2026-12-05"
+ }
+]

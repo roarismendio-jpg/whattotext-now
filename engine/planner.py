@@ -109,6 +109,25 @@ def eligible(row, kind, day):
     return True
 
 
+def series_ok(c, sp, day):
+    """Serialized posts ("series": {"id", "ep"}): one episode a day, in order. Episode n waits until n-1 is
+    scheduled on an earlier day (or published)."""
+    se = sp.get("series")
+    if not se:
+        return True
+    for r in c.execute("select spec, scheduled_at, status from posts where status in ('scheduled','published')"):
+        o = json.loads(r["spec"]).get("series")
+        if o and o["id"] == se["id"] and (r["scheduled_at"] or "")[:10] == day:
+            return False
+    if se["ep"] == 1:
+        return True
+    for r in c.execute("select spec, scheduled_at, status from posts where status in ('scheduled','published')"):
+        o = json.loads(r["spec"]).get("series")
+        if o and o["id"] == se["id"] and o["ep"] == se["ep"] - 1:
+            return r["status"] == "published" or (r["scheduled_at"] or "")[:10] < day
+    return False
+
+
 def _slot_times(day, slots):
     return [datetime.strptime(f"{day} {s}", "%Y-%m-%d %H:%M").replace(tzinfo=TZ) for s in slots]
 
@@ -148,6 +167,13 @@ def plan(c, days=2, seed=None):
             q = "select * from posts where status='ready' and scheduled_at is null"
             cands = [p for p in c.execute(q) if (kind == "regular" or p["format"] in REEL_FORMATS)
                      and not (p["pair"] and p["pair"] in used_pairs) and eligible(p, kind, day)]
+            cands = [p for p in cands if series_ok(c, json.loads(p["spec"]), day)]
+            series = sorted((p for p in cands if json.loads(p["spec"]).get("series")),
+                            key=lambda p: json.loads(p["spec"])["series"]["ep"])
+            if series and kind == "regular" and t.strftime("%H:%M") == config.SERIES_SLOT:
+                cands = series[:1]  # the series owns the evening slot: same time every day, like a show
+            else:
+                cands = [p for p in cands if not json.loads(p["spec"]).get("series")]
             boosted = [p for p in cands if json.loads(p["spec"]).get("boost")]
             day_boosted = sum(1 for r in c.execute("select spec from posts where scheduled_at like ?", (f"{day}%",))
                               if json.loads(r["spec"]).get("boost"))

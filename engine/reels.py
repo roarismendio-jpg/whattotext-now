@@ -10,7 +10,7 @@ Script ops (list, in order):
   {"p": 0.8}                    pause (seconds)
   {"d": 12}                     backspace n chars
   {"send": true}                send what's in the compose box
-  {"them": "text"}              other person types (dots) then their bubble appears
+  {"them": "text", "name": "jo"} other person types (dots) then their bubble appears (name: group chats)
   {"stamp": "Thursday 9:14 PM"} time label in the thread (use to show days passing)
 
 Spec options:
@@ -87,7 +87,7 @@ def build_timeline(p, seed):
             ev.append((t, "dots_on", None))
             # a reel that opens on their message lands it fast: the first second has to say the situation
             t += 0.45 if not any(e[1] in ("key", "send", "them", "prefill") for e in ev) else min(1.4, 0.6 + len(op["them"]) * 0.008)
-            ev.append((t, "them", op["them"]))
+            ev.append((t, "them", (op["them"], op["name"]) if op.get("name") else op["them"]))
             t += 0.3 + len(op["them"]) * 0.022  # reading time
         elif "stamp" in op:
             ev.append((t, "stamp", op["stamp"]))
@@ -293,7 +293,7 @@ def render_reel(p, out_dir: Path, seed=None):
                 dots = True
             elif kind == "them":
                 dots = False
-                thread.append(("them", pl))
+                thread.append(("them", pl[0], pl[1]) if isinstance(pl, tuple) else ("them", pl))
             elif kind == "stamp":
                 thread.append(("stamp", pl))
             ei += 1

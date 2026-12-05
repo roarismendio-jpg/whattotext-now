@@ -39,3 +39,5 @@
 - thread_reel b3t02 is the best post so far: 138 reach, 40.6% skip. The story opening (a real thread with a reply coming) holds people better than a lock screen.
 - carousels/notes/dont_send: 0 reach on every one posted pre-200 (n=12). Planner now posts reels only until 200 followers.
 - still 0 shares, 0 follows after ~30 posts. The bottleneck is the first 3 seconds; next batch must open mid-story, not on a hook card.
+- frame check (b3t02 vs n4-07): the first frame was mostly empty, with small chat text and a title-card hook ("as told by my lock screen") that names a format, not a situation. Renderer v5: chat text 44->54px, bubbles 80% wide, their message lands at 0.5s when a reel opens on it.
+- batch05 (25 typing reels, 7-12s): hooks are "pov: <the exact moment>", frame 1 shows the message that starts it, every caption carries the text to copy. Tests: b5_open (their message first vs my half-typed message, 6 vs 2+) and b5_payoff (reply after send vs none). 6 boosted.

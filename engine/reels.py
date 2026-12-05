@@ -85,7 +85,8 @@ def build_timeline(p, seed):
             t += 0.35
         elif "them" in op:
             ev.append((t, "dots_on", None))
-            t += min(1.4, 0.6 + len(op["them"]) * 0.008)
+            # a reel that opens on their message lands it fast: the first second has to say the situation
+            t += 0.45 if not any(e[1] in ("key", "send", "them", "prefill") for e in ev) else min(1.4, 0.6 + len(op["them"]) * 0.008)
             ev.append((t, "them", op["them"]))
             t += 0.3 + len(op["them"]) * 0.022  # reading time
         elif "stamp" in op:
@@ -117,9 +118,9 @@ def draw_header(d, th, name):
     d.text((cx - d.textlength(name + " ›", font=fn) / 2, 168), name + " ›", font=fn, fill=th["text"])
 
 
-def bubble(d, th, text, y, mine, size=44, sender=None, dry=False):
+def bubble(d, th, text, y, mine, size=54, sender=None, dry=False):  # v5: bigger text, readable on a feed
     f = S.font("Regular", size)
-    maxw = int(W * 0.74)
+    maxw = int(W * 0.8)
     px, py = 34, 24
     lines = S.wrap(d, text, f, maxw - 2 * px)
     lh = int(size * 1.3)
@@ -127,8 +128,8 @@ def bubble(d, th, text, y, mine, size=44, sender=None, dry=False):
     bh = int(len(lines) * lh + 2 * py - (lh - size) * 0.6)
     if sender and not mine:
         if not dry:
-            d.text((70, y), sender, font=S.font("Regular", 26), fill=th["sub"])
-        y += 38
+            d.text((70, y), sender, font=S.font("Regular", 30), fill=th["sub"])
+        y += 42
     x0 = W - 40 - bw if mine else 40
     if not dry:
         d.rounded_rectangle((x0, y, x0 + bw, y + bh), radius=42, fill=th["me_bub"] if mine else th["them_bub"])
@@ -140,23 +141,23 @@ def bubble(d, th, text, y, mine, size=44, sender=None, dry=False):
 
 
 def dots_bubble(d, th, y, t, dry=False):
-    bw, bh = 150, 92
+    bw, bh = 170, 104
     if not dry:
         d.rounded_rectangle((40, y, 40 + bw, y + bh), radius=42, fill=th["them_bub"])
         for i in range(3):
             phase = (t * 3 - i * 0.33) % 1
             a = 0.35 + 0.65 * (1 - abs(phase - 0.5) * 2)
             col = tuple(int(c * a + bc * (1 - a)) for c, bc in zip((142, 142, 147), (233, 233, 235) if th is THEMES["light"] else (38, 38, 41)))
-            cx = 40 + 42 + i * 33
-            d.ellipse((cx - 11, y + bh / 2 - 11, cx + 11, y + bh / 2 + 11), fill=col)
+            cx = 40 + 50 + i * 36
+            d.ellipse((cx - 12, y + bh / 2 - 12, cx + 12, y + bh / 2 + 12), fill=col)
     return y + bh
 
 
 def stamp(d, th, text, y, dry=False):
     if not dry:
-        f = S.font("Regular", 26)
+        f = S.font("Regular", 30)
         d.text(((W - d.textlength(text, font=f)) / 2, y), text, font=f, fill=th["sub"])
-    return y + 54
+    return y + 58
 
 
 def draw_keyboard(d, th, top, pressed=None):
@@ -193,7 +194,7 @@ def draw_keyboard(d, th, top, pressed=None):
         d.text(((x0 + x1) / 2 - d.textlength(label, font=fs) / 2, y + 40), label, font=fs, fill=th["key_txt"])
 
 
-def compose(d, th, text, kb_top, cursor_on, dry=False, size=46):
+def compose(d, th, text, kb_top, cursor_on, dry=False, size=50):
     f = S.font("Regular", size)
     lines = S.wrap(d, text, f, W - 112 - 34 - 150) if text else [""]
     lh = int(size * 1.28)

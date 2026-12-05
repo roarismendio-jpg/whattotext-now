@@ -39,7 +39,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 26,
+  "published_window": 25,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -132,8 +132,8 @@
       "median": 0.0
     },
     "notif_reel x notif_story": {
-      "n": 5,
-      "mean": 0.0,
+      "n": 6,
+      "mean": 0.435,
       "median": 0.0
     }
   },
@@ -159,8 +159,8 @@
       "median": 0.0
     },
     "School stress & procrastination": {
-      "n": 2,
-      "mean": 0.0,
+      "n": 3,
+      "mean": 0.87,
       "median": 0.0
     },
     "Post-grad & new city": {
@@ -398,7 +398,7 @@
       "follows": null,
       "skip_rate": 90.4,
       "score": 2.61,
-      "judged": false,
+      "judged": true,
       "hook": "finals week as told by my lock screen"
     }
   ],
@@ -480,14 +480,14 @@
       "hook": "don't send 'sorry if i upset you'"
     },
     {
-      "id": "x01",
-      "format": "number_carousel",
-      "hook_pattern": "number_first",
-      "cluster": "Loneliness & friendship",
+      "id": "c07",
+      "format": "copy_carousel",
+      "hook_pattern": "how_to",
+      "cluster": "Post-grad & new city",
       "kind": "regular",
       "pair": null,
-      "published_at": "2026-11-28T18:15:50.276886+00:00",
-      "permalink": "https://www.instagram.com/p/DgS4Fb7jtwl/",
+      "published_at": "2026-11-29T18:11:09.996832+00:00",
+      "permalink": "https://www.instagram.com/p/DgVcWBIDQ3U/",
       "reach": 0,
       "views": 0,
       "shares": 0,
@@ -496,7 +496,7 @@
       "skip_rate": null,
       "score": 0.0,
       "judged": true,
-      "hook": "70% of 18\u201334 year olds wish someone would check in on them"
+      "hook": "how to tell your manager you're overwhelmed (without sounding like you can't handle it)"
     }
   ],
   "all_recent": [
@@ -924,23 +924,6 @@
       "skip_rate": 43.5,
       "score": 3.56,
       "hook": "how a friendship comes back, in 4 texts"
-    },
-    {
-      "id": "x01",
-      "format": "number_carousel",
-      "hook_pattern": "number_first",
-      "cluster": "Loneliness & friendship",
-      "published_at": "2026-11-28T18:15:50.276886+00:00",
-      "permalink": "https://www.instagram.com/p/DgS4Fb7jtwl/",
-      "reach": 0,
-      "views": 0,
-      "likes": null,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "hook": "70% of 18\u201334 year olds wish someone would check in on them"
     }
   ],
   "tests": [

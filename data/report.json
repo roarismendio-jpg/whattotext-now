@@ -39,7 +39,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 25,
+  "published_window": 26,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -501,19 +501,36 @@
   ],
   "all_recent": [
     {
+      "id": "b5-01",
+      "format": "typing_reel",
+      "hook_pattern": "pov_open",
+      "cluster": "Home & family",
+      "published_at": "2026-12-05T15:27:14.905860+00:00",
+      "permalink": "https://www.instagram.com/reel/DgkmTyEpkg2/",
+      "reach": 0,
+      "views": 37,
+      "likes": null,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 0.0,
+      "score": 0.0,
+      "hook": "pov: mom texts 'call me' with no context"
+    },
+    {
       "id": "b2r02",
       "format": "typing_reel",
       "hook_pattern": "what_to_text_back",
       "cluster": "Loneliness & friendship",
       "published_at": "2026-12-05T03:39:37.658383+00:00",
       "permalink": "https://www.instagram.com/reel/DgjVUfVzXgD/",
-      "reach": 112,
-      "views": 159,
+      "reach": 113,
+      "views": 160,
       "likes": null,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 50.0,
+      "skip_rate": 50.4,
       "score": 0.0,
       "hook": "what to text your friend right after their breakup"
     },
@@ -780,12 +797,12 @@
       "published_at": "2026-11-30T23:42:21.118477+00:00",
       "permalink": "https://www.instagram.com/reel/DgYm_zNNYrA/",
       "reach": 103,
-      "views": 138,
+      "views": 139,
       "likes": null,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 60.0,
+      "skip_rate": 59.4,
       "score": 0.0,
       "hook": "never send 'can we talk?' with nothing else"
     },

@@ -303,6 +303,25 @@
       "score": 2.89,
       "judged": true,
       "hook": "how a dead group chat comes back to life"
+    },
+    {
+      "id": "n4-07",
+      "format": "notif_reel",
+      "hook_pattern": "notif_story",
+      "cluster": "School stress & procrastination",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-04T18:11:39.642530+00:00",
+      "permalink": "https://www.instagram.com/reel/DgiUUyUgZFa/",
+      "reach": 105,
+      "views": 122,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 90.4,
+      "score": 2.61,
+      "judged": true,
+      "hook": "finals week as told by my lock screen"
     }
   ],
   "top_window": [
@@ -507,13 +526,13 @@
       "cluster": "Home & family",
       "published_at": "2026-12-05T15:27:14.905860+00:00",
       "permalink": "https://www.instagram.com/reel/DgkmTyEpkg2/",
-      "reach": 0,
-      "views": 37,
+      "reach": 129,
+      "views": 192,
       "likes": null,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 0.0,
+      "skip_rate": 36.9,
       "score": 0.0,
       "hook": "pov: mom texts 'call me' with no context"
     },

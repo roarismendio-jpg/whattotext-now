@@ -60,7 +60,7 @@ EXPLORE_SHARE = float(get("EXPLORE_SHARE", "0.3"))
 AI_LABEL = get("AI_LABEL_SYNTHETIC_MEDIA", "false").lower() == "true"
 
 SERIES_SLOT = os.environ.get("SERIES_SLOT", "18:00")  # serialized story: one episode a day, same time
-FOCUS_FORMATS = os.environ.get("FOCUS_FORMATS", "story_split,lore_reel,pic_reel,find_reel").split(",")  # see planner.plan
+FOCUS_FORMATS = os.environ.get("FOCUS_FORMATS", "story_split,lore_reel,pic_reel,find_reel,find_gauntlet").split(",")  # see planner.plan
 # days with a regular post (Mon=0 .. Sun=6). Sun-Thu evenings: 5 a week, each one made to travel
 POST_WEEKDAYS = {int(x) for x in os.environ.get("POST_WEEKDAYS", "6,0,1,2,3").split(",") if x.strip()}
 FOCUS_TAG = os.environ.get("FOCUS_TAG", "flagship")  # spec key: when >=1 flagged post is in stock, only those post

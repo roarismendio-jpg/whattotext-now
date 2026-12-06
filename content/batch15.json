@@ -1,0 +1,158 @@
+[
+ {
+  "id": "g1-01",
+  "format": "find_gauntlet",
+  "who": "benny.webp",
+  "rounds": [
+   {
+    "img": "curiosity.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.53,
+     "y": 0.34,
+     "s": 0.05,
+     "rot": -12,
+     "blend": 0.25
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "pillars.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.66,
+     "y": 0.47,
+     "s": 0.038,
+     "rot": -35,
+     "blend": 0.45
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "deep_field.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.27,
+     "y": 0.71,
+     "s": 0.026,
+     "rot": 30,
+     "blend": 0.5,
+     "soft": 0.9
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "flagship": true,
+  "boost": true,
+  "priority": 7.0,
+  "hook": "find benny: 3 rounds",
+  "caption": "comment your score\n\n3 rounds. round 3 is the hubble deep field: 10,000 galaxies and one egg. new gauntlet every night at 7:40pm.\n\nbenny and vita are from bemellou, our app (made by the team behind this account). free on the app store and google play. photos: nasa, esa, csa, stsci.\n\n#findbenny #space #puzzle"
+ },
+ {
+  "id": "g1-02",
+  "format": "find_gauntlet",
+  "who": "vita.webp",
+  "title": "find vita",
+  "rounds": [
+   {
+    "img": "launch.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.73,
+     "y": 0.28,
+     "s": 0.05,
+     "rot": 10,
+     "blend": 0.2
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "earth.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.32,
+     "y": 0.62,
+     "s": 0.04,
+     "rot": -20,
+     "blend": 0.4
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "carina.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.78,
+     "y": 0.62,
+     "s": 0.03,
+     "rot": 25,
+     "blend": 0.55
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "flagship": true,
+  "boost": true,
+  "priority": 6.9,
+  "hook": "find vita: 3 rounds",
+  "caption": "comment your score\n\nround 3 is the james webb 'cosmic cliffs'. vita is in there. new gauntlet every night at 7:40pm.\n\nbenny and vita are from bemellou, our app (made by the team behind this account). free on the app store and google play. photos: nasa, esa, csa, stsci.\n\n#findbenny #space #puzzle"
+ },
+ {
+  "id": "g1-03",
+  "format": "find_gauntlet",
+  "who": "benny.webp",
+  "rounds": [
+   {
+    "img": "bootprint.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.7,
+     "y": 0.27,
+     "s": 0.05,
+     "rot": -8,
+     "blend": 0.3
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "saturn.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.14,
+     "y": 0.44,
+     "s": 0.035,
+     "rot": 0,
+     "blend": 0.3
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "deep_field.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.63,
+     "y": 0.22,
+     "s": 0.025,
+     "rot": -40,
+     "blend": 0.55,
+     "soft": 0.9
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "flagship": true,
+  "boost": true,
+  "priority": 6.8,
+  "hook": "find benny: 3 rounds",
+  "caption": "comment your score\n\nthe moon, saturn's rings, and 10,000 galaxies. new gauntlet every night at 7:40pm.\n\nbenny and vita are from bemellou, our app (made by the team behind this account). free on the app store and google play. photos: nasa, esa, csa, stsci.\n\n#findbenny #space #puzzle"
+ }
+]

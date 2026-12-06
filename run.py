@@ -99,6 +99,9 @@ def _render_one(p, out_dir):
     if p["format"] == "notif_reel":
         from engine import notifreel
         return [notifreel.render_notif_reel(p, out_dir)]
+    if p["format"] == "pic_reel":
+        from engine import picreel
+        return [picreel.render_pic(p, out_dir)]
     if p["format"] == "lore_reel":
         from engine import lore
         return [lore.render_lore(p, out_dir)]

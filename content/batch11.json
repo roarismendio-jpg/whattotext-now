@@ -377,8 +377,8 @@
   "format": "lore_reel",
   "cluster": "Low mood & daily life",
   "hook_pattern": "lore_bemellou",
-  "flagship": true,
-  "boost": true,
+  "flagship": false,
+  "boost": false,
   "hook": "in 1963 a rocket left mars and was never found",
   "loop": "escape",
   "beats": [
@@ -401,8 +401,8 @@
   "format": "lore_reel",
   "cluster": "Loneliness & friendship",
   "hook_pattern": "lore_story",
-  "flagship": true,
-  "boost": true,
+  "flagship": false,
+  "boost": false,
   "hook": "the most expensive group chat in history",
   "loop": "grow",
   "beats": [

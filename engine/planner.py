@@ -26,7 +26,7 @@ def _bars(c):
 
 def _has_followers(c):
     return c.execute("select 1 from sqlite_master where type='table' and name='followers'").fetchone() is not None
-REEL_FORMATS = {"typing_reel", "thread_reel", "notif_reel", "story_split", "lore_reel"}
+REEL_FORMATS = {"typing_reel", "thread_reel", "notif_reel", "story_split", "lore_reel", "pic_reel"}
 
 
 def now():

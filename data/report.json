@@ -43,7 +43,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 23,
+  "published_window": 22,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -354,25 +354,6 @@
       "hook": "how to turn a class friend into a real friend"
     },
     {
-      "id": "r07",
-      "format": "typing_reel",
-      "hook_pattern": "text_to_send_when",
-      "cluster": "Loneliness & friendship",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-11-29T06:09:22.883016+00:00",
-      "permalink": "https://www.instagram.com/reel/DgUJsItymMb/",
-      "reach": 118,
-      "views": 150,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 40.2,
-      "score": 3.39,
-      "judged": true,
-      "hook": "the apology text after you snapped at your roommate"
-    },
-    {
       "id": "b3t02",
       "format": "thread_reel",
       "hook_pattern": "story_thread",
@@ -425,6 +406,25 @@
       "saves": 0,
       "follows": null,
       "skip_rate": 55.0,
+      "score": 0.0,
+      "judged": true,
+      "hook": "what to text back when a friend says 'i'm not doing great'"
+    },
+    {
+      "id": "c03",
+      "format": "copy_carousel",
+      "hook_pattern": "what_to_text_back",
+      "cluster": "Getting help",
+      "kind": "regular",
+      "pair": "P3",
+      "published_at": "2026-12-04T03:37:49.295240+00:00",
+      "permalink": "https://www.instagram.com/p/DggwWnQoZ1e/",
+      "reach": 0,
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "skip_rate": null,
       "score": 0.0,
       "judged": true,
       "hook": "what to text back when a friend says 'i'm not doing great'"
@@ -901,23 +901,6 @@
       "skip_rate": null,
       "score": 0.0,
       "hook": "how to tell your manager you're overwhelmed (without sounding like you can't handle it)"
-    },
-    {
-      "id": "r07",
-      "format": "typing_reel",
-      "hook_pattern": "text_to_send_when",
-      "cluster": "Loneliness & friendship",
-      "published_at": "2026-11-29T06:09:22.883016+00:00",
-      "permalink": "https://www.instagram.com/reel/DgUJsItymMb/",
-      "reach": 118,
-      "views": 150,
-      "likes": null,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 40.2,
-      "score": 3.39,
-      "hook": "the apology text after you snapped at your roommate"
     }
   ],
   "tests": [

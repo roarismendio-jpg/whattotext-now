@@ -164,6 +164,8 @@ def plan(c, days=2, seed=None):
     # a boosted flagship waiting in stock jumps ahead of anything already scheduled that isn't boosted
     boost_waiting = any(json.loads(r["spec"]).get("boost") and json.loads(r["spec"]).get(config.FOCUS_TAG)
                         for r in c.execute("select spec from posts where status='ready'"))
+    top_waiting = max([json.loads(r["spec"]).get("priority", 0) for r in c.execute("select spec from posts where status='ready'")
+                       if json.loads(r["spec"]).get("boost") and json.loads(r["spec"]).get(config.FOCUS_TAG)] or [0])
     soon = datetime.now(TZ) + timedelta(minutes=20)
     for r in c.execute("select id, scheduled_at from posts where status='scheduled' and kind='regular'").fetchall():
         at = datetime.fromisoformat(r["scheduled_at"]).astimezone(TZ)
@@ -171,7 +173,9 @@ def plan(c, days=2, seed=None):
                           or (config.FOCUS_TAG and has_tag and not json.loads(c.execute(
                               "select spec from posts where id=?", (r["id"],)).fetchone()["spec"]).get(config.FOCUS_TAG))
                           or (boost_waiting and not json.loads(c.execute(
-                              "select spec from posts where id=?", (r["id"],)).fetchone()["spec"]).get("boost"))):
+                              "select spec from posts where id=?", (r["id"],)).fetchone()["spec"]).get("boost"))
+                          or json.loads(c.execute("select spec from posts where id=?", (r["id"],)).fetchone()["spec"]
+                                        ).get("priority", 0) < top_waiting):
             c.execute("update posts set status='ready', scheduled_at=null where id=?", (r["id"],))
     for dd in range(days + 1):
         day = (today + timedelta(days=dd)).isoformat()
@@ -210,7 +214,8 @@ def plan(c, days=2, seed=None):
             day_boosted = sum(1 for r in c.execute("select spec from posts where scheduled_at like ?", (f"{day}%",))
                               if json.loads(r["spec"]).get("boost"))
             if boosted and day_boosted < 2:  # "boost" = a new bet we want data on fast: up to 2 of the day's slots,
-                cands = boosted              # the rest stays with the bandit so there's always a comparison
+                top = max(json.loads(p["spec"]).get("priority", 0) for p in boosted)  # "priority": higher posts first
+                cands = [p for p in boosted if json.loads(p["spec"]).get("priority", 0) == top]             # the rest stays with the bandit so there's always a comparison
             if kind == "regular" and not trials_on:  # carousels: 0 reach on all 12 posted pre-200 -> reels only
                 cands = [p for p in cands if p["format"] in REEL_FORMATS]
             if not cands:

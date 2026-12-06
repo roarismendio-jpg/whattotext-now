@@ -1,0 +1,177 @@
+[
+ {
+  "id": "p1-01",
+  "format": "pic_reel",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "pic_lore",
+  "flagship": true,
+  "boost": true,
+  "hook": "in 1969 nasa cropped something out of this photo",
+  "beats": [
+   {
+    "img": "bootprint.jpg",
+    "text": "in *1969* nasa cropped something out of this photo",
+    "zoom": "punch",
+    "tag": "CLASSIFIED · 1969"
+   },
+   {
+    "img": "bootprint.jpg",
+    "text": "this is the *uncropped* version",
+    "zoom": "out",
+    "sticker": {
+     "img": "benny.webp",
+     "x": 0.72,
+     "y": 0.36,
+     "s": 0.34,
+     "at": 0.35
+    },
+    "circle": [
+     0.72,
+     0.36,
+     0.24,
+     0.9
+    ]
+   },
+   {
+    "img": "launch.jpg",
+    "text": "he was on board the *whole time*",
+    "zoom": "in",
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   {
+    "img": "launch.jpg",
+    "text": "nobody knows who packed him",
+    "zoom": "punch",
+    "shake": true,
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "img": "earth.jpg",
+    "text": "*3 days*. *240,000 miles*. one egg.",
+    "zoom": "in"
+   },
+   {
+    "img": "bootprint.jpg",
+    "text": "the astronauts called it a *small step*",
+    "zoom": "in"
+   },
+   {
+    "img": "earth.jpg",
+    "text": "the egg called it the *first step*",
+    "zoom": "out",
+    "sticker": {
+     "img": "benny.webp",
+     "x": 0.5,
+     "y": 0.42,
+     "s": 0.5,
+     "at": 0.25
+    }
+   },
+   {
+    "img": "bootprint.jpg",
+    "text": "his name is *benny*. he lives in an app called *bemellou*",
+    "zoom": "in",
+    "sticker": {
+     "img": "benny.webp",
+     "x": 0.5,
+     "y": 0.4,
+     "s": 0.46,
+     "at": 0.15
+    }
+   },
+   {
+    "img": "duo.webp",
+    "text": "the first step to feeling better. *it's free.* no rocket needed.",
+    "zoom": "in"
+   }
+  ],
+  "caption": "who needs to see the uncropped version\n\nevery big thing starts with a small step. some of them are eggs.\n\nyes, bemellou is our app (from the team behind this account). free on the app store and google play. the photos are real nasa photos. the egg is not real. probably.\n\n#space #bemellou #nasa",
+  "priority": 2
+ },
+ {
+  "id": "p1-02",
+  "format": "pic_reel",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "pic_lore",
+  "flagship": true,
+  "boost": true,
+  "hook": "in 1976 nasa photographed a face on mars",
+  "beats": [
+   {
+    "img": "mars_face.jpg",
+    "text": "in *1976* nasa photographed a *face* on mars",
+    "zoom": "punch",
+    "tag": "VIKING 1 · 1976"
+   },
+   {
+    "img": "mars_face.jpg",
+    "text": "scientists said it was *just a shadow*",
+    "zoom": "in",
+    "circle": [
+     0.6,
+     0.29,
+     0.19,
+     0.3
+    ]
+   },
+   {
+    "img": "mars_surface.jpg",
+    "text": "we finally figured out what it was staring at",
+    "zoom": "in"
+   },
+   {
+    "img": "earth.jpg",
+    "text": "*us*",
+    "zoom": "punch",
+    "shake": true
+   },
+   {
+    "img": "earth.jpg",
+    "text": "it watched *8 billion people* skip the first step for 50 years",
+    "zoom": "in"
+   },
+   {
+    "img": "mars_face.jpg",
+    "text": "so it did something about it",
+    "zoom": "punch"
+   },
+   {
+    "img": "earth.jpg",
+    "text": "it sent a *heart*",
+    "zoom": "out",
+    "sticker": {
+     "img": "vita.webp",
+     "x": 0.5,
+     "y": 0.42,
+     "s": 0.48,
+     "at": 0.25
+    }
+   },
+   {
+    "img": "mars_surface.jpg",
+    "text": "her name is *vita*. she lives in an app called *bemellou*",
+    "zoom": "in",
+    "sticker": {
+     "img": "vita.webp",
+     "x": 0.5,
+     "y": 0.4,
+     "s": 0.46,
+     "at": 0.15
+    }
+   },
+   {
+    "img": "duo.webp",
+    "text": "*free*. live sessions with real counselors. the face is still watching.",
+    "zoom": "in"
+   }
+  ],
+  "caption": "what would the face on mars think of your screen time\n\nthe 1976 photo is real. the rest we can't confirm or deny.\n\nyes, bemellou is our app (from the team behind this account). free on the app store and google play. the photos are real nasa photos. the face is a mesa. probably.\n\n#mars #space #bemellou",
+  "priority": 2
+ }
+]

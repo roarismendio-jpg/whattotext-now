@@ -26,7 +26,7 @@ def _bars(c):
 
 def _has_followers(c):
     return c.execute("select 1 from sqlite_master where type='table' and name='followers'").fetchone() is not None
-REEL_FORMATS = {"typing_reel", "thread_reel", "notif_reel", "story_split"}
+REEL_FORMATS = {"typing_reel", "thread_reel", "notif_reel", "story_split", "lore_reel"}
 
 
 def now():
@@ -161,12 +161,17 @@ def plan(c, days=2, seed=None):
                   f"and scheduled_at > ? and format not in ({','.join('?' * len(focus))})", (soon, *focus))
     # drop regular slots that are no longer in the plan (wrong time or day), so a schedule change applies at once
     allowed = set(config.regular_slots(n_pub))
+    # a boosted flagship waiting in stock jumps ahead of anything already scheduled that isn't boosted
+    boost_waiting = any(json.loads(r["spec"]).get("boost") and json.loads(r["spec"]).get(config.FOCUS_TAG)
+                        for r in c.execute("select spec from posts where status='ready'"))
     soon = datetime.now(TZ) + timedelta(minutes=20)
     for r in c.execute("select id, scheduled_at from posts where status='scheduled' and kind='regular'").fetchall():
         at = datetime.fromisoformat(r["scheduled_at"]).astimezone(TZ)
         if at > soon and (at.strftime("%H:%M") not in allowed or at.weekday() not in config.POST_WEEKDAYS
                           or (config.FOCUS_TAG and has_tag and not json.loads(c.execute(
-                              "select spec from posts where id=?", (r["id"],)).fetchone()["spec"]).get(config.FOCUS_TAG))):
+                              "select spec from posts where id=?", (r["id"],)).fetchone()["spec"]).get(config.FOCUS_TAG))
+                          or (boost_waiting and not json.loads(c.execute(
+                              "select spec from posts where id=?", (r["id"],)).fetchone()["spec"]).get("boost"))):
             c.execute("update posts set status='ready', scheduled_at=null where id=?", (r["id"],))
     for dd in range(days + 1):
         day = (today + timedelta(days=dd)).isoformat()

@@ -23,6 +23,12 @@ Rodrigo: "5 posts a week that all go super viral beat 1,000 that don't." The pla
 6. **Render it and watch the frames** (0.6s, midpoint, last 2s): the hook readable, the twist on screen at the end.
 If a video wouldn't make you send it to someone, don't post it.
 
+### Dec 5 (night): bigger stakes, two story engines, Bemellou now
+Rodrigo found the flagships too tame. What travels in this genre (viral text stories, prank-the-dad texts, dads' unexpected replies) is **conflict that escalates**: a parent getting angrier in CAPS, money at stake ("the $40 birdhouse is $8,900 now"), then an absurd turn that flips who's in trouble ("what temperature does it go to"). Write those (`hook_pattern` `story_conflict`).
+- New format **`lore_reel`** (`engine/lore.py`): an absurd mini-documentary in big kinetic captions (phrase by phrase, `*key words*` in yellow, `{"stamp": "1963"}` title cards) over the physics loop. Epic-sounding, specific numbers, ridiculous twist ("a rocket left mars in 1963… inside the barn: a blue plush").
+- **Bemellou funnel starts now** (Rodrigo wants downloads): at most 1 in 5 posts may end on Bemellou, always as an obvious joke inside the story plus an honest caption: "yes, bemellou is our app (from the team behind this account). free on the app store and google play." True claims only: free app, live sessions with licensed counselors, the mellou plush. No clinical or results claims.
+- New flagships get `"boost": true` so they post before older ones.
+
 ## What wins reach (research Dec 2026 + our own data). Read this before writing anything.
 - Instagram ranks reels by **watch time first, then sends per reach (DM shares, weighted ~3-5x likes for non-followers), then likes per reach**. A post nobody sends to a friend does not travel.
 - Our data, first 16 posts: reels reach ~110-150 each, carousels ~0 (a new account's carousels go to followers, and we have none). 3-second skip was 38-62% when reels opened on a still screen. So: **reels only until 200 followers**, frame 1 must move and must say the situation in big text.

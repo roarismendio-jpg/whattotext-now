@@ -99,6 +99,9 @@ def _render_one(p, out_dir):
     if p["format"] == "notif_reel":
         from engine import notifreel
         return [notifreel.render_notif_reel(p, out_dir)]
+    if p["format"] == "lore_reel":
+        from engine import lore
+        return [lore.render_lore(p, out_dir)]
     if p["format"] == "story_split":
         from engine import storysplit
         return [storysplit.render_story_split(p, out_dir)]

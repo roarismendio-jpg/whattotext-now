@@ -1,0 +1,426 @@
+[
+ {
+  "id": "c1-01",
+  "format": "story_split",
+  "cluster": "Home & family",
+  "hook_pattern": "story_conflict",
+  "hook": "pov: you tell your dad the backyard project went 'a little over budget'",
+  "contact": "dad",
+  "context": [
+   {
+    "from": "them",
+    "text": "ok but no more than $40",
+    "stamp": "Oct 2"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 4:12 PM"
+   },
+   {
+    "t": "dad how mad would you be about the backyard thing"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "what backyard thing"
+   },
+   {
+    "t": "the thing you said i could build"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "the BIRDHOUSE?"
+   },
+   {
+    "t": "right so"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "it was $40"
+   },
+   {
+    "t": "it's $8,900 now"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "EIGHT THOUSAND"
+   },
+   {
+    "them": "WHAT KIND OF BIRDHOUSE IS $8,900"
+   },
+   {
+    "t": "it's not really a birdhouse anymore"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "WHAT IS IT"
+   },
+   {
+    "t": "it has a hot tub"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "..."
+   },
+   {
+    "them": "what temperature does it go to"
+   }
+  ],
+  "caption": "what has your dad said no to that you did anyway\n\nevery dad has a price. it's a hot tub.\n\nsend this to your dad\n\n#dad #diy #funnytexts",
+  "theme": "light",
+  "flagship": true,
+  "boost": true
+ },
+ {
+  "id": "c1-02",
+  "format": "story_split",
+  "cluster": "Home & family",
+  "hook_pattern": "story_conflict",
+  "hook": "pov: you text your dad 'i scratched the car' and it gets so much worse",
+  "contact": "dad",
+  "context": [
+   {
+    "from": "them",
+    "text": "drive safe",
+    "stamp": "Nov 14"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 6:48 PM"
+   },
+   {
+    "t": "dad don't be mad. i scratched the car"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "how bad"
+   },
+   {
+    "t": "small. like a line"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "send a picture"
+   },
+   {
+    "t": "[photo]"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "that's not my car"
+   },
+   {
+    "t": "what do you mean"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "our car is in the garage"
+   },
+   {
+    "them": "that's mr. patel's car"
+   },
+   {
+    "t": "the keys WORKED"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "you've been driving the neighbor's car for 3 weeks"
+   },
+   {
+    "them": "he's been telling everyone it's haunted"
+   }
+  ],
+  "caption": "what's the worst thing you've done to the family car\n\nsame model, same color, same keys apparently.\n\nsend this to the worst driver you know\n\n#dad #car #funnytexts",
+  "theme": "light",
+  "flagship": true,
+  "boost": true
+ },
+ {
+  "id": "c1-03",
+  "format": "story_split",
+  "cluster": "Post-grad & new city",
+  "hook_pattern": "story_conflict",
+  "hook": "pov: you texted 'my landlord is the worst human alive' to your landlord",
+  "contact": "Landlord - Ray",
+  "context": [
+   {
+    "from": "them",
+    "text": "rent is due the 1st",
+    "stamp": "Nov 28"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 9:30 PM"
+   },
+   {
+    "t": "my landlord is literally the worst human alive. 3 weeks with no heat"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "noted"
+   },
+   {
+    "t": "oh no"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "t": "that was meant for my mom"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "i know"
+   },
+   {
+    "them": "she agrees with you"
+   },
+   {
+    "t": "how would you know that"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "she's my sister"
+   },
+   {
+    "t": "wait"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "hi. it's uncle ray. heat's fixed tomorrow"
+   },
+   {
+    "them": "also you're not invited to christmas"
+   }
+  ],
+  "caption": "who have you accidentally texted the worst thing to\n\nnever text about the landlord. he's always closer than you think.\n\nsend this to someone with a landlord\n\n#landlord #wrongchat #funnytexts",
+  "theme": "dark",
+  "flagship": true,
+  "boost": true
+ },
+ {
+  "id": "c1-04",
+  "format": "story_split",
+  "cluster": "Future & feeling behind",
+  "hook_pattern": "story_conflict",
+  "hook": "pov: you tell your dad you're dropping out to train pigeons",
+  "contact": "dad",
+  "context": [
+   {
+    "from": "them",
+    "text": "how are classes going",
+    "stamp": "Yesterday"
+   },
+   {
+    "from": "me",
+    "text": "great!!"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 11:02 AM"
+   },
+   {
+    "t": "dad i have something to tell you and you need to stay calm"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "go"
+   },
+   {
+    "t": "i'm dropping out"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "WHAT"
+   },
+   {
+    "t": "to become a professional pigeon trainer"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "A WHAT"
+   },
+   {
+    "t": "there's a pigeon racing league. the prize is $50,000"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "..."
+   },
+   {
+    "them": "how many pigeons do you have"
+   },
+   {
+    "t": "3"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "that's not enough"
+   },
+   {
+    "them": "i have 14 in the garage. your mother doesn't know. we start monday"
+   }
+  ],
+  "caption": "what would your dad do with this news\n\nsome dads have been waiting 20 years for this text.\n\nsend this to your dad\n\n#dad #college #funnytexts",
+  "theme": "light",
+  "flagship": true,
+  "boost": true
+ },
+ {
+  "id": "l1-01",
+  "format": "lore_reel",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "lore_bemellou",
+  "flagship": true,
+  "boost": true,
+  "hook": "in 1963 a rocket left mars and was never found",
+  "loop": "escape",
+  "beats": [
+   "in *1963* a rocket launched from *mars*",
+   "going *41,000* miles an hour",
+   "nasa lost it somewhere over *brazil*",
+   "for *60 years* nobody found it",
+   "until a farmer opened a door in his *barn*",
+   "inside: no aliens. no gold.",
+   "just a note: *'you seem stressed.'*",
+   "and a small *blue plush* with a code on the tag",
+   "now every tuesday night the whole town logs on to the same *live session*",
+   "it's called *bemellou*. it's free.",
+   "we're not saying it came from mars. *probably.*"
+  ],
+  "caption": "who in your life needs a rocket from mars\n\nyes, bemellou is our app (from the team behind this account). free on the app store and google play. the live sessions are real. the rocket, sadly, is not.\n\nsend this to your most stressed friend\n\n#bemellou #storytime #space"
+ },
+ {
+  "id": "l1-02",
+  "format": "lore_reel",
+  "cluster": "Loneliness & friendship",
+  "hook_pattern": "lore_story",
+  "flagship": true,
+  "boost": true,
+  "hook": "the most expensive group chat in history",
+  "loop": "grow",
+  "beats": [
+   "in *2014* six friends made a group chat called *'pizza fund'*",
+   "everyone put in *$5* a month",
+   "for pizza",
+   "then they forgot about it",
+   "the bank didn't",
+   {
+    "stamp": "10 YEARS"
+   },
+   "last month one of them checked the balance",
+   "*$3,600*",
+   "the group chat had one rule: it's only for *pizza*",
+   "so they flew to *naples*",
+   "and ate pizza for *4 days straight*",
+   "send this to the group chat that needs a fund"
+  ],
+  "caption": "what would your group chat's fund be for\n\n$5 a month is nothing. 10 years of it is naples.\n\nsend this to your group chat\n\n#groupchat #friends #pizza"
+ }
+]

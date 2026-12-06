@@ -1070,7 +1070,7 @@
       "result": null
     }
   ],
-  "backlog_ready": 162,
+  "backlog_ready": 163,
   "scheduled": 3,
   "failed": [],
   "comment_safety": {},
@@ -1274,6 +1274,7 @@
     "in 1963 a rocket left mars and was never found",
     "the most expensive group chat in history",
     "in 1969 nasa cropped something out of this photo",
-    "in 1976 nasa photographed a face on mars"
+    "in 1976 nasa photographed a face on mars",
+    "july 20, 1969. one of the most studied photographs ever taken"
   ]
 }

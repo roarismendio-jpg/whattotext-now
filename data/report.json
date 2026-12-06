@@ -121,7 +121,7 @@
       "median": 1.445
     },
     "typing_reel x dont_send": {
-      "n": 1,
+      "n": 2,
       "mean": 0.0,
       "median": 0.0
     },
@@ -153,8 +153,8 @@
       "median": 0.0
     },
     "Money": {
-      "n": 4,
-      "mean": 0.745,
+      "n": 5,
+      "mean": 0.596,
       "median": 0.0
     },
     "Getting help": {

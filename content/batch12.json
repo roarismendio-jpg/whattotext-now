@@ -4,8 +4,8 @@
   "format": "pic_reel",
   "cluster": "Low mood & daily life",
   "hook_pattern": "pic_lore",
-  "flagship": true,
-  "boost": true,
+  "flagship": false,
+  "boost": false,
   "hook": "in 1969 nasa cropped something out of this photo",
   "beats": [
    {
@@ -99,8 +99,8 @@
   "format": "pic_reel",
   "cluster": "Low mood & daily life",
   "hook_pattern": "pic_lore",
-  "flagship": true,
-  "boost": true,
+  "flagship": false,
+  "boost": false,
   "hook": "in 1976 nasa photographed a face on mars",
   "beats": [
    {

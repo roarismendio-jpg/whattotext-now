@@ -56,7 +56,7 @@
       "median": 2.98
     },
     "typing_reel x what_to_text_back": {
-      "n": 1,
+      "n": 2,
       "mean": 0.0,
       "median": 0.0
     },
@@ -148,8 +148,8 @@
   },
   "arms_by_cluster": {
     "Loneliness & friendship": {
-      "n": 13,
-      "mean": 1.0353846153846153,
+      "n": 14,
+      "mean": 0.9614285714285714,
       "median": 0.0
     },
     "Money": {

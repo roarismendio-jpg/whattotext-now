@@ -200,6 +200,8 @@ def _audio(beats, total, path, seed):
 
 
 def render_pic(p, out_dir: Path):
+    if p.get("style") == "doc":
+        return render_doc(p, out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     beats, total = timeline(p)
     seed = sum(map(ord, p["id"]))
@@ -219,6 +221,128 @@ def render_pic(p, out_dir: Path):
             b = beats[bi]
             flash = bi > 0 and t - b["t0"] < 2 / FPS
             proc.stdin.write(_frame(b, t, flash).tobytes())
+        proc.stdin.close(); proc.wait()
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(vid), "-i", str(wav), "-c:v", "copy",
+                        "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", "-shortest", str(out)], check=True)
+    return out
+
+
+# ---- style "doc": a deadpan archival documentary. No pops, no yellow, no booms: graded photos, film grain,
+# a catalog label, one quiet subtitle per beat, and the plush treated as just another archival detail. ----
+
+def _grade(img, seed):
+    a = np.asarray(img).astype(np.float32)
+    g = a.mean(axis=2, keepdims=True)
+    a = g + (a - g) * 0.55                       # muted colour
+    a = (a - 128) * 1.12 + 128                   # a little contrast
+    a[..., 2] *= 0.94; a[..., 0] *= 1.03         # warm archive tint
+    rng = np.random.default_rng(seed)
+    a += rng.normal(0, 9, a.shape[:2])[..., None]  # film grain, new every frame
+    yy, xx = np.ogrid[:H, :W]
+    vig = 1 - 0.45 * (((xx - W / 2) / (W / 1.3)) ** 2 + ((yy - H / 2) / (H / 1.3)) ** 2)
+    a *= np.clip(vig, 0.4, 1)[..., None]
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+
+
+def _doc_frame(b, t, fi):
+    age, dur = t - b["t0"], b["t1"] - b["t0"]
+    if b.get("card"):  # black title card
+        img = Image.new("RGB", (W, H), (0, 0, 0))
+        d = ImageDraw.Draw(img)
+        k = min(age / 0.6, 1)
+        for i, (txt, size) in enumerate(b["card"]):
+            f = S.font("Regular" if i else "Bold", size)
+            tw = d.textlength(txt, font=f)
+            c = int(235 * min(max((age - i * 0.7) / 0.6, 0), 1))
+            d.text(((W - tw) / 2, H / 2 - 80 + i * (size + 40)), txt, font=f, fill=(c, c, c))
+        return img
+    scale = b.get("from", 1.04) + (b.get("to", 1.12) - b.get("from", 1.04)) * (age / dur)
+    base = _img(b["img"]).convert("RGBA")
+    st = b.get("sticker")
+    if st:  # composite the plush into the photo itself, so it gets the same grade, grain and zoom
+        cut = _cutout(st["img"])
+        sw = int(base.width * st.get("s", 0.12))
+        sc = cut.resize((sw, int(cut.height * sw / cut.width)), Image.LANCZOS).rotate(st.get("rot", 0), expand=True)
+        base = base.copy()
+        base.alpha_composite(sc, (int(base.width * st["x"] - sc.width / 2), int(base.height * st["y"] - sc.height / 2)))
+    img, _ = _cover(base.convert("RGB"), scale, tuple(b.get("focus", (0.5, 0.5))))
+    img = _grade(img, fi)
+    d = ImageDraw.Draw(img)
+    if b.get("label"):
+        f = S.font("Regular", 30)
+        d.text((60, 190), b["label"], font=f, fill=(225, 225, 215))
+    if b.get("text"):
+        f = S.font("Regular", 50)
+        words, lines, cur = b["text"].split(), [], ""
+        for w in words:
+            if d.textlength((cur + " " + w).strip(), font=f) > W - 180:
+                lines.append(cur); cur = w
+            else:
+                cur = (cur + " " + w).strip()
+        lines.append(cur)
+        k = min(max((age - 0.15) / 0.4, 0), 1)
+        c = int(240 * k)
+        img.paste(Image.new("RGB", (W, 330), (0, 0, 0)), (0, H - 330), _doc_band())
+        y = 1700 - len(lines) * 33
+        for ln in lines:
+            tw = d.textlength(ln, font=f)
+            d.text(((W - tw) / 2, y), ln, font=f, fill=(c, c, c), stroke_width=2, stroke_fill=(0, 0, 0))
+            y += 66
+    return img
+
+
+def _doc_band():
+    if "band" not in _cache:
+        a = (np.clip(np.arange(330) / 330, 0, 1) ** 0.8 * 200).astype(np.uint8)
+        _cache["band"] = Image.fromarray(np.repeat(a[:, None], W, axis=1), "L")
+    return _cache["band"]
+
+
+def _doc_audio(beats, total, path, seed):
+    n = int(total * SR) + SR
+    tt = np.arange(n) / SR
+    rng = np.random.default_rng(seed)
+    bed = (np.sin(2 * np.pi * 49 * tt) * 0.05 + np.sin(2 * np.pi * 73.5 * tt) * 0.025) * (0.7 + 0.3 * np.sin(tt * 0.4))
+    hiss = rng.standard_normal(n) * 0.006                       # projector / tape hiss
+    flutter = (np.sin(2 * np.pi * 24 * tt) > 0.97) * rng.standard_normal(n) * 0.02
+    buf = (bed + hiss + flutter).astype(np.float32)
+    for b in beats:
+        if b.get("hit"):  # one low piano-like note, for the reveal
+            L = int(2.5 * SR); x = np.arange(L) / SR
+            note = (np.sin(2 * np.pi * 110 * x) + 0.4 * np.sin(2 * np.pi * 220 * x)) * np.exp(-x * 1.6) * 0.18
+            i = int(b["t0"] * SR); buf[i:i + L] += note[: max(0, min(L, n - i))]
+    buf = np.clip(buf[: int(total * SR)], -1, 1)
+    with wave.open(str(path), "wb") as wf:
+        wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SR)
+        wf.writeframes((buf * 32767).astype(np.int16).tobytes())
+
+
+def doc_timeline(p):
+    t, out = 0.0, []
+    for b in p["beats"]:
+        dur = b.get("dur") or (1.2 + 0.055 * len(b.get("text", "")))
+        out.append({**b, "t0": t, "t1": t + dur})
+        t += dur
+    return out, t
+
+
+def render_doc(p, out_dir: Path):
+    out_dir.mkdir(parents=True, exist_ok=True)
+    beats, total = doc_timeline(p)
+    out = out_dir / f"{p['id']}.mp4"
+    with tempfile.TemporaryDirectory() as td:
+        td = Path(td)
+        vid, wav = td / "v.mp4", td / "a.wav"
+        _doc_audio(beats, total, wav, sum(map(ord, p["id"])))
+        proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
+                                 "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset",
+                                 "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(vid)], stdin=subprocess.PIPE)
+        bi = 0
+        for fi in range(int(total * FPS)):
+            t = fi / FPS
+            while bi < len(beats) - 1 and t >= beats[bi]["t1"]:
+                bi += 1
+            proc.stdin.write(_doc_frame(beats[bi], t, fi).tobytes())
         proc.stdin.close(); proc.wait()
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(vid), "-i", str(wav), "-c:v", "copy",
                         "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", "-shortest", str(out)], check=True)

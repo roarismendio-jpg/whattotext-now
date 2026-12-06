@@ -1,0 +1,108 @@
+[
+ {
+  "id": "d1-01",
+  "format": "pic_reel",
+  "style": "doc",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "doc_deadpan",
+  "flagship": true,
+  "boost": true,
+  "priority": 3,
+  "hook": "july 20, 1969. one of the most studied photographs ever taken",
+  "beats": [
+   {
+    "img": "bootprint.jpg",
+    "label": "NASA  ·  AS11-40-5878  ·  JULY 20, 1969",
+    "text": "July 20, 1969.",
+    "from": 1.0,
+    "to": 1.05,
+    "dur": 2.0,
+    "sticker": {
+     "img": "benny.webp",
+     "x": 0.7,
+     "y": 0.27,
+     "s": 0.055,
+     "rot": -8
+    }
+   },
+   {
+    "img": "bootprint.jpg",
+    "text": "One of the most studied photographs ever taken.",
+    "from": 1.05,
+    "to": 1.1,
+    "sticker": {
+     "img": "benny.webp",
+     "x": 0.7,
+     "y": 0.27,
+     "s": 0.055,
+     "rot": -8
+    }
+   },
+   {
+    "img": "launch.jpg",
+    "label": "NASA  ·  KSC  ·  JULY 16, 1969",
+    "text": "Every object on board was catalogued.",
+    "from": 1.02,
+    "to": 1.1,
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "img": "bootprint.jpg",
+    "text": "Except one.",
+    "from": 1.0,
+    "to": 1.0,
+    "dur": 2.2,
+    "sticker": {
+     "img": "benny.webp",
+     "x": 0.7,
+     "y": 0.27,
+     "s": 0.055,
+     "rot": -8
+    },
+    "hit": true
+   },
+   {
+    "img": "bootprint.jpg",
+    "text": "No one has ever explained how he got there.",
+    "from": 1.6,
+    "to": 2.8,
+    "focus": [
+     0.7,
+     0.27
+    ],
+    "sticker": {
+     "img": "benny.webp",
+     "x": 0.7,
+     "y": 0.27,
+     "s": 0.055,
+     "rot": -8
+    },
+    "dur": 3.4
+   },
+   {
+    "img": "earth.jpg",
+    "label": "NASA  ·  AS17-148-22727  ·  DECEMBER 7, 1972",
+    "text": "He was never seen again.",
+    "from": 1.0,
+    "to": 1.06
+   },
+   {
+    "card": [
+     [
+      "bemellou",
+      96
+     ],
+     [
+      "the first step.",
+      54
+     ]
+    ],
+    "dur": 2.8
+   }
+  ],
+  "caption": "did you see him the first time\n\nthe photo is real (nasa, 1969). the egg is benny, from bemellou, our app (from the team behind this account). free on the app store and google play.\n\n#nasa #apollo11 #bemellou"
+ }
+]

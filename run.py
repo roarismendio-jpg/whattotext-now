@@ -392,6 +392,27 @@ def _rerender_split_if_changed():
     log(f"story_split v{SPLIT_V}: {n} posts queued to re-render")
 
 
+def cmd_fetch_assets():
+    """Pictures for lore reels (NASA public-domain photos, Bemellou's own product shots), fetched by the runner
+    because only it has open internet. Files listed in content/assets.json land in media/assets/."""
+    import urllib.request
+    want = json.load(open(ROOT / "content" / "assets.json"))
+    d = ROOT / "media" / "assets"
+    d.mkdir(parents=True, exist_ok=True)
+    got = 0
+    for name, url in want.items():
+        if (d / name).exists():
+            continue
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "whattotext-engine/1.0 (github.com/roarismendio-jpg)"})
+            (d / name).write_bytes(urllib.request.urlopen(req, timeout=60).read())
+            got += 1
+        except Exception as e:  # a missing picture should never stop posting
+            log(f"asset {name} failed: {e}")
+    if got:
+        log(f"fetched {got} assets")
+
+
 def cmd_ci():
     """One GitHub Actions run: restore encrypted state, import content, tick, save state, push."""
     import os
@@ -405,7 +426,11 @@ def cmd_ci():
     tok = statecrypt.load_token(enc_tok) or os.environ.get("IG_ACCESS_TOKEN")
     if tok:
         os.environ["IG_ACCESS_TOKEN"] = tok
-    for f in sorted((ROOT / "content").glob("*.json")):
+    try:
+        cmd_fetch_assets()
+    except Exception as e:
+        log(f"assets error: {e}")
+    for f in sorted((ROOT / "content").glob("batch*.json")):
         cmd_import(str(f))
     _rerender_if_renderer_changed()
     _rerender_split_if_changed()
@@ -432,7 +457,7 @@ def cmd_ci():
     lines = LOG.read_text().splitlines()[-400:] if LOG.exists() else []
     LOG.write_text("\n".join(lines) + "\n")
     git = ["git", "-C", str(ROOT)]
-    keep = ["data/engine.db.enc", "data/token.enc", "data/report.json", "data/engine.log", "dashboard.html"]
+    keep = ["data/engine.db.enc", "data/token.enc", "data/report.json", "data/engine.log", "dashboard.html", "media/assets"]
     keep = [p for p in keep if (ROOT / p).exists()]  # a missing path makes `git add` add nothing at all
     subprocess.run(git + ["add", "--"] + keep, check=True)
     subprocess.run(git + ["commit", "-q", "-m", "state"], check=False)

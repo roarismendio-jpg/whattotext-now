@@ -1066,7 +1066,7 @@
       "result": null
     }
   ],
-  "backlog_ready": 160,
+  "backlog_ready": 162,
   "scheduled": 3,
   "failed": [],
   "comment_safety": {},
@@ -1268,6 +1268,8 @@
     "pov: you texted 'my landlord is the worst human alive' to your landlord",
     "pov: you tell your dad you're dropping out to train pigeons",
     "in 1963 a rocket left mars and was never found",
-    "the most expensive group chat in history"
+    "the most expensive group chat in history",
+    "in 1969 nasa cropped something out of this photo",
+    "in 1976 nasa photographed a face on mars"
   ]
 }

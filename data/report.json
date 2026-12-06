@@ -1053,7 +1053,7 @@
       "result": null
     }
   ],
-  "backlog_ready": 163,
+  "backlog_ready": 168,
   "scheduled": 3,
   "failed": [],
   "comment_safety": {},
@@ -1258,6 +1258,11 @@
     "the most expensive group chat in history",
     "in 1969 nasa cropped something out of this photo",
     "in 1976 nasa photographed a face on mars",
-    "july 20, 1969. one of the most studied photographs ever taken"
+    "july 20, 1969. one of the most studied photographs ever taken",
+    "find benny level 1",
+    "find benny level 2",
+    "find benny level 3",
+    "find benny level 4",
+    "find benny level 5"
   ]
 }

@@ -1,5 +1,12 @@
 # learnings (newest first)
 
+## week of 2026-12-06 (batch16)
+- 2026-12-06: no result exists for any post-Dec-6 format. find_gauntlet, find_reel, story_split (incl. story_conflict), lore and pic reels are all n=0 published as of 16:45 CT; g1-01 is the first, tonight 19:40. So batch16 is weighted by the newest brief, not by evidence.
+- 2026-12-06: the baseline to beat, reels in the last-21-post report: typing_reel n=8 (reach 111, skip 49%, views/reach 1.33), thread_reel n=3 (117, 49%, 1.24), notif_reel n=6 (94, 71%, 1.38). Shares 0 and saves 0 on all 21 posts; followers 0 (0 last week). Comments and likes per post weren't reaching report.json; fixed this week, so comments/reach can be compared from here on.
+- 2026-12-06: best recent post is b5-01 (pov_open typing reel): reach 129, lowest skip at 36.9%. Worst watched is n4-07 (notif_reel): skip 90.5%. n=1 each, directional only.
+- 2026-12-06: frame check of the queued gauntlets: frame 1 was a dimmed photo with "ROUND 1", and on dark photos the plush stayed camouflaged even in the reveal. Engine: new `dare` field opens on the bright, moving photo with one line; the camouflage fades as the spotlight lands; text names Vita when it's Vita; end card says "our free app". g1-01 keeps the old dark opening, so compare its skip rate with g1-02 onward (n=1 vs many: directional).
+- 2026-12-06: batch16 = 7 gauntlets (4 Benny, 3 Vita) on 13 new photos plus three already in stock. They post after g1-03 and before the single-round f2 levels, because f2-01 to f2-03 reuse g1-01's exact hiding spots. Decide at n>=3 gauntlets: keep going if skip < 45% or views/reach > 1.5; otherwise test story_conflict, already in stock. Pivot check: 0 followers vs 500 by Dec 14, second week behind. The format change the pivot rule asks for is already under way (gauntlet).
+
 ## week of 2026-11-29 (batch03)
 - 2026-11-29: 14 posts published in ~3.5 days, followers still 0. Reels (n=6) reached 108–149 (median ~118); every feed post judged so far (copy/notes/mail/number carousels, n=6) reached 0. At 0 followers, feed formats get no distribution (or carousel insights are broken; worth one manual check in the app). Decision: batch03 is 100% reels (20 typing, 6 thread). Non-reel backlog (~30) already covers the planner's 1-per-day cap.
 - 2026-11-29: shares 0 and saves 0 on all 14 posts. Every score comes from likes alone, so arm means are noise. No arm has n≥3, so no conclusions about arms yet.

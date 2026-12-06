@@ -6,6 +6,7 @@ original synthesized track: a pulse that tightens as the clock runs out, a riser
 bell on the find.
 
 spec: {"format": "find_gauntlet", "rounds": [{"img", "hide": {...}, "secs": 6, "focus": [x, y]}, x3],
+       "dare": "bet you miss\nround 3",   # optional: opens on the bright, moving photo with this line instead of a dark title card
        "end": "how many did you get? 0, 1, 2 or 3"}
 """
 import math
@@ -35,6 +36,10 @@ def timeline(p):
         segs.append(("reveal", i, t, t + REVEAL)); t += REVEAL
     segs.append(("end", None, t, t + 2.4)); t += 2.4
     return segs, t
+
+
+def _name(p):
+    return p.get("who", "benny.webp").split(".")[0]
 
 
 def _header(img, d, p, ri):
@@ -85,14 +90,26 @@ def _frame(p, scenes, segs, t):
             k = min(age / 0.3, 1)
             d.text(((W - d.textlength(ln, font=f)) / 2, y + 20 * (1 - k)), ln, font=f, fill=YELLOW if "0" in ln else WHITE)
             y += 118
-        tag = "benny lives in bemellou"
-        f5 = S.font("Regular", 36)
-        d.text(((W - d.textlength(tag, font=f5)) / 2, PIC_Y + PIC_H + 120), tag, font=f5, fill=(170, 170, 180))
+        tag = f"{_name(p)} lives in bemellou, our free app"
+        f5 = S.font("Regular", 44)
+        d.text(((W - d.textlength(tag, font=f5)) / 2, PIC_Y + PIC_H + 120), tag, font=f5, fill=(205, 205, 212))
         return img
     pic, (cx, cy, sz) = scenes[ri]
     r = p["rounds"][ri]
     _header(img, d, p, ri)
-    if kind == "intro":
+    if kind == "intro" and ri == 0 and p.get("dare"):
+        # frame 1: the photo at full brightness, already moving, with the dare on top
+        z = 1.16 - 0.16 * (age / INTRO)
+        vw, vh = W / z, PIC_H / z
+        crop = pic.crop((int((W - vw) / 2), int((PIC_H - vh) / 2), int((W + vw) / 2), int((PIC_H + vh) / 2)))
+        img.paste(crop.resize((W, PIC_H), Image.BILINEAR), (0, PIC_Y))
+        f = S.font("Bold", 124)
+        lines = p["dare"].split("\n")
+        y = PIC_Y + PIC_H / 2 - len(lines) * 75
+        for ln in lines:
+            d.text(((W - d.textlength(ln, font=f)) / 2, y), ln, font=f, fill=WHITE, stroke_width=9, stroke_fill=(0, 0, 0))
+            y += 150
+    elif kind == "intro":
         k = min(age / 0.25, 1)
         img.paste(Image.eval(pic, lambda v: int(v * (0.15 + 0.35 * k))), (0, PIC_Y))
         f = S.font("Bold", 130)
@@ -124,7 +141,8 @@ def _frame(p, scenes, segs, t):
         vw, vh = W / z, PIC_H / z
         x0 = min(max((cx - vw / 2) * k + (W - vw) / 2 * (1 - k), 0), W - vw)
         y0 = min(max((cy - vh / 2) * k + (PIC_H - vh) / 2 * (1 - k), 0), PIC_H - vh)
-        view = pic.crop((int(x0), int(y0), int(x0 + vw), int(y0 + vh))).resize((W, PIC_H), Image.LANCZOS)
+        src = Image.blend(pic, r["_clear"], k) if r.get("_clear") else pic  # the camouflage fades as the spotlight lands
+        view = src.crop((int(x0), int(y0), int(x0 + vw), int(y0 + vh))).resize((W, PIC_H), Image.LANCZOS)
         sx, sy = (cx - x0) * z, (cy - y0) * z
         rad = sz * z * 0.8
         view = _spotlight(view, sx, sy, rad * 1.25, k)
@@ -133,7 +151,7 @@ def _frame(p, scenes, segs, t):
             sweep = min((age - 0.75) / 0.3, 1) * 360
             d.arc((sx - rad, sy - rad + PIC_Y, sx + rad, sy + rad + PIC_Y), -90, -90 + sweep, fill=RED, width=12)
         f4 = S.font("Bold", 92)
-        msg = "found him?"
+        msg = f"found {_name(p)}?"
         d.text(((W - d.textlength(msg, font=f4)) / 2, PIC_Y + PIC_H + 70), msg, font=f4, fill=YELLOW)
     return img
 
@@ -201,8 +219,11 @@ def _music(segs, total, path, seed):
 def render_gauntlet(p, out_dir: Path):
     out_dir.mkdir(parents=True, exist_ok=True)
     segs, total = timeline(p)
-    scenes = [_scene({**r, "hide": {**r["hide"], "img": r["hide"].get("img", p.get("who", "benny.webp"))}})
-              for r in p["rounds"]]
+    p = {**p, "rounds": [{**r, "hide": {**r["hide"], "img": r["hide"].get("img", p.get("who", "benny.webp"))}}
+                         for r in p["rounds"]]}
+    scenes = [_scene(r) for r in p["rounds"]]
+    for r in p["rounds"]:  # same spot, no camouflage: what the reveal fades to
+        r["_clear"] = _scene({**r, "hide": {**r["hide"], "blend": 0.0, "lum": 1.0, "soft": 0.4}})[0]
     out = out_dir / f"{p['id']}.mp4"
     with tempfile.TemporaryDirectory() as td:
         td = Path(td)

@@ -330,7 +330,7 @@ def cmd_report(as_json=False, days=7):
         "bottom_window": sorted([r for r in recent if r["judged"]], key=lambda r: r["score"])[:5],
         # every post of the last 21 days with its numbers, newest first: the weekly agent and dashboard read this
         "all_recent": [{k: r.get(k) for k in ("id", "format", "hook_pattern", "cluster", "published_at", "permalink", "reach",
-                                               "views", "likes", "shares", "saves", "follows", "skip_rate", "score", "hook")}
+                                               "views", "likes", "comments", "shares", "saves", "follows", "skip_rate", "score", "hook")}
                        for r in sorted(recent, key=lambda r: r["published_at"], reverse=True)],
         "tests": [dict(t) for t in c.execute("select * from tests")],
         "backlog_ready": c.execute("select count(*) n from posts where status='ready' and scheduled_at is null").fetchone()["n"],

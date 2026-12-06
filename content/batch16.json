@@ -1,0 +1,395 @@
+[
+ {
+  "id": "g2-01",
+  "format": "find_gauntlet",
+  "who": "benny.webp",
+  "title": "find benny",
+  "dare": "bet you miss\nround 3",
+  "rounds": [
+   {
+    "img": "iss.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.655,
+     "y": 0.5,
+     "s": 0.05,
+     "rot": -10,
+     "blend": 0.2,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "pluto.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.43,
+     "y": 0.62,
+     "s": 0.036,
+     "rot": 20,
+     "blend": 0.45,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "webb_deep.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.73,
+     "y": 0.655,
+     "s": 0.028,
+     "rot": -25,
+     "blend": 0.1,
+     "soft": 0.7
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "flagship": true,
+  "boost": true,
+  "priority": 6.7,
+  "hook": "find benny: space station to the edge of the universe",
+  "caption": "what's your score, 0 to 3\n\nround 3 is james webb's first deep field. every smudge is a galaxy except one.\n\nsend this to the friend who thinks they notice everything.\n\nbenny and vita are from bemellou, our app (made by the team behind this account). free on the app store and google play. photos: nasa, esa, csa, stsci.\n\n#findbenny #space #puzzle"
+ },
+ {
+  "id": "g2-02",
+  "format": "find_gauntlet",
+  "who": "vita.webp",
+  "title": "find vita",
+  "dare": "she's in all 3\nphotos",
+  "rounds": [
+   {
+    "img": "jupiter.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.3,
+     "y": 0.55,
+     "s": 0.05,
+     "rot": 12,
+     "blend": 0.25,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "helix.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.23,
+     "y": 0.5,
+     "s": 0.036,
+     "rot": -20,
+     "blend": 0.35,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "westerlund.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.66,
+     "y": 0.76,
+     "s": 0.028,
+     "rot": 25,
+     "blend": 0.5,
+     "soft": 0.6
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "flagship": true,
+  "boost": true,
+  "priority": 6.6,
+  "hook": "find vita: jupiter, the eye nebula, the fireworks",
+  "caption": "which round got you\n\na red heart on red clouds. round 3 is where it stops being fair.\n\nsend this to whoever always finds their keys first.\n\nbenny and vita are from bemellou, our app (made by the team behind this account). free on the app store and google play. photos: nasa, esa, stsci.\n\n#findvita #space #puzzle"
+ },
+ {
+  "id": "g2-03",
+  "format": "find_gauntlet",
+  "who": "benny.webp",
+  "title": "find benny",
+  "dare": "round 3 is\njust mean",
+  "rounds": [
+   {
+    "img": "shuttle.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.33,
+     "y": 0.6,
+     "s": 0.05,
+     "rot": 8,
+     "blend": 0.25,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "whirlpool.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.4,
+     "y": 0.75,
+     "s": 0.036,
+     "rot": -30,
+     "blend": 0.45,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "star_swarm.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.64,
+     "y": 0.66,
+     "s": 0.028,
+     "rot": 35,
+     "blend": 0.3,
+     "soft": 0.7
+    },
+    "dive": 3.4,
+    "zoom": 1.35
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "flagship": true,
+  "boost": true,
+  "priority": 6.5,
+  "hook": "find benny: the launch pad and a ball of ancient stars",
+  "caption": "did you get round 3, yes or no\n\nthat's a globular star cluster: hundreds of thousands of stars and one egg.\n\nsend this to your most competitive friend and don't tell them where he is.\n\nbenny and vita are from bemellou, our app (made by the team behind this account). free on the app store and google play. photos: nasa, esa, stsci.\n\n#findbenny #space #puzzle"
+ },
+ {
+  "id": "g2-04",
+  "format": "find_gauntlet",
+  "who": "vita.webp",
+  "title": "find vita",
+  "dare": "3 seconds.\nfind the heart",
+  "rounds": [
+   {
+    "img": "mars_surface.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.36,
+     "y": 0.4,
+     "s": 0.05,
+     "rot": -8,
+     "blend": 0.25,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "orion.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.84,
+     "y": 0.55,
+     "s": 0.036,
+     "rot": 15,
+     "blend": 0.45,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "antennae.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.34,
+     "y": 0.43,
+     "s": 0.028,
+     "rot": -30,
+     "blend": 0.5,
+     "soft": 0.6
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "flagship": true,
+  "boost": true,
+  "priority": 6.4,
+  "hook": "find vita: on the surface of mars",
+  "caption": "what round did you lose\n\nmars, the orion nebula, then two galaxies mid-crash.\n\nsend this to your sibling. loser does the dishes.\n\nbenny and vita are from bemellou, our app (made by the team behind this account). free on the app store and google play. photos: nasa, jpl, esa, stsci.\n\n#findvita #space #puzzle"
+ },
+ {
+  "id": "g2-05",
+  "format": "find_gauntlet",
+  "who": "benny.webp",
+  "title": "find benny",
+  "dare": "3 photos.\n1 egg.",
+  "rounds": [
+   {
+    "img": "sombrero.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.72,
+     "y": 0.555,
+     "s": 0.05,
+     "rot": -5,
+     "blend": 0.25,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "crab.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.34,
+     "y": 0.72,
+     "s": 0.036,
+     "rot": 25,
+     "blend": 0.45,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "carina.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.37,
+     "y": 0.74,
+     "s": 0.028,
+     "rot": -35,
+     "blend": 0.5,
+     "soft": 0.6
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "flagship": true,
+  "boost": true,
+  "priority": 6.3,
+  "hook": "find benny: the sombrero galaxy and the cosmic cliffs",
+  "caption": "how many did you find, 0 to 3\n\nround 2 is what's left of a star people on earth watched explode in 1054.\n\nsend this to the friend with the good glasses.\n\nbenny and vita are from bemellou, our app (made by the team behind this account). free on the app store and google play. photos: nasa, esa, csa, stsci.\n\n#findbenny #space #puzzle"
+ },
+ {
+  "id": "g2-06",
+  "format": "find_gauntlet",
+  "who": "vita.webp",
+  "title": "find vita",
+  "dare": "no rewatching\nallowed",
+  "rounds": [
+   {
+    "img": "curiosity.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.3,
+     "y": 0.62,
+     "s": 0.05,
+     "rot": 12,
+     "blend": 0.25,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "crab.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.72,
+     "y": 0.27,
+     "s": 0.034,
+     "rot": -25,
+     "blend": 0.4,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "carina.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.22,
+     "y": 0.6,
+     "s": 0.028,
+     "rot": 30,
+     "blend": 0.4,
+     "soft": 0.6
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "flagship": true,
+  "boost": true,
+  "priority": 6.2,
+  "hook": "find vita: the rover and the crab nebula",
+  "caption": "first try or did you rewatch\n\nthree photos, three hiding spots, about 15 seconds of searching in total.\n\nsend this to your roommate and time them.\n\nbenny and vita are from bemellou, our app (made by the team behind this account). free on the app store and google play. photos: nasa, jpl, esa, csa, stsci.\n\n#findvita #space #puzzle"
+ },
+ {
+  "id": "g2-07",
+  "format": "find_gauntlet",
+  "who": "benny.webp",
+  "title": "find benny",
+  "dare": "can you get\nall 3?",
+  "rounds": [
+   {
+    "img": "jupiter.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.62,
+     "y": 0.31,
+     "s": 0.05,
+     "rot": -12,
+     "blend": 0.3,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "westerlund.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.27,
+     "y": 0.6,
+     "s": 0.034,
+     "rot": 30,
+     "blend": 0.45,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "orion.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.3,
+     "y": 0.33,
+     "s": 0.026,
+     "rot": -20,
+     "blend": 0.5,
+     "soft": 0.6
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "flagship": true,
+  "boost": true,
+  "priority": 6.1,
+  "hook": "find benny: jupiter's storms to orion",
+  "caption": "type your score before you read the comments\n\nhe's on jupiter, then in a star cluster, then in orion.\n\nsend this to the group chat. lowest score picks up the food.\n\nbenny and vita are from bemellou, our app (made by the team behind this account). free on the app store and google play. photos: nasa, esa, stsci.\n\n#findbenny #space #puzzle"
+ }
+]

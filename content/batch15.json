@@ -101,7 +101,8 @@
   "boost": true,
   "priority": 6.9,
   "hook": "find vita: 3 rounds",
-  "caption": "comment your score\n\nround 3 is the james webb 'cosmic cliffs'. vita is in there. new gauntlet every night at 7:40pm.\n\nbenny and vita are from bemellou, our app (made by the team behind this account). free on the app store and google play. photos: nasa, esa, csa, stsci.\n\n#findbenny #space #puzzle"
+  "caption": "comment your score\n\nround 3 is the james webb 'cosmic cliffs'. vita is in there. new one sunday to thursday, 7:40pm ct.\n\nbenny and vita are from bemellou, our app (made by the team behind this account). free on the app store and google play. photos: nasa, esa, csa, stsci.\n\n#findbenny #space #puzzle",
+  "dare": "only round 1\nis easy"
  },
  {
   "id": "g1-03",
@@ -152,7 +153,8 @@
   "flagship": true,
   "boost": true,
   "priority": 6.8,
-  "hook": "find benny: 3 rounds",
-  "caption": "comment your score\n\nthe moon, saturn's rings, and 10,000 galaxies. new gauntlet every night at 7:40pm.\n\nbenny and vita are from bemellou, our app (made by the team behind this account). free on the app store and google play. photos: nasa, esa, csa, stsci.\n\n#findbenny #space #puzzle"
+  "hook": "find benny: the moon, saturn, 10,000 galaxies",
+  "caption": "comment your score\n\nthe moon, saturn's rings, and 10,000 galaxies. new one sunday to thursday, 7:40pm ct.\n\nbenny and vita are from bemellou, our app (made by the team behind this account). free on the app store and google play. photos: nasa, esa, csa, stsci.\n\n#findbenny #space #puzzle",
+  "dare": "10,000 galaxies.\n1 egg."
  }
 ]

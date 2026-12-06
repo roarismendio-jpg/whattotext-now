@@ -49,7 +49,7 @@ def _scene(p):
     k = h.get("blend", 0.35)
     a[..., :3] = a[..., :3] * (1 - k) + mean * k
     lum = np.asarray(patch).mean() / 255
-    a[..., :3] *= 0.55 + 0.6 * lum
+    a[..., :3] *= h.get("lum", 0.55 + 0.6 * lum)
     st = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(h.get("soft", 0.6)))
     pic.alpha_composite(st, box)
     return pic.convert("RGB"), (cx, cy, max(st.width, st.height))

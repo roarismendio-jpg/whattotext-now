@@ -59,7 +59,7 @@ def judged(c):
         ready = (now() - pub) >= timedelta(hours=after_h) and (m["reach"] or 0) >= min_reach[p["kind"]]
         out.append({"id": p["id"], "format": p["format"], "hook_pattern": p["hook_pattern"], "cluster": p["cluster"],
                     "kind": p["kind"], "pair": p["pair"], "published_at": p["published_at"], "permalink": p["permalink"],
-                    "reach": m["reach"], "views": m["views"], "shares": m["shares"], "saves": m["saves"],
+                    "reach": m["reach"], "views": m["views"], "likes": m["likes"], "comments": m["comments"], "shares": m["shares"], "saves": m["saves"],
                     "follows": m["follows"], "skip_rate": m["skip_rate"], "score": score(m, p["format"]),
                     "judged": ready, "hook": db.spec(p).get("hook")})
     return out

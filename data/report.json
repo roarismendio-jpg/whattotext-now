@@ -47,7 +47,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 22,
+  "published_window": 21,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -517,14 +517,14 @@
       "hook": "how to eat alone in the dining hall (and actually be ok with it)"
     },
     {
-      "id": "c07",
-      "format": "copy_carousel",
-      "hook_pattern": "how_to",
-      "cluster": "Post-grad & new city",
+      "id": "x03",
+      "format": "number_carousel",
+      "hook_pattern": "number_first",
+      "cluster": "Loneliness & friendship",
       "kind": "regular",
       "pair": null,
-      "published_at": "2026-11-29T18:11:09.996832+00:00",
-      "permalink": "https://www.instagram.com/p/DgVcWBIDQ3U/",
+      "published_at": "2026-11-30T18:14:12.707943+00:00",
+      "permalink": "https://www.instagram.com/p/DgYBfAfGz4H/",
       "reach": 0,
       "views": 0,
       "shares": 0,
@@ -533,7 +533,7 @@
       "skip_rate": null,
       "score": 0.0,
       "judged": true,
-      "hook": "how to tell your manager you're overwhelmed (without sounding like you can't handle it)"
+      "hook": "about half of college students report high loneliness"
     }
   ],
   "all_recent": [
@@ -893,23 +893,6 @@
       "skip_rate": 55.0,
       "score": 0.0,
       "hook": "what to text back when a friend says 'i'm not doing great'"
-    },
-    {
-      "id": "c07",
-      "format": "copy_carousel",
-      "hook_pattern": "how_to",
-      "cluster": "Post-grad & new city",
-      "published_at": "2026-11-29T18:11:09.996832+00:00",
-      "permalink": "https://www.instagram.com/p/DgVcWBIDQ3U/",
-      "reach": 0,
-      "views": 0,
-      "likes": null,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "hook": "how to tell your manager you're overwhelmed (without sounding like you can't handle it)"
     }
   ],
   "tests": [

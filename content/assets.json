@@ -8,5 +8,10 @@
  "vita.webp": "https://bemellou.com/cdn/shop/t/116/assets/uai-vita.webp",
  "benny.webp": "https://bemellou.com/cdn/shop/t/116/assets/uai-benny.webp",
  "duo.webp": "https://bemellou.com/cdn/shop/t/116/assets/xm-pg-duo-1000.webp",
- "app_icon.jpg": "https://bemellou.com/cdn/shop/t/116/assets/bemellou-app-icon.jpg"
+ "app_icon.jpg": "https://bemellou.com/cdn/shop/t/116/assets/bemellou-app-icon.jpg",
+ "deep_field.jpg": "https://commons.wikimedia.org/wiki/Special:FilePath/Hubble_ultra_deep_field.jpg?width=2000",
+ "saturn.jpg": "https://commons.wikimedia.org/wiki/Special:FilePath/Saturn_during_Equinox.jpg?width=2000",
+ "pillars.jpg": "https://commons.wikimedia.org/wiki/Special:FilePath/Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg?width=2000",
+ "curiosity.jpg": "https://commons.wikimedia.org/wiki/Special:FilePath/PIA16239_High-Resolution_Self-Portrait_by_Curiosity_Rover_Arm_Camera.jpg?width=2000",
+ "carina.jpg": "https://commons.wikimedia.org/wiki/Special:FilePath/NASA\u2019s_Webb_Reveals_Cosmic_Cliffs,_Glittering_Landscape_of_Star_Birth.jpg?width=2000"
 }

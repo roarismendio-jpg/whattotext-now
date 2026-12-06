@@ -47,7 +47,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 21,
+  "published_window": 20,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -421,27 +421,6 @@
       "hook": "finals week as told by my lock screen"
     },
     {
-      "id": "r03",
-      "format": "typing_reel",
-      "hook_pattern": "what_to_text_back",
-      "cluster": "Getting help",
-      "kind": "regular",
-      "pair": "P3",
-      "published_at": "2026-11-29T23:43:33.989611+00:00",
-      "permalink": "https://www.instagram.com/reel/DgWCV51M8xw/",
-      "reach": 108,
-      "views": 126,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 55.0,
-      "score": 0.0,
-      "judged": true,
-      "hook": "what to text back when a friend says 'i'm not doing great'"
-    },
-    {
       "id": "c03",
       "format": "copy_carousel",
       "hook_pattern": "what_to_text_back",
@@ -461,30 +440,30 @@
       "score": 0.0,
       "judged": true,
       "hook": "what to text back when a friend says 'i'm not doing great'"
-    }
-  ],
-  "bottom_window": [
+    },
     {
-      "id": "r03",
-      "format": "typing_reel",
-      "hook_pattern": "what_to_text_back",
-      "cluster": "Getting help",
+      "id": "d01",
+      "format": "dont_send",
+      "hook_pattern": "dont_send",
+      "cluster": "Loneliness & friendship",
       "kind": "regular",
-      "pair": "P3",
-      "published_at": "2026-11-29T23:43:33.989611+00:00",
-      "permalink": "https://www.instagram.com/reel/DgWCV51M8xw/",
-      "reach": 108,
-      "views": 126,
+      "pair": null,
+      "published_at": "2026-12-01T18:10:43.922189+00:00",
+      "permalink": "https://www.instagram.com/p/Dgal3iriTso/",
+      "reach": 0,
+      "views": 0,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
-      "follows": null,
-      "skip_rate": 55.0,
+      "follows": 0,
+      "skip_rate": null,
       "score": 0.0,
       "judged": true,
-      "hook": "what to text back when a friend says 'i'm not doing great'"
-    },
+      "hook": "don't send 'sorry if i upset you'"
+    }
+  ],
+  "bottom_window": [
     {
       "id": "c03",
       "format": "copy_carousel",
@@ -568,6 +547,27 @@
       "score": 0.0,
       "judged": true,
       "hook": "about half of college students report high loneliness"
+    },
+    {
+      "id": "b2r02",
+      "format": "typing_reel",
+      "hook_pattern": "what_to_text_back",
+      "cluster": "Loneliness & friendship",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-05T03:39:37.658383+00:00",
+      "permalink": "https://www.instagram.com/reel/DgjVUfVzXgD/",
+      "reach": 113,
+      "views": 160,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 50.4,
+      "score": 0.0,
+      "judged": true,
+      "hook": "what to text your friend right after their breakup"
     }
   ],
   "all_recent": [
@@ -930,24 +930,6 @@
       "skip_rate": 37.8,
       "score": 3.62,
       "hook": "how to turn a class friend into a real friend"
-    },
-    {
-      "id": "r03",
-      "format": "typing_reel",
-      "hook_pattern": "what_to_text_back",
-      "cluster": "Getting help",
-      "published_at": "2026-11-29T23:43:33.989611+00:00",
-      "permalink": "https://www.instagram.com/reel/DgWCV51M8xw/",
-      "reach": 108,
-      "views": 126,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 55.0,
-      "score": 0.0,
-      "hook": "what to text back when a friend says 'i'm not doing great'"
     }
   ],
   "tests": [

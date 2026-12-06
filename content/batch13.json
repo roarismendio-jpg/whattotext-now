@@ -5,8 +5,8 @@
   "style": "doc",
   "cluster": "Low mood & daily life",
   "hook_pattern": "doc_deadpan",
-  "flagship": true,
-  "boost": true,
+  "flagship": false,
+  "boost": false,
   "priority": 3,
   "hook": "july 20, 1969. one of the most studied photographs ever taken",
   "beats": [

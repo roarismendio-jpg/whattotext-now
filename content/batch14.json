@@ -1,0 +1,108 @@
+[
+ {
+  "id": "f2-01",
+  "format": "find_reel",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_benny",
+  "flagship": true,
+  "boost": true,
+  "priority": 5.0,
+  "img": "curiosity.jpg",
+  "level": 1,
+  "secs": 9,
+  "hide": {
+   "x": 0.53,
+   "y": 0.34,
+   "s": 0.045,
+   "rot": -12,
+   "blend": 0.3
+  },
+  "hook": "find benny level 1",
+  "caption": "how many seconds did it take you\n\nthe mars rover took a selfie. someone photobombed it. new level every night at 7:40pm.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. photo: nasa.\n\n#findbenny #nasa #puzzle"
+ },
+ {
+  "id": "f2-02",
+  "format": "find_reel",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_benny",
+  "flagship": true,
+  "boost": true,
+  "priority": 4.9,
+  "img": "deep_field.jpg",
+  "level": 2,
+  "secs": 10,
+  "hide": {
+   "x": 0.27,
+   "y": 0.71,
+   "s": 0.03,
+   "rot": 30,
+   "blend": 0.45,
+   "soft": 0.8
+  },
+  "hook": "find benny level 2",
+  "caption": "how many seconds did it take you\n\n10,000 galaxies. one egg. new level every night at 7:40pm.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. photo: nasa.\n\n#findbenny #nasa #puzzle"
+ },
+ {
+  "id": "f2-03",
+  "format": "find_reel",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_benny",
+  "flagship": true,
+  "boost": true,
+  "priority": 4.8,
+  "img": "pillars.jpg",
+  "level": 3,
+  "secs": 10,
+  "hide": {
+   "x": 0.66,
+   "y": 0.47,
+   "s": 0.04,
+   "rot": -35,
+   "blend": 0.45
+  },
+  "hook": "find benny level 3",
+  "caption": "how many seconds did it take you\n\nthe pillars of creation. and a guest. new level every night at 7:40pm.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. photo: nasa.\n\n#findbenny #nasa #puzzle"
+ },
+ {
+  "id": "f2-04",
+  "format": "find_reel",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_benny",
+  "flagship": true,
+  "boost": true,
+  "priority": 4.7,
+  "img": "bootprint.jpg",
+  "level": 4,
+  "secs": 10,
+  "hide": {
+   "x": 0.2,
+   "y": 0.78,
+   "s": 0.04,
+   "rot": 15,
+   "blend": 0.55
+  },
+  "hook": "find benny level 4",
+  "caption": "how many seconds did it take you\n\nthe most famous footprint in history. look closer. new level every night at 7:40pm.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. photo: nasa.\n\n#findbenny #nasa #puzzle"
+ },
+ {
+  "id": "f2-05",
+  "format": "find_reel",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_benny",
+  "flagship": true,
+  "boost": true,
+  "priority": 4.6,
+  "img": "saturn.jpg",
+  "level": 5,
+  "secs": 9,
+  "hide": {
+   "x": 0.92,
+   "y": 0.45,
+   "s": 0.028,
+   "rot": 0,
+   "blend": 0.15
+  },
+  "hook": "find benny level 5",
+  "caption": "how many seconds did it take you\n\nsaturn has 146 moons. one of them is new. new level every night at 7:40pm.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. photo: nasa.\n\n#findbenny #nasa #puzzle"
+ }
+]

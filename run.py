@@ -99,6 +99,9 @@ def _render_one(p, out_dir):
     if p["format"] == "notif_reel":
         from engine import notifreel
         return [notifreel.render_notif_reel(p, out_dir)]
+    if p["format"] == "find_reel":
+        from engine import findreel
+        return [findreel.render_find(p, out_dir)]
     if p["format"] == "pic_reel":
         from engine import picreel
         return [picreel.render_pic(p, out_dir)]
@@ -407,6 +410,8 @@ def cmd_fetch_assets():
         if (d / name).exists():
             continue
         try:
+            import urllib.parse
+            url = urllib.parse.quote(url, safe=":/?=&%")
             req = urllib.request.Request(url, headers={"User-Agent": "whattotext-engine/1.0 (github.com/roarismendio-jpg)"})
             (d / name).write_bytes(urllib.request.urlopen(req, timeout=60).read())
             got += 1

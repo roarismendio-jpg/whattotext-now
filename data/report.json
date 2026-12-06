@@ -1053,7 +1053,7 @@
       "result": null
     }
   ],
-  "backlog_ready": 168,
+  "backlog_ready": 171,
   "scheduled": 3,
   "failed": [],
   "comment_safety": {},
@@ -1263,6 +1263,9 @@
     "find benny level 2",
     "find benny level 3",
     "find benny level 4",
-    "find benny level 5"
+    "find benny level 5",
+    "find benny: 3 rounds",
+    "find vita: 3 rounds",
+    "find benny: 3 rounds"
   ]
 }

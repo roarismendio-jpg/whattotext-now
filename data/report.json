@@ -144,6 +144,11 @@
       "n": 6,
       "mean": 0.435,
       "median": 0.0
+    },
+    "typing_reel x pov_open": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
     }
   },
   "arms_by_cluster": {
@@ -163,7 +168,7 @@
       "median": 0.0
     },
     "Home & family": {
-      "n": 1,
+      "n": 2,
       "mean": 0.0,
       "median": 0.0
     },

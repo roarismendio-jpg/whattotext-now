@@ -381,7 +381,7 @@ def _rerender_if_renderer_changed():
     log(f"renderer v{RENDER_V}: {n} unpublished posts queued to re-render")
 
 
-SPLIT_V = "2"  # story_split renderer version: bumping it re-renders only story_split posts not due in the next 2h
+SPLIT_V = "3"  # story_split renderer version: bumping it re-renders only story_split posts not due in the next 2h
 
 
 def _rerender_split_if_changed():
@@ -391,7 +391,7 @@ def _rerender_split_if_changed():
         return
     soon = datetime.now(timezone.utc) + timedelta(hours=2)
     n = 0
-    for r in c.execute("select id, status, scheduled_at from posts where format='story_split' "
+    for r in c.execute("select id, status, scheduled_at from posts where format in ('story_split','find_gauntlet') "
                        "and status in ('ready','scheduled')").fetchall():
         if r["status"] == "ready" or datetime.fromisoformat(r["scheduled_at"]) > soon:  # datetimes, not strings
             c.execute("update posts set status='draft', scheduled_at=null where id=?", (r["id"],))

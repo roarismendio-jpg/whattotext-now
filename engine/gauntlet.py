@@ -31,7 +31,8 @@ LABELS = ["easy", "harder", "almost impossible"]
 def timeline(p):
     t, segs = 0.0, []
     for i, r in enumerate(p["rounds"]):
-        segs.append(("intro", i, t, t + INTRO)); t += INTRO
+        intro = 0.35 if i == 0 else INTRO  # round 1: the photo and the challenge are on screen almost at once
+        segs.append(("intro", i, t, t + intro)); t += intro
         segs.append(("count", i, t, t + r.get("secs", 6))); t += r.get("secs", 6)
         segs.append(("reveal", i, t, t + REVEAL)); t += REVEAL
     segs.append(("end", None, t, t + 2.4)); t += 2.4
@@ -111,7 +112,8 @@ def _frame(p, scenes, segs, t):
             y += 150
     elif kind == "intro":
         k = min(age / 0.25, 1)
-        img.paste(Image.eval(pic, lambda v: int(v * (0.15 + 0.35 * k))), (0, PIC_Y))
+        lift = 0.55 if ri == 0 else 0.15
+        img.paste(Image.eval(pic, lambda v: int(v * (lift + 0.3 * k))), (0, PIC_Y))
         f = S.font("Bold", 130)
         s1 = f"ROUND {ri + 1}"
         d.text(((W - d.textlength(s1, font=f)) / 2, PIC_Y + PIC_H / 2 - 150), s1, font=f, fill=WHITE)

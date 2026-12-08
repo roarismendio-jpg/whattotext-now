@@ -51,7 +51,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 19,
+  "published_window": 18,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -924,24 +924,6 @@
       "skip_rate": null,
       "score": 0.0,
       "hook": "don't send 'sorry if i upset you'"
-    },
-    {
-      "id": "b3r08",
-      "format": "typing_reel",
-      "hook_pattern": "identity",
-      "cluster": "Future & feeling behind",
-      "published_at": "2026-12-01T03:37:27.085091+00:00",
-      "permalink": "https://www.instagram.com/reel/DgZB4dchepP/",
-      "reach": 107,
-      "views": 122,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 57.5,
-      "score": 0.0,
-      "hook": "for the one who moved back home and feels behind"
     }
   ],
   "tests": [

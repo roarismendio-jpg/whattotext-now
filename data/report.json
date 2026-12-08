@@ -51,7 +51,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 18,
+  "published_window": 19,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -363,6 +363,27 @@
       "score": 2.61,
       "judged": true,
       "hook": "finals week as told by my lock screen"
+    },
+    {
+      "id": "g1-01",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-07T01:41:37.747043+00:00",
+      "permalink": "https://www.instagram.com/reel/DgoRZzzOddY/",
+      "reach": 103,
+      "views": 126,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 46.2,
+      "score": 3.73,
+      "judged": true,
+      "hook": "find benny: 3 rounds"
     }
   ],
   "top_window": [
@@ -580,6 +601,24 @@
     }
   ],
   "all_recent": [
+    {
+      "id": "g1-02",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "published_at": "2026-12-08T01:43:35.026196+00:00",
+      "permalink": "https://www.instagram.com/reel/Dgq2aKMMZWN/",
+      "reach": 19,
+      "views": 35,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 15.6,
+      "score": 0.0,
+      "hook": "find vita: 3 rounds"
+    },
     {
       "id": "g1-01",
       "format": "find_gauntlet",

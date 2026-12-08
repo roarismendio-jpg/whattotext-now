@@ -55,7 +55,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 18,
+  "published_window": 17,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -476,14 +476,14 @@
       "hook": "what to text back when a friend says 'i'm not doing great'"
     },
     {
-      "id": "d01",
-      "format": "dont_send",
-      "hook_pattern": "dont_send",
+      "id": "n03",
+      "format": "notes_carousel",
+      "hook_pattern": "how_to",
       "cluster": "Loneliness & friendship",
       "kind": "regular",
       "pair": null,
-      "published_at": "2026-12-01T18:10:43.922189+00:00",
-      "permalink": "https://www.instagram.com/p/Dgal3iriTso/",
+      "published_at": "2026-12-04T21:08:25.184016+00:00",
+      "permalink": "https://www.instagram.com/p/DgiolpjkohA/",
       "reach": 0,
       "views": 0,
       "likes": 0,
@@ -494,7 +494,7 @@
       "skip_rate": null,
       "score": 0.0,
       "judged": true,
-      "hook": "don't send 'sorry if i upset you'"
+      "hook": "how to eat alone in the dining hall (and actually be ok with it)"
     }
   ],
   "bottom_window": [
@@ -518,27 +518,6 @@
       "score": 0.0,
       "judged": true,
       "hook": "what to text back when a friend says 'i'm not doing great'"
-    },
-    {
-      "id": "d01",
-      "format": "dont_send",
-      "hook_pattern": "dont_send",
-      "cluster": "Loneliness & friendship",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-12-01T18:10:43.922189+00:00",
-      "permalink": "https://www.instagram.com/p/Dgal3iriTso/",
-      "reach": 0,
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "judged": true,
-      "hook": "don't send 'sorry if i upset you'"
     },
     {
       "id": "n03",
@@ -602,6 +581,27 @@
       "score": 0.0,
       "judged": true,
       "hook": "what checking in on a quiet friend actually looks like"
+    },
+    {
+      "id": "b3t01",
+      "format": "thread_reel",
+      "hook_pattern": "story_thread",
+      "cluster": "Loneliness & friendship",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-02T03:34:49.890139+00:00",
+      "permalink": "https://www.instagram.com/reel/DgbmZBdTiur/",
+      "reach": 103,
+      "views": 127,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 51.4,
+      "score": 0.0,
+      "judged": true,
+      "hook": "how a roommate fight ends, in 5 texts"
     }
   ],
   "all_recent": [
@@ -910,24 +910,6 @@
       "skip_rate": 54.5,
       "score": 0.0,
       "hook": "what checking in on a quiet friend actually looks like"
-    },
-    {
-      "id": "d01",
-      "format": "dont_send",
-      "hook_pattern": "dont_send",
-      "cluster": "Loneliness & friendship",
-      "published_at": "2026-12-01T18:10:43.922189+00:00",
-      "permalink": "https://www.instagram.com/p/Dgal3iriTso/",
-      "reach": 0,
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "hook": "don't send 'sorry if i upset you'"
     }
   ],
   "tests": [

@@ -48,6 +48,10 @@
     {
       "date": "2026-12-07",
       "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "count": 0
     }
   ],
   "phase": "pre-200 (regular only)",
@@ -608,14 +612,14 @@
       "cluster": "Low mood & daily life",
       "published_at": "2026-12-08T01:43:35.026196+00:00",
       "permalink": "https://www.instagram.com/reel/Dgq2aKMMZWN/",
-      "reach": 46,
-      "views": 52,
+      "reach": 48,
+      "views": 53,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 42.6,
+      "skip_rate": 45.8,
       "score": 0.0,
       "hook": "find vita: 3 rounds"
     },

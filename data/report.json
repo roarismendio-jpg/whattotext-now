@@ -55,7 +55,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 17,
+  "published_window": 16,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -562,27 +562,6 @@
       "hook": "what to text your friend right after their breakup"
     },
     {
-      "id": "b2t02",
-      "format": "thread_reel",
-      "hook_pattern": "story_thread",
-      "cluster": "Getting help",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-12-01T23:48:46.681378+00:00",
-      "permalink": "https://www.instagram.com/reel/DgbMhtegV7E/",
-      "reach": 111,
-      "views": 131,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 54.5,
-      "score": 0.0,
-      "judged": true,
-      "hook": "what checking in on a quiet friend actually looks like"
-    },
-    {
       "id": "b3t01",
       "format": "thread_reel",
       "hook_pattern": "story_thread",
@@ -602,6 +581,27 @@
       "score": 0.0,
       "judged": true,
       "hook": "how a roommate fight ends, in 5 texts"
+    },
+    {
+      "id": "b3r07",
+      "format": "typing_reel",
+      "hook_pattern": "dont_send",
+      "cluster": "Money",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-05T00:04:48.510905+00:00",
+      "permalink": "https://www.instagram.com/reel/Dgi8vt1qb2j/",
+      "reach": 103,
+      "views": 141,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 47.1,
+      "score": 0.0,
+      "judged": true,
+      "hook": "don't say 'maybe' to the trip you can't afford"
     }
   ],
   "all_recent": [
@@ -892,24 +892,6 @@
       "skip_rate": 51.4,
       "score": 0.0,
       "hook": "how a roommate fight ends, in 5 texts"
-    },
-    {
-      "id": "b2t02",
-      "format": "thread_reel",
-      "hook_pattern": "story_thread",
-      "cluster": "Getting help",
-      "published_at": "2026-12-01T23:48:46.681378+00:00",
-      "permalink": "https://www.instagram.com/reel/DgbMhtegV7E/",
-      "reach": 111,
-      "views": 131,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 54.5,
-      "score": 0.0,
-      "hook": "what checking in on a quiet friend actually looks like"
     }
   ],
   "tests": [

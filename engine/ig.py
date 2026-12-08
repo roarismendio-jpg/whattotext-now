@@ -120,6 +120,10 @@ def publish_reel(video_url, caption, trial=False, cover_url=None, ai_label=False
         data["cover_url"] = cover_url
     if ai_label:
         data["is_ai_generated"] = "true"
+    from engine import config
+    if config.COLLABORATORS and not trial:
+        # invites these accounts as collaborators: once they accept, the reel also shows on their profile and feed
+        data["collaborators"] = json.dumps(config.COLLABORATORS)
     c = post(f"{_me()}/media", data)
     _wait(c["id"])
     return _publish(c["id"])

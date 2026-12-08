@@ -64,3 +64,6 @@ FOCUS_FORMATS = os.environ.get("FOCUS_FORMATS", "story_split,lore_reel,pic_reel,
 # days with a regular post (Mon=0 .. Sun=6). Sun-Thu evenings: 5 a week, each one made to travel
 POST_WEEKDAYS = {int(x) for x in os.environ.get("POST_WEEKDAYS", "6,0,1,2,3").split(",") if x.strip()}
 FOCUS_TAG = os.environ.get("FOCUS_TAG", "flagship")  # spec key: when >=1 flagged post is in stock, only those post
+# Instagram usernames invited as collaborators on every regular reel (e.g. "bemellou"). Off until Rodrigo says yes:
+# each invite has to be accepted from that account.
+COLLABORATORS = [u.strip().lstrip("@") for u in os.environ.get("COLLABORATORS", "").split(",") if u.strip()]

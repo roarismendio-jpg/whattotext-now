@@ -608,14 +608,14 @@
       "cluster": "Low mood & daily life",
       "published_at": "2026-12-08T01:43:35.026196+00:00",
       "permalink": "https://www.instagram.com/reel/Dgq2aKMMZWN/",
-      "reach": 19,
-      "views": 35,
+      "reach": 46,
+      "views": 52,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 15.6,
+      "skip_rate": 42.6,
       "score": 0.0,
       "hook": "find vita: 3 rounds"
     },
@@ -1084,8 +1084,8 @@
       "result": null
     }
   ],
-  "backlog_ready": 177,
-  "scheduled": 2,
+  "backlog_ready": 176,
+  "scheduled": 3,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [

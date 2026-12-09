@@ -163,9 +163,9 @@
       "median": 0.0
     },
     "find_gauntlet x find_gauntlet": {
-      "n": 1,
-      "mean": 3.73,
-      "median": 3.73
+      "n": 2,
+      "mean": 1.865,
+      "median": 1.865
     }
   },
   "arms_by_cluster": {
@@ -210,9 +210,9 @@
       "median": 0.0
     },
     "Low mood & daily life": {
-      "n": 2,
-      "mean": 1.865,
-      "median": 1.865
+      "n": 3,
+      "mean": 1.2433333333333334,
+      "median": 0.0
     },
     "Sleep & night thoughts": {
       "n": 1,

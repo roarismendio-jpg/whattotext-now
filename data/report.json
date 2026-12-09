@@ -55,7 +55,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 15,
+  "published_window": 16,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -413,6 +413,27 @@
       "hook": "find benny: 3 rounds"
     },
     {
+      "id": "g1-03",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-09T01:40:47.883369+00:00",
+      "permalink": "https://www.instagram.com/reel/Dgta6z9hJGZ/",
+      "reach": 110,
+      "views": 130,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 38.4,
+      "score": 3.67,
+      "judged": false,
+      "hook": "find benny: the moon, saturn, 10,000 galaxies"
+    },
+    {
       "id": "b3t02",
       "format": "thread_reel",
       "hook_pattern": "story_thread",
@@ -474,27 +495,6 @@
       "score": 0.0,
       "judged": true,
       "hook": "what to text back when a friend says 'i'm not doing great'"
-    },
-    {
-      "id": "n03",
-      "format": "notes_carousel",
-      "hook_pattern": "how_to",
-      "cluster": "Loneliness & friendship",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-12-04T21:08:25.184016+00:00",
-      "permalink": "https://www.instagram.com/p/DgiolpjkohA/",
-      "reach": 0,
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "judged": true,
-      "hook": "how to eat alone in the dining hall (and actually be ok with it)"
     }
   ],
   "bottom_window": [
@@ -606,20 +606,38 @@
   ],
   "all_recent": [
     {
+      "id": "g1-03",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "published_at": "2026-12-09T01:40:47.883369+00:00",
+      "permalink": "https://www.instagram.com/reel/Dgta6z9hJGZ/",
+      "reach": 110,
+      "views": 130,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 38.4,
+      "score": 3.67,
+      "hook": "find benny: the moon, saturn, 10,000 galaxies"
+    },
+    {
       "id": "g1-02",
       "format": "find_gauntlet",
       "hook_pattern": "find_gauntlet",
       "cluster": "Low mood & daily life",
       "published_at": "2026-12-08T01:43:35.026196+00:00",
       "permalink": "https://www.instagram.com/reel/Dgq2aKMMZWN/",
-      "reach": 53,
-      "views": 60,
+      "reach": 55,
+      "views": 61,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 48.1,
+      "skip_rate": 49.1,
       "score": 0.0,
       "hook": "find vita: 3 rounds"
     },

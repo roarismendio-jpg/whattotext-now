@@ -55,7 +55,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 15,
+  "published_window": 14,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -583,25 +583,25 @@
       "hook": "don't say 'maybe' to the trip you can't afford"
     },
     {
-      "id": "n4-01",
+      "id": "n4-02",
       "format": "notif_reel",
       "hook_pattern": "notif_story",
-      "cluster": "School stress & procrastination",
+      "cluster": "Loneliness & friendship",
       "kind": "regular",
       "pair": null,
-      "published_at": "2026-12-02T23:44:58.840603+00:00",
-      "permalink": "https://www.instagram.com/reel/Dgdw4pRtL8Q/",
-      "reach": 107,
-      "views": 151,
+      "published_at": "2026-12-03T03:40:24.776914+00:00",
+      "permalink": "https://www.instagram.com/reel/DgeL1T8tHkm/",
+      "reach": 108,
+      "views": 198,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 61.1,
+      "skip_rate": 54.1,
       "score": 0.0,
       "judged": true,
-      "hook": "the 4 notifications that end every sunday"
+      "hook": "how a friendship ends without anyone deciding to"
     }
   ],
   "all_recent": [
@@ -856,24 +856,6 @@
       "skip_rate": 54.1,
       "score": 0.0,
       "hook": "how a friendship ends without anyone deciding to"
-    },
-    {
-      "id": "n4-01",
-      "format": "notif_reel",
-      "hook_pattern": "notif_story",
-      "cluster": "School stress & procrastination",
-      "published_at": "2026-12-02T23:44:58.840603+00:00",
-      "permalink": "https://www.instagram.com/reel/Dgdw4pRtL8Q/",
-      "reach": 107,
-      "views": 151,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 61.1,
-      "score": 0.0,
-      "hook": "the 4 notifications that end every sunday"
     }
   ],
   "tests": [

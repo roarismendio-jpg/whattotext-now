@@ -55,7 +55,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 16,
+  "published_window": 15,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -583,25 +583,25 @@
       "hook": "don't say 'maybe' to the trip you can't afford"
     },
     {
-      "id": "b3r11",
-      "format": "typing_reel",
-      "hook_pattern": "exact_words",
-      "cluster": "Low mood & daily life",
+      "id": "n4-01",
+      "format": "notif_reel",
+      "hook_pattern": "notif_story",
+      "cluster": "School stress & procrastination",
       "kind": "regular",
       "pair": null,
-      "published_at": "2026-12-02T18:18:34.866813+00:00",
-      "permalink": "https://www.instagram.com/reel/DgdLhzVBWZM/",
-      "reach": 109,
-      "views": 132,
+      "published_at": "2026-12-02T23:44:58.840603+00:00",
+      "permalink": "https://www.instagram.com/reel/Dgdw4pRtL8Q/",
+      "reach": 107,
+      "views": 151,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 49.0,
+      "skip_rate": 61.1,
       "score": 0.0,
       "judged": true,
-      "hook": "the exact text when you haven't left your room in 2 days"
+      "hook": "the 4 notifications that end every sunday"
     }
   ],
   "all_recent": [
@@ -874,24 +874,6 @@
       "skip_rate": 61.1,
       "score": 0.0,
       "hook": "the 4 notifications that end every sunday"
-    },
-    {
-      "id": "b3r11",
-      "format": "typing_reel",
-      "hook_pattern": "exact_words",
-      "cluster": "Low mood & daily life",
-      "published_at": "2026-12-02T18:18:34.866813+00:00",
-      "permalink": "https://www.instagram.com/reel/DgdLhzVBWZM/",
-      "reach": 109,
-      "views": 132,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 49.0,
-      "score": 0.0,
-      "hook": "the exact text when you haven't left your room in 2 days"
     }
   ],
   "tests": [

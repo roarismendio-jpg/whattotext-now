@@ -59,7 +59,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 13,
+  "published_window": 12,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -608,25 +608,25 @@
       "hook": "don't say 'maybe' to the trip you can't afford"
     },
     {
-      "id": "n4-04",
+      "id": "n4-05",
       "format": "notif_reel",
       "hook_pattern": "notif_story",
-      "cluster": "Money",
+      "cluster": "Sleep & night thoughts",
       "kind": "regular",
       "pair": null,
-      "published_at": "2026-12-03T21:13:06.028727+00:00",
-      "permalink": "https://www.instagram.com/reel/DggETAIzZC9/",
+      "published_at": "2026-12-04T15:27:58.889878+00:00",
+      "permalink": "https://www.instagram.com/reel/DgiBllNIOWB/",
       "reach": 104,
-      "views": 142,
+      "views": 137,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 73.3,
+      "skip_rate": 64.5,
       "score": 0.0,
       "judged": true,
-      "hook": "when someone owes you $68 and you're too awkward to ask"
+      "hook": "your phone at 2am, being no help at all"
     }
   ],
   "all_recent": [
@@ -845,24 +845,6 @@
       "skip_rate": 40.6,
       "score": 2.89,
       "hook": "how a dead group chat comes back to life"
-    },
-    {
-      "id": "n4-04",
-      "format": "notif_reel",
-      "hook_pattern": "notif_story",
-      "cluster": "Money",
-      "published_at": "2026-12-03T21:13:06.028727+00:00",
-      "permalink": "https://www.instagram.com/reel/DggETAIzZC9/",
-      "reach": 104,
-      "views": 142,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 73.3,
-      "score": 0.0,
-      "hook": "when someone owes you $68 and you're too awkward to ask"
     }
   ],
   "tests": [

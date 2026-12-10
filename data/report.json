@@ -59,7 +59,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 15,
+  "published_window": 14,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -608,25 +608,25 @@
       "hook": "don't say 'maybe' to the trip you can't afford"
     },
     {
-      "id": "n4-02",
+      "id": "n4-03",
       "format": "notif_reel",
       "hook_pattern": "notif_story",
       "cluster": "Loneliness & friendship",
       "kind": "regular",
       "pair": null,
-      "published_at": "2026-12-03T03:40:24.776914+00:00",
-      "permalink": "https://www.instagram.com/reel/DgeL1T8tHkm/",
-      "reach": 108,
-      "views": 198,
+      "published_at": "2026-12-03T18:16:00.348884+00:00",
+      "permalink": "https://www.instagram.com/reel/DgfwBFyzM_c/",
+      "reach": 36,
+      "views": 42,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 54.1,
+      "skip_rate": 84.2,
       "score": 0.0,
       "judged": true,
-      "hook": "how a friendship ends without anyone deciding to"
+      "hook": "the group chat after someone suggests an actual plan"
     }
   ],
   "all_recent": [
@@ -881,24 +881,6 @@
       "skip_rate": 84.2,
       "score": 0.0,
       "hook": "the group chat after someone suggests an actual plan"
-    },
-    {
-      "id": "n4-02",
-      "format": "notif_reel",
-      "hook_pattern": "notif_story",
-      "cluster": "Loneliness & friendship",
-      "published_at": "2026-12-03T03:40:24.776914+00:00",
-      "permalink": "https://www.instagram.com/reel/DgeL1T8tHkm/",
-      "reach": 108,
-      "views": 198,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 54.1,
-      "score": 0.0,
-      "hook": "how a friendship ends without anyone deciding to"
     }
   ],
   "tests": [

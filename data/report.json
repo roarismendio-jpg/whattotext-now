@@ -63,7 +63,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 12,
+  "published_window": 11,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -484,27 +484,6 @@
       "hook": "finals week as told by my lock screen"
     },
     {
-      "id": "c03",
-      "format": "copy_carousel",
-      "hook_pattern": "what_to_text_back",
-      "cluster": "Getting help",
-      "kind": "regular",
-      "pair": "P3",
-      "published_at": "2026-12-04T03:37:49.295240+00:00",
-      "permalink": "https://www.instagram.com/p/DggwWnQoZ1e/",
-      "reach": 0,
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "judged": true,
-      "hook": "what to text back when a friend says 'i'm not doing great'"
-    },
-    {
       "id": "n03",
       "format": "notes_carousel",
       "hook_pattern": "how_to",
@@ -524,30 +503,30 @@
       "score": 0.0,
       "judged": true,
       "hook": "how to eat alone in the dining hall (and actually be ok with it)"
-    }
-  ],
-  "bottom_window": [
+    },
     {
-      "id": "c03",
-      "format": "copy_carousel",
+      "id": "b2r02",
+      "format": "typing_reel",
       "hook_pattern": "what_to_text_back",
-      "cluster": "Getting help",
+      "cluster": "Loneliness & friendship",
       "kind": "regular",
-      "pair": "P3",
-      "published_at": "2026-12-04T03:37:49.295240+00:00",
-      "permalink": "https://www.instagram.com/p/DggwWnQoZ1e/",
-      "reach": 0,
-      "views": 0,
+      "pair": null,
+      "published_at": "2026-12-05T03:39:37.658383+00:00",
+      "permalink": "https://www.instagram.com/reel/DgjVUfVzXgD/",
+      "reach": 113,
+      "views": 160,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
+      "follows": null,
+      "skip_rate": 50.4,
       "score": 0.0,
       "judged": true,
-      "hook": "what to text back when a friend says 'i'm not doing great'"
-    },
+      "hook": "what to text your friend right after their breakup"
+    }
+  ],
+  "bottom_window": [
     {
       "id": "n03",
       "format": "notes_carousel",
@@ -631,6 +610,27 @@
       "score": 0.0,
       "judged": true,
       "hook": "your phone at 2am, being no help at all"
+    },
+    {
+      "id": "b5-01",
+      "format": "typing_reel",
+      "hook_pattern": "pov_open",
+      "cluster": "Home & family",
+      "kind": "regular",
+      "pair": "b5_open",
+      "published_at": "2026-12-05T15:27:14.905860+00:00",
+      "permalink": "https://www.instagram.com/reel/DgkmTyEpkg2/",
+      "reach": 129,
+      "views": 192,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 36.9,
+      "score": 0.0,
+      "judged": true,
+      "hook": "pov: mom texts 'call me' with no context"
     }
   ],
   "all_recent": [
@@ -831,24 +831,6 @@
       "skip_rate": 64.5,
       "score": 0.0,
       "hook": "your phone at 2am, being no help at all"
-    },
-    {
-      "id": "c03",
-      "format": "copy_carousel",
-      "hook_pattern": "what_to_text_back",
-      "cluster": "Getting help",
-      "published_at": "2026-12-04T03:37:49.295240+00:00",
-      "permalink": "https://www.instagram.com/p/DggwWnQoZ1e/",
-      "reach": 0,
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "hook": "what to text back when a friend says 'i'm not doing great'"
     }
   ],
   "tests": [

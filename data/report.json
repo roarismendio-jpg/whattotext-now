@@ -67,7 +67,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 9,
+  "published_window": 8,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -467,27 +467,6 @@
       "hook": "find benny: the moon, saturn, 10,000 galaxies"
     },
     {
-      "id": "n03",
-      "format": "notes_carousel",
-      "hook_pattern": "how_to",
-      "cluster": "Loneliness & friendship",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-12-04T21:08:25.184016+00:00",
-      "permalink": "https://www.instagram.com/p/DgiolpjkohA/",
-      "reach": 0,
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "judged": true,
-      "hook": "how to eat alone in the dining hall (and actually be ok with it)"
-    },
-    {
       "id": "b2r02",
       "format": "typing_reel",
       "hook_pattern": "what_to_text_back",
@@ -528,30 +507,30 @@
       "score": 0.0,
       "judged": true,
       "hook": "don't say 'maybe' to the trip you can't afford"
-    }
-  ],
-  "bottom_window": [
+    },
     {
-      "id": "n03",
-      "format": "notes_carousel",
-      "hook_pattern": "how_to",
-      "cluster": "Loneliness & friendship",
+      "id": "b5-01",
+      "format": "typing_reel",
+      "hook_pattern": "pov_open",
+      "cluster": "Home & family",
       "kind": "regular",
-      "pair": null,
-      "published_at": "2026-12-04T21:08:25.184016+00:00",
-      "permalink": "https://www.instagram.com/p/DgiolpjkohA/",
-      "reach": 0,
-      "views": 0,
+      "pair": "b5_open",
+      "published_at": "2026-12-05T15:27:14.905860+00:00",
+      "permalink": "https://www.instagram.com/reel/DgkmTyEpkg2/",
+      "reach": 129,
+      "views": 192,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
+      "follows": null,
+      "skip_rate": 36.9,
       "score": 0.0,
       "judged": true,
-      "hook": "how to eat alone in the dining hall (and actually be ok with it)"
-    },
+      "hook": "pov: mom texts 'call me' with no context"
+    }
+  ],
+  "bottom_window": [
     {
       "id": "b2r02",
       "format": "typing_reel",
@@ -635,6 +614,27 @@
       "score": 0.0,
       "judged": true,
       "hook": "find vita: 3 rounds"
+    },
+    {
+      "id": "g2-01",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-10T01:46:09.314268+00:00",
+      "permalink": "https://www.instagram.com/reel/DgwAUjmwrue/",
+      "reach": 108,
+      "views": 132,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 47.7,
+      "score": 0.0,
+      "judged": true,
+      "hook": "find benny: space station to the edge of the universe"
     }
   ],
   "all_recent": [
@@ -781,24 +781,6 @@
       "skip_rate": 47.1,
       "score": 0.0,
       "hook": "don't say 'maybe' to the trip you can't afford"
-    },
-    {
-      "id": "n03",
-      "format": "notes_carousel",
-      "hook_pattern": "how_to",
-      "cluster": "Loneliness & friendship",
-      "published_at": "2026-12-04T21:08:25.184016+00:00",
-      "permalink": "https://www.instagram.com/p/DgiolpjkohA/",
-      "reach": 0,
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": 0,
-      "skip_rate": null,
-      "score": 0.0,
-      "hook": "how to eat alone in the dining hall (and actually be ok with it)"
     }
   ],
   "tests": [

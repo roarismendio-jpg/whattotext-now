@@ -63,7 +63,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 11,
+  "published_window": 12,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -634,6 +634,24 @@
     }
   ],
   "all_recent": [
+    {
+      "id": "g2-02",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "published_at": "2026-12-11T01:48:25.120528+00:00",
+      "permalink": "https://www.instagram.com/reel/DgylX4_hEVm/",
+      "reach": 14,
+      "views": 31,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 25.9,
+      "score": 0.0,
+      "hook": "find vita: jupiter, the eye nebula, the fireworks"
+    },
     {
       "id": "g2-01",
       "format": "find_gauntlet",

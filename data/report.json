@@ -63,7 +63,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 11,
+  "published_window": 10,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -591,27 +591,6 @@
       "hook": "don't say 'maybe' to the trip you can't afford"
     },
     {
-      "id": "n4-05",
-      "format": "notif_reel",
-      "hook_pattern": "notif_story",
-      "cluster": "Sleep & night thoughts",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-12-04T15:27:58.889878+00:00",
-      "permalink": "https://www.instagram.com/reel/DgiBllNIOWB/",
-      "reach": 104,
-      "views": 137,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 64.5,
-      "score": 0.0,
-      "judged": true,
-      "hook": "your phone at 2am, being no help at all"
-    },
-    {
       "id": "b5-01",
       "format": "typing_reel",
       "hook_pattern": "pov_open",
@@ -631,6 +610,27 @@
       "score": 0.0,
       "judged": true,
       "hook": "pov: mom texts 'call me' with no context"
+    },
+    {
+      "id": "g1-02",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-08T01:43:35.026196+00:00",
+      "permalink": "https://www.instagram.com/reel/Dgq2aKMMZWN/",
+      "reach": 55,
+      "views": 61,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 49.1,
+      "score": 0.0,
+      "judged": true,
+      "hook": "find vita: 3 rounds"
     }
   ],
   "all_recent": [
@@ -813,24 +813,6 @@
       "skip_rate": 90.5,
       "score": 2.61,
       "hook": "finals week as told by my lock screen"
-    },
-    {
-      "id": "n4-05",
-      "format": "notif_reel",
-      "hook_pattern": "notif_story",
-      "cluster": "Sleep & night thoughts",
-      "published_at": "2026-12-04T15:27:58.889878+00:00",
-      "permalink": "https://www.instagram.com/reel/DgiBllNIOWB/",
-      "reach": 104,
-      "views": 137,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 64.5,
-      "score": 0.0,
-      "hook": "your phone at 2am, being no help at all"
     }
   ],
   "tests": [

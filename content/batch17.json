@@ -1,0 +1,226 @@
+[
+ {
+  "id": "g3-01",
+  "format": "find_gauntlet",
+  "who": "benny.webp",
+  "title": "find benny",
+  "rounds": [
+   {
+    "img": "mars_face.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.3,
+     "y": 0.3,
+     "s": 0.06,
+     "rot": 10,
+     "blend": 0.2,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "carina.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.55,
+     "y": 0.7,
+     "s": 0.038,
+     "rot": -20,
+     "blend": 0.45,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "deep_field.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.45,
+     "y": 0.83,
+     "s": 0.025,
+     "rot": 15,
+     "blend": 0.55,
+     "soft": 0.9
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "flagship": true,
+  "boost": true,
+  "priority": 8.0,
+  "hook": "bet you miss round 3",
+  "caption": "comment your score\n\nthree rounds, each harder. new ones every day.\n\nbenny and vita are from bemellou, our app (made by the team behind this account). free on the app store and google play. photos: nasa, esa, csa, stsci.\n\n#findbenny #space #puzzle",
+  "dare": "bet you miss\nround 3"
+ },
+ {
+  "id": "g3-02",
+  "format": "find_gauntlet",
+  "who": "vita.webp",
+  "title": "find vita",
+  "rounds": [
+   {
+    "img": "saturn.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.55,
+     "y": 0.58,
+     "s": 0.05,
+     "rot": 0,
+     "blend": 0.15,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "pillars.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.35,
+     "y": 0.72,
+     "s": 0.038,
+     "rot": 30,
+     "blend": 0.45,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "curiosity.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.3,
+     "y": 0.8,
+     "s": 0.028,
+     "rot": -15,
+     "blend": 0.5,
+     "soft": 0.6
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "flagship": true,
+  "boost": true,
+  "priority": 7.9,
+  "hook": "round 3 is brutal",
+  "caption": "comment your score\n\nthree rounds, each harder. new ones every day.\n\nbenny and vita are from bemellou, our app (made by the team behind this account). free on the app store and google play. photos: nasa, esa, csa, stsci.\n\n#findbenny #space #puzzle",
+  "dare": "round 3 is\nbrutal"
+ },
+ {
+  "id": "g3-03",
+  "format": "find_gauntlet",
+  "who": "benny.webp",
+  "title": "find benny",
+  "rounds": [
+   {
+    "img": "earth.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.7,
+     "y": 0.35,
+     "s": 0.055,
+     "rot": 0,
+     "blend": 0.2,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "launch.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.2,
+     "y": 0.62,
+     "s": 0.04,
+     "rot": 25,
+     "blend": 0.45,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "bootprint.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.45,
+     "y": 0.13,
+     "s": 0.03,
+     "rot": -30,
+     "blend": 0.6,
+     "soft": 0.8
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "flagship": true,
+  "boost": true,
+  "priority": 7.8,
+  "hook": "bet you miss round 3",
+  "caption": "comment your score\n\nthree rounds, each harder. new ones every day.\n\nbenny and vita are from bemellou, our app (made by the team behind this account). free on the app store and google play. photos: nasa, esa, csa, stsci.\n\n#findbenny #space #puzzle",
+  "dare": "bet you miss\nround 3"
+ },
+ {
+  "id": "g3-04",
+  "format": "find_gauntlet",
+  "who": "vita.webp",
+  "title": "find vita",
+  "rounds": [
+   {
+    "img": "bootprint.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.3,
+     "y": 0.5,
+     "s": 0.055,
+     "rot": 0,
+     "blend": 0.2,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "deep_field.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.8,
+     "y": 0.4,
+     "s": 0.035,
+     "rot": 20,
+     "blend": 0.4,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "carina.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.25,
+     "y": 0.86,
+     "s": 0.028,
+     "rot": -10,
+     "blend": 0.6,
+     "soft": 0.6
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "flagship": true,
+  "boost": true,
+  "priority": 7.7,
+  "hook": "round 3 is brutal",
+  "caption": "comment your score\n\nthree rounds, each harder. new ones every day.\n\nbenny and vita are from bemellou, our app (made by the team behind this account). free on the app store and google play. photos: nasa, esa, csa, stsci.\n\n#findbenny #space #puzzle",
+  "dare": "round 3 is\nbrutal"
+ }
+]

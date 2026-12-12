@@ -41,6 +41,9 @@ Rodrigo rejected every story style as average. New bet built for retention and c
 ### Dec 6 (later): find_gauntlet replaces single rounds
 **`find_gauntlet`** (`engine/gauntlet.py`): three rounds in one video ("ROUND 1 easy" 3.5s → "harder" 5s → "almost impossible" 6s), progress dots, a breathing push-in while people search, a spotlight dive and red ring on every find, an original synthesized track (kick + hats that double up in the last 2.5s, a riser, a bell on the find), then "how many did you get? 0, 1, 2 or 3" (comments are numbers, so everyone can answer). Benny (`"who": "benny.webp"`) or Vita (`"who": "vita.webp", "title": "find vita"`). Round 1 must be findable in 2s, round 3 should beat most people. Always check the reveal frames: the ring must land on the plush.
 
+### Dec 12: back to 3 posts a day
+Rodrigo chose volume over the 5-a-week rule: every post gets its own ~100-person test audience, so more posts = more chances to break out. `REGULAR_SLOTS` 11:40, 16:40, 19:40 CT, every day (`POST_WEEKDAYS` 0-6). Flagships still go first; when they run out the planner falls back to the other focus formats. Keep at least 21 unposted flagships (7 days). He declined the @bemellou collab and a profile rename for now: improve the videos.
+
 ## What wins reach (research Dec 2026 + our own data). Read this before writing anything.
 - Instagram ranks reels by **watch time first, then sends per reach (DM shares, weighted ~3-5x likes for non-followers), then likes per reach**. A post nobody sends to a friend does not travel.
 - Our data, first 16 posts: reels reach ~110-150 each, carousels ~0 (a new account's carousels go to followers, and we have none). 3-second skip was 38-62% when reels opened on a still screen. So: **reels only until 200 followers**, frame 1 must move and must say the situation in big text.

@@ -381,7 +381,7 @@ def _rerender_if_renderer_changed():
     log(f"renderer v{RENDER_V}: {n} unpublished posts queued to re-render")
 
 
-SPLIT_V = "3"  # story_split renderer version: bumping it re-renders only story_split posts not due in the next 2h
+SPLIT_V = "4"  # story_split renderer version: bumping it re-renders only story_split posts not due in the next 2h
 
 
 def _rerender_split_if_changed():

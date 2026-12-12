@@ -71,7 +71,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 6,
+  "published_window": 5,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -471,27 +471,6 @@
       "hook": "find benny: the moon, saturn, 10,000 galaxies"
     },
     {
-      "id": "b5-01",
-      "format": "typing_reel",
-      "hook_pattern": "pov_open",
-      "cluster": "Home & family",
-      "kind": "regular",
-      "pair": "b5_open",
-      "published_at": "2026-12-05T15:27:14.905860+00:00",
-      "permalink": "https://www.instagram.com/reel/DgkmTyEpkg2/",
-      "reach": 129,
-      "views": 192,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 36.9,
-      "score": 0.0,
-      "judged": true,
-      "hook": "pov: mom texts 'call me' with no context"
-    },
-    {
       "id": "g1-02",
       "format": "find_gauntlet",
       "hook_pattern": "find_gauntlet",
@@ -532,30 +511,30 @@
       "score": 0.0,
       "judged": true,
       "hook": "find benny: space station to the edge of the universe"
-    }
-  ],
-  "bottom_window": [
+    },
     {
-      "id": "b5-01",
-      "format": "typing_reel",
-      "hook_pattern": "pov_open",
-      "cluster": "Home & family",
+      "id": "g2-02",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
       "kind": "regular",
-      "pair": "b5_open",
-      "published_at": "2026-12-05T15:27:14.905860+00:00",
-      "permalink": "https://www.instagram.com/reel/DgkmTyEpkg2/",
-      "reach": 129,
-      "views": 192,
+      "pair": null,
+      "published_at": "2026-12-11T01:48:25.120528+00:00",
+      "permalink": "https://www.instagram.com/reel/DgylX4_hEVm/",
+      "reach": 114,
+      "views": 134,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 36.9,
+      "skip_rate": 42.2,
       "score": 0.0,
       "judged": true,
-      "hook": "pov: mom texts 'call me' with no context"
-    },
+      "hook": "find vita: jupiter, the eye nebula, the fireworks"
+    }
+  ],
+  "bottom_window": [
     {
       "id": "g1-02",
       "format": "find_gauntlet",
@@ -639,6 +618,27 @@
       "score": 3.65,
       "judged": true,
       "hook": "find benny: the moon, saturn, 10,000 galaxies"
+    },
+    {
+      "id": "g1-01",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-07T01:41:37.747043+00:00",
+      "permalink": "https://www.instagram.com/reel/DgoRZzzOddY/",
+      "reach": 103,
+      "views": 126,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 46.2,
+      "score": 3.73,
+      "judged": true,
+      "hook": "find benny: 3 rounds"
     }
   ],
   "all_recent": [
@@ -731,24 +731,6 @@
       "skip_rate": 46.2,
       "score": 3.73,
       "hook": "find benny: 3 rounds"
-    },
-    {
-      "id": "b5-01",
-      "format": "typing_reel",
-      "hook_pattern": "pov_open",
-      "cluster": "Home & family",
-      "published_at": "2026-12-05T15:27:14.905860+00:00",
-      "permalink": "https://www.instagram.com/reel/DgkmTyEpkg2/",
-      "reach": 129,
-      "views": 192,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 36.9,
-      "score": 0.0,
-      "hook": "pov: mom texts 'call me' with no context"
     }
   ],
   "tests": [

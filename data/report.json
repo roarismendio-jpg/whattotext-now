@@ -67,7 +67,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 8,
+  "published_window": 7,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -488,27 +488,6 @@
       "hook": "what to text your friend right after their breakup"
     },
     {
-      "id": "b3r07",
-      "format": "typing_reel",
-      "hook_pattern": "dont_send",
-      "cluster": "Money",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-12-05T00:04:48.510905+00:00",
-      "permalink": "https://www.instagram.com/reel/Dgi8vt1qb2j/",
-      "reach": 103,
-      "views": 141,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 47.1,
-      "score": 0.0,
-      "judged": true,
-      "hook": "don't say 'maybe' to the trip you can't afford"
-    },
-    {
       "id": "b5-01",
       "format": "typing_reel",
       "hook_pattern": "pov_open",
@@ -528,6 +507,27 @@
       "score": 0.0,
       "judged": true,
       "hook": "pov: mom texts 'call me' with no context"
+    },
+    {
+      "id": "g1-02",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-08T01:43:35.026196+00:00",
+      "permalink": "https://www.instagram.com/reel/Dgq2aKMMZWN/",
+      "reach": 55,
+      "views": 61,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 49.1,
+      "score": 0.0,
+      "judged": true,
+      "hook": "find vita: 3 rounds"
     }
   ],
   "bottom_window": [
@@ -551,27 +551,6 @@
       "score": 0.0,
       "judged": true,
       "hook": "what to text your friend right after their breakup"
-    },
-    {
-      "id": "b3r07",
-      "format": "typing_reel",
-      "hook_pattern": "dont_send",
-      "cluster": "Money",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-12-05T00:04:48.510905+00:00",
-      "permalink": "https://www.instagram.com/reel/Dgi8vt1qb2j/",
-      "reach": 103,
-      "views": 141,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 47.1,
-      "score": 0.0,
-      "judged": true,
-      "hook": "don't say 'maybe' to the trip you can't afford"
     },
     {
       "id": "b5-01",
@@ -635,6 +614,27 @@
       "score": 0.0,
       "judged": true,
       "hook": "find benny: space station to the edge of the universe"
+    },
+    {
+      "id": "g1-03",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-09T01:40:47.883369+00:00",
+      "permalink": "https://www.instagram.com/reel/Dgta6z9hJGZ/",
+      "reach": 111,
+      "views": 131,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 38.1,
+      "score": 3.65,
+      "judged": true,
+      "hook": "find benny: the moon, saturn, 10,000 galaxies"
     }
   ],
   "all_recent": [
@@ -763,24 +763,6 @@
       "skip_rate": 50.4,
       "score": 0.0,
       "hook": "what to text your friend right after their breakup"
-    },
-    {
-      "id": "b3r07",
-      "format": "typing_reel",
-      "hook_pattern": "dont_send",
-      "cluster": "Money",
-      "published_at": "2026-12-05T00:04:48.510905+00:00",
-      "permalink": "https://www.instagram.com/reel/Dgi8vt1qb2j/",
-      "reach": 103,
-      "views": 141,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 47.1,
-      "score": 0.0,
-      "hook": "don't say 'maybe' to the trip you can't afford"
     }
   ],
   "tests": [

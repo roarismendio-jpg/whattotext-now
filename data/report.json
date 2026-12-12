@@ -175,9 +175,9 @@
       "median": 0.0
     },
     "find_gauntlet x find_gauntlet": {
-      "n": 4,
-      "mean": 1.845,
-      "median": 1.825
+      "n": 5,
+      "mean": 1.476,
+      "median": 0.0
     }
   },
   "arms_by_cluster": {
@@ -222,8 +222,8 @@
       "median": 0.0
     },
     "Low mood & daily life": {
-      "n": 5,
-      "mean": 1.476,
+      "n": 6,
+      "mean": 1.23,
       "median": 0.0
     },
     "Sleep & night thoughts": {
@@ -616,25 +616,25 @@
       "hook": "find benny: space station to the edge of the universe"
     },
     {
-      "id": "g1-03",
+      "id": "g2-02",
       "format": "find_gauntlet",
       "hook_pattern": "find_gauntlet",
       "cluster": "Low mood & daily life",
       "kind": "regular",
       "pair": null,
-      "published_at": "2026-12-09T01:40:47.883369+00:00",
-      "permalink": "https://www.instagram.com/reel/Dgta6z9hJGZ/",
-      "reach": 111,
-      "views": 131,
-      "likes": 1,
+      "published_at": "2026-12-11T01:48:25.120528+00:00",
+      "permalink": "https://www.instagram.com/reel/DgylX4_hEVm/",
+      "reach": 114,
+      "views": 134,
+      "likes": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 38.1,
-      "score": 3.65,
+      "skip_rate": 42.2,
+      "score": 0.0,
       "judged": true,
-      "hook": "find benny: the moon, saturn, 10,000 galaxies"
+      "hook": "find vita: jupiter, the eye nebula, the fireworks"
     }
   ],
   "all_recent": [

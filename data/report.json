@@ -67,7 +67,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 7,
+  "published_window": 6,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -467,27 +467,6 @@
       "hook": "find benny: the moon, saturn, 10,000 galaxies"
     },
     {
-      "id": "b2r02",
-      "format": "typing_reel",
-      "hook_pattern": "what_to_text_back",
-      "cluster": "Loneliness & friendship",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-12-05T03:39:37.658383+00:00",
-      "permalink": "https://www.instagram.com/reel/DgjVUfVzXgD/",
-      "reach": 113,
-      "views": 160,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 50.4,
-      "score": 0.0,
-      "judged": true,
-      "hook": "what to text your friend right after their breakup"
-    },
-    {
       "id": "b5-01",
       "format": "typing_reel",
       "hook_pattern": "pov_open",
@@ -528,30 +507,30 @@
       "score": 0.0,
       "judged": true,
       "hook": "find vita: 3 rounds"
-    }
-  ],
-  "bottom_window": [
+    },
     {
-      "id": "b2r02",
-      "format": "typing_reel",
-      "hook_pattern": "what_to_text_back",
-      "cluster": "Loneliness & friendship",
+      "id": "g2-01",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
       "kind": "regular",
       "pair": null,
-      "published_at": "2026-12-05T03:39:37.658383+00:00",
-      "permalink": "https://www.instagram.com/reel/DgjVUfVzXgD/",
-      "reach": 113,
-      "views": 160,
+      "published_at": "2026-12-10T01:46:09.314268+00:00",
+      "permalink": "https://www.instagram.com/reel/DgwAUjmwrue/",
+      "reach": 108,
+      "views": 132,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 50.4,
+      "skip_rate": 47.7,
       "score": 0.0,
       "judged": true,
-      "hook": "what to text your friend right after their breakup"
-    },
+      "hook": "find benny: space station to the edge of the universe"
+    }
+  ],
+  "bottom_window": [
     {
       "id": "b5-01",
       "format": "typing_reel",
@@ -635,6 +614,27 @@
       "score": 0.0,
       "judged": true,
       "hook": "find vita: jupiter, the eye nebula, the fireworks"
+    },
+    {
+      "id": "g1-03",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-09T01:40:47.883369+00:00",
+      "permalink": "https://www.instagram.com/reel/Dgta6z9hJGZ/",
+      "reach": 111,
+      "views": 131,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 38.1,
+      "score": 3.65,
+      "judged": true,
+      "hook": "find benny: the moon, saturn, 10,000 galaxies"
     }
   ],
   "all_recent": [
@@ -745,24 +745,6 @@
       "skip_rate": 36.9,
       "score": 0.0,
       "hook": "pov: mom texts 'call me' with no context"
-    },
-    {
-      "id": "b2r02",
-      "format": "typing_reel",
-      "hook_pattern": "what_to_text_back",
-      "cluster": "Loneliness & friendship",
-      "published_at": "2026-12-05T03:39:37.658383+00:00",
-      "permalink": "https://www.instagram.com/reel/DgjVUfVzXgD/",
-      "reach": 113,
-      "views": 160,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 50.4,
-      "score": 0.0,
-      "hook": "what to text your friend right after their breakup"
     }
   ],
   "tests": [

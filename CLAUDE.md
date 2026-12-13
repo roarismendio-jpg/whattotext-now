@@ -129,3 +129,6 @@ Lean on the calendar: finals (early–mid Dec), going home for break, holidays a
 - Bio becomes "the exact words for hard moments · from the team behind bemellou" with the app link. Say plainly that it's our app.
 - At most 1 in 7 posts mentions Bemellou, and the post must be useful even if you ignore the app. Natural bridge: "the message to send yourself / the first step when you don't know who to text" → Bemellou is built to be the easiest first step.
 - Never use fear, urgency or clinical claims. Never use the app's counselor sessions as a promise of therapy.
+
+### Dec 13: count_reel, "how many bennys?" (new bet)
+**`count_reel`** (`engine/countreel.py`): one detailed photo with 5-7 Bennys hidden at once (from obvious to brutal), an 8s countdown with a dare over the first 1.3s, then a reveal that rings them one by one with a running counter, Vita decoys crossed out ("vita doesn't count"), and "there were N / how many did you count?". The comment is a number people type before the reveal. Benny only (Benny gauntlets skip ~9 pts less than Vita, n=5 vs 3). Dares never claim what "most people" score (no invented stats).

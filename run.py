@@ -102,6 +102,9 @@ def _render_one(p, out_dir):
     if p["format"] == "find_gauntlet":
         from engine import gauntlet
         return [gauntlet.render_gauntlet(p, out_dir)]
+    if p["format"] == "count_reel":
+        from engine import countreel
+        return [countreel.render_count(p, out_dir)]
     if p["format"] == "find_reel":
         from engine import findreel
         return [findreel.render_find(p, out_dir)]

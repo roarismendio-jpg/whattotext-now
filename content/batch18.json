@@ -1,0 +1,1361 @@
+[
+ {
+  "id": "g4-01",
+  "format": "find_gauntlet",
+  "who": "benny.webp",
+  "title": "find benny",
+  "rounds": [
+   {
+    "img": "grand_prismatic.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.22,
+     "y": 0.86,
+     "s": 0.058,
+     "rot": 15,
+     "blend": 0.2,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "crab.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.56,
+     "y": 0.44,
+     "s": 0.038,
+     "rot": -20,
+     "blend": 0.42,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "star_swarm.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.3,
+     "y": 0.3,
+     "s": 0.027,
+     "rot": 10,
+     "blend": 0.58,
+     "soft": 0.8
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "dare": "you won't\nget round 3",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "hook": "you won't get round 3",
+  "caption": "0, 1, 2 or 3? be honest\n\nround 1: yellowstone's grand prismatic spring from the air. round 3: a ball of ancient stars. new rounds every day.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. the photos are real, benny isn't really there. photos: nps, nasa, esa.\n\n#findbenny #space #puzzle",
+  "flagship": true,
+  "boost": true,
+  "priority": 9.9
+ },
+ {
+  "id": "n1-01",
+  "format": "count_reel",
+  "img": "crab.jpg",
+  "secs": 8,
+  "hides": [
+   {
+    "x": 0.3,
+    "y": 0.45,
+    "s": 0.05,
+    "rot": 10,
+    "blend": 0.3,
+    "soft": 0.6
+   },
+   {
+    "x": 0.72,
+    "y": 0.6,
+    "s": 0.045,
+    "rot": -15,
+    "blend": 0.38,
+    "soft": 0.6
+   },
+   {
+    "x": 0.5,
+    "y": 0.25,
+    "s": 0.04,
+    "rot": 20,
+    "blend": 0.45,
+    "soft": 0.6
+   },
+   {
+    "x": 0.2,
+    "y": 0.72,
+    "s": 0.034,
+    "rot": -5,
+    "blend": 0.5,
+    "soft": 0.6
+   },
+   {
+    "x": 0.62,
+    "y": 0.82,
+    "s": 0.028,
+    "rot": 15,
+    "blend": 0.6,
+    "soft": 0.6
+   }
+  ],
+  "dare": "count\nfast",
+  "title": "how many bennys?",
+  "end": "how many did you count?",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "count_challenge",
+  "hook": "how many bennys: count fast",
+  "caption": "how many did you count before the reveal\n\nthe crab nebula, what's left of a star that exploded in 1054, with a few extra eggs. new count every few days.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. the photos are real, benny isn't really there. photo: nasa, esa.\n\n#findbenny #space #puzzle",
+  "flagship": true,
+  "boost": true,
+  "priority": 9.8
+ },
+ {
+  "id": "g4-02",
+  "format": "find_gauntlet",
+  "who": "benny.webp",
+  "title": "find benny",
+  "rounds": [
+   {
+    "img": "shuttle.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.2,
+     "y": 0.45,
+     "s": 0.058,
+     "rot": -10,
+     "blend": 0.2,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "whirlpool.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.68,
+     "y": 0.36,
+     "s": 0.038,
+     "rot": 25,
+     "blend": 0.42,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "webb_deep.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.25,
+     "y": 0.42,
+     "s": 0.027,
+     "rot": -15,
+     "blend": 0.58,
+     "soft": 0.8
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "dare": "3 for 3?\nprove it",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "hook": "3 for 3? prove it",
+  "caption": "drop your score. no lying\n\nround 1: space shuttle discovery leaving the pad. round 3: webb's first deep field, thousands of galaxies. new rounds every day.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. the photos are real, benny isn't really there. photos: nasa, esa, csa, stsci.\n\n#findbenny #space #puzzle",
+  "flagship": true,
+  "boost": true,
+  "priority": 9.7
+ },
+ {
+  "id": "g4-03",
+  "format": "find_gauntlet",
+  "who": "benny.webp",
+  "title": "find benny",
+  "rounds": [
+   {
+    "img": "curiosity.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.82,
+     "y": 0.6,
+     "s": 0.058,
+     "rot": 10,
+     "blend": 0.2,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "antennae.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.62,
+     "y": 0.5,
+     "s": 0.038,
+     "rot": -10,
+     "blend": 0.42,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "lagoon.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.35,
+     "y": 0.35,
+     "s": 0.027,
+     "rot": 20,
+     "blend": 0.58,
+     "soft": 0.8
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "dare": "round 2\nis a trap",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "hook": "round 2 is a trap",
+  "caption": "which round got you\n\nround 1: curiosity's selfie on mars. round 3: the lagoon nebula. new rounds every day.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. the photos are real, benny isn't really there. photos: nasa/jpl-caltech/msss, nasa, esa, stsci.\n\n#findbenny #space #puzzle",
+  "flagship": true,
+  "boost": true,
+  "priority": 9.6
+ },
+ {
+  "id": "c2-01",
+  "format": "story_split",
+  "cluster": "Home & family",
+  "hook_pattern": "story_conflict",
+  "hook": "pov: you text your mom 'how do you feel about goats'",
+  "contact": "mom",
+  "context": [
+   {
+    "from": "them",
+    "text": "no more pets. i mean it",
+    "stamp": "Sep 14"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 2:06 PM"
+   },
+   {
+    "t": "mom how do you feel about goats"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "why"
+   },
+   {
+    "t": "the pumpkin farm had a 'take one home' sign"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "you said you were getting a pumpkin"
+   },
+   {
+    "t": "i did get a pumpkin. he ate it"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "THERE IS A GOAT IN YOUR APARTMENT?"
+   },
+   {
+    "t": "he's very calm"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "YOUR LEASE SAYS NO CATS"
+   },
+   {
+    "t": "he's not a cat"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "..."
+   },
+   {
+    "them": "send a picture"
+   },
+   {
+    "t": "[photo]"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "his name is gerald. bring him sunday"
+   }
+  ],
+  "caption": "what did your mom say no to that she ended up loving\n\nevery 'no more pets' has an expiration date.\n\nsend this to your mom\n\n#mom #goat #funnytexts",
+  "theme": "light",
+  "flagship": true,
+  "boost": true,
+  "priority": 9.5
+ },
+ {
+  "id": "g4-04",
+  "format": "find_gauntlet",
+  "who": "benny.webp",
+  "title": "find benny",
+  "rounds": [
+   {
+    "img": "iss.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.36,
+     "y": 0.53,
+     "s": 0.058,
+     "rot": 0,
+     "blend": 0.2,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "orion.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.6,
+     "y": 0.5,
+     "s": 0.038,
+     "rot": 15,
+     "blend": 0.42,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "tarantula.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.75,
+     "y": 0.7,
+     "s": 0.027,
+     "rot": -20,
+     "blend": 0.58,
+     "soft": 0.8
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "dare": "don't blink\nin round 3",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "hook": "don't blink in round 3",
+  "caption": "did you blink\n\nround 1: the space station over earth. round 3: the tarantula nebula through webb. new rounds every day.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. the photos are real, benny isn't really there. photos: nasa, esa, csa, stsci.\n\n#findbenny #space #puzzle",
+  "flagship": true,
+  "boost": true,
+  "priority": 9.4
+ },
+ {
+  "id": "n1-02",
+  "format": "count_reel",
+  "img": "orion.jpg",
+  "secs": 8,
+  "hides": [
+   {
+    "x": 0.45,
+    "y": 0.55,
+    "s": 0.05,
+    "rot": -10,
+    "blend": 0.3,
+    "soft": 0.6
+   },
+   {
+    "x": 0.7,
+    "y": 0.35,
+    "s": 0.044,
+    "rot": 15,
+    "blend": 0.38,
+    "soft": 0.6
+   },
+   {
+    "x": 0.25,
+    "y": 0.3,
+    "s": 0.04,
+    "rot": 5,
+    "blend": 0.45,
+    "soft": 0.6
+   },
+   {
+    "x": 0.35,
+    "y": 0.75,
+    "s": 0.034,
+    "rot": -20,
+    "blend": 0.5,
+    "soft": 0.6
+   },
+   {
+    "x": 0.8,
+    "y": 0.7,
+    "s": 0.03,
+    "rot": 10,
+    "blend": 0.55,
+    "soft": 0.6
+   },
+   {
+    "x": 0.58,
+    "y": 0.2,
+    "s": 0.026,
+    "rot": -5,
+    "blend": 0.62,
+    "soft": 0.6
+   }
+  ],
+  "dare": "vita doesn't\ncount",
+  "title": "how many bennys?",
+  "end": "how many did you count?",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "count_challenge",
+  "hook": "how many bennys: vita doesn't count",
+  "caption": "your number, before the reveal\n\nthe orion nebula, with a few extra eggs. new count every few days.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. the photos are real, benny isn't really there. photo: nasa, esa.\n\n#findbenny #space #puzzle",
+  "decoys": [
+   {
+    "x": 0.15,
+    "y": 0.55,
+    "s": 0.04,
+    "rot": 10,
+    "blend": 0.5,
+    "soft": 0.6,
+    "img": "vita.webp"
+   }
+  ],
+  "flagship": true,
+  "boost": true,
+  "priority": 9.3
+ },
+ {
+  "id": "g4-05",
+  "format": "find_gauntlet",
+  "who": "benny.webp",
+  "title": "find benny",
+  "rounds": [
+   {
+    "img": "pluto.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.4,
+     "y": 0.3,
+     "s": 0.058,
+     "rot": -15,
+     "blend": 0.2,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "westerlund.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.5,
+     "y": 0.4,
+     "s": 0.038,
+     "rot": 10,
+     "blend": 0.42,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "stephan.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.6,
+     "y": 0.52,
+     "s": 0.027,
+     "rot": 0,
+     "blend": 0.58,
+     "soft": 0.8
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "dare": "pause if\nyou have to",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "hook": "pause if you have to",
+  "caption": "how many pauses did it take\n\nround 1: pluto, up close. round 3: five galaxies in stephan's quintet. new rounds every day.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. the photos are real, benny isn't really there. photos: nasa/jhuapl/swri, nasa, esa, csa, stsci.\n\n#findbenny #space #puzzle",
+  "flagship": true,
+  "boost": true,
+  "priority": 9.2
+ },
+ {
+  "id": "g4-06",
+  "format": "find_gauntlet",
+  "who": "benny.webp",
+  "title": "find benny",
+  "rounds": [
+   {
+    "img": "airey_hill.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.26,
+     "y": 0.25,
+     "s": 0.058,
+     "rot": 10,
+     "blend": 0.2,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "earthrise.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.3,
+     "y": 0.88,
+     "s": 0.038,
+     "rot": -25,
+     "blend": 0.42,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "deep_field.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.15,
+     "y": 0.3,
+     "s": 0.027,
+     "rot": 15,
+     "blend": 0.58,
+     "soft": 0.8
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "dare": "round 1 is\na warmup",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "hook": "round 1 is a warmup",
+  "caption": "what's your score\n\nround 1: perseverance's view of mars. round 3: the hubble ultra deep field, 10,000 galaxies. new rounds every day.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. the photos are real, benny isn't really there. photos: nasa/jpl-caltech, nasa, esa.\n\n#findbenny #space #puzzle",
+  "flagship": true,
+  "boost": true,
+  "priority": 9.1
+ },
+ {
+  "id": "n1-03",
+  "format": "count_reel",
+  "img": "pillars.jpg",
+  "secs": 8,
+  "hides": [
+   {
+    "x": 0.4,
+    "y": 0.5,
+    "s": 0.05,
+    "rot": 5,
+    "blend": 0.32,
+    "soft": 0.6
+   },
+   {
+    "x": 0.62,
+    "y": 0.3,
+    "s": 0.044,
+    "rot": -15,
+    "blend": 0.4,
+    "soft": 0.6
+   },
+   {
+    "x": 0.3,
+    "y": 0.78,
+    "s": 0.038,
+    "rot": 20,
+    "blend": 0.48,
+    "soft": 0.6
+   },
+   {
+    "x": 0.75,
+    "y": 0.65,
+    "s": 0.032,
+    "rot": -10,
+    "blend": 0.55,
+    "soft": 0.6
+   },
+   {
+    "x": 0.2,
+    "y": 0.25,
+    "s": 0.026,
+    "rot": 15,
+    "blend": 0.62,
+    "soft": 0.6
+   }
+  ],
+  "dare": "there are more\nthan you think",
+  "title": "how many bennys?",
+  "end": "how many did you count?",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "count_challenge",
+  "hook": "how many bennys: there are more than you think",
+  "caption": "how many did you get\n\nthe pillars of creation, with a few extra eggs. new count every few days.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. the photos are real, benny isn't really there. photo: nasa, esa.\n\n#findbenny #space #puzzle",
+  "flagship": true,
+  "boost": true,
+  "priority": 9.0
+ },
+ {
+  "id": "g4-07",
+  "format": "find_gauntlet",
+  "who": "benny.webp",
+  "title": "find benny",
+  "rounds": [
+   {
+    "img": "earth.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.68,
+     "y": 0.62,
+     "s": 0.058,
+     "rot": -5,
+     "blend": 0.2,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "sombrero.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.35,
+     "y": 0.49,
+     "s": 0.038,
+     "rot": 5,
+     "blend": 0.42,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "pillars.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.8,
+     "y": 0.2,
+     "s": 0.027,
+     "rot": -10,
+     "blend": 0.58,
+     "soft": 0.8
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "dare": "your eyes\nvs round 3",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "hook": "your eyes vs round 3",
+  "caption": "who won, you or round 3\n\nround 1: earth from apollo 17. round 3: the pillars of creation. new rounds every day.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. the photos are real, benny isn't really there. photos: nasa, esa.\n\n#findbenny #space #puzzle",
+  "flagship": true,
+  "boost": true,
+  "priority": 8.9
+ },
+ {
+  "id": "c2-02",
+  "format": "story_split",
+  "cluster": "Home & family",
+  "hook_pattern": "story_conflict",
+  "hook": "pov: you tell your dad what you really bought with the textbook money",
+  "contact": "dad",
+  "context": [
+   {
+    "from": "them",
+    "text": "sent you $500 for books. BOOKS.",
+    "stamp": "Aug 28"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 11:52 PM"
+   },
+   {
+    "t": "dad are you awake"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "it's midnight what happened"
+   },
+   {
+    "t": "you know the book money"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "yes"
+   },
+   {
+    "t": "i didn't buy books"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "WHAT DID YOU BUY"
+   },
+   {
+    "t": "it's like a book but you look through it"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "A TELESCOPE?"
+   },
+   {
+    "them": "YOU'RE FAILING ASTRONOMY AND YOU BOUGHT A TELESCOPE"
+   },
+   {
+    "t": "was failing. go outside. look left of the moon"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "..."
+   },
+   {
+    "them": "is that saturn"
+   },
+   {
+    "them": "i'm driving over. bring it to the roof"
+   }
+  ],
+  "caption": "what did you spend the book money on\n\nsome dads yell. some dads want to see the rings.\n\nsend this to your dad\n\n#dad #college #funnytexts",
+  "theme": "light",
+  "flagship": true,
+  "boost": true,
+  "priority": 8.8
+ },
+ {
+  "id": "g4-08",
+  "format": "find_gauntlet",
+  "who": "benny.webp",
+  "title": "find benny",
+  "rounds": [
+   {
+    "img": "airey_hill.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.64,
+     "y": 0.45,
+     "s": 0.058,
+     "rot": 15,
+     "blend": 0.2,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "carina.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.6,
+     "y": 0.3,
+     "s": 0.038,
+     "rot": -15,
+     "blend": 0.42,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "cartwheel.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.52,
+     "y": 0.74,
+     "s": 0.027,
+     "rot": 25,
+     "blend": 0.58,
+     "soft": 0.8
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "dare": "this\none's mean",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "hook": "this one's mean",
+  "caption": "comment your score\n\nround 1: perseverance's view of mars. round 3: the cartwheel galaxy. new rounds every day.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. the photos are real, benny isn't really there. photos: nasa/jpl-caltech, nasa, esa, csa, stsci.\n\n#findbenny #space #puzzle",
+  "flagship": true,
+  "boost": true,
+  "priority": 8.7
+ },
+ {
+  "id": "n1-04",
+  "format": "count_reel",
+  "img": "grand_prismatic.jpg",
+  "secs": 8,
+  "hides": [
+   {
+    "x": 0.5,
+    "y": 0.2,
+    "s": 0.05,
+    "rot": -10,
+    "blend": 0.3,
+    "soft": 0.6
+   },
+   {
+    "x": 0.15,
+    "y": 0.5,
+    "s": 0.044,
+    "rot": 15,
+    "blend": 0.38,
+    "soft": 0.6
+   },
+   {
+    "x": 0.85,
+    "y": 0.55,
+    "s": 0.04,
+    "rot": -5,
+    "blend": 0.45,
+    "soft": 0.6
+   },
+   {
+    "x": 0.35,
+    "y": 0.9,
+    "s": 0.034,
+    "rot": 20,
+    "blend": 0.52,
+    "soft": 0.6
+   },
+   {
+    "x": 0.7,
+    "y": 0.85,
+    "s": 0.03,
+    "rot": -15,
+    "blend": 0.58,
+    "soft": 0.6
+   },
+   {
+    "x": 0.6,
+    "y": 0.45,
+    "s": 0.026,
+    "rot": 5,
+    "blend": 0.62,
+    "soft": 0.6
+   }
+  ],
+  "dare": "count\nevery egg",
+  "title": "how many bennys?",
+  "end": "how many did you count?",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "count_challenge",
+  "hook": "how many bennys: count every egg",
+  "caption": "how many before the reveal\n\nyellowstone's grand prismatic spring from the air, with a few extra eggs. new count every few days.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. the photos are real, benny isn't really there. photo: nps.\n\n#findbenny #space #puzzle",
+  "flagship": true,
+  "boost": true,
+  "priority": 8.6
+ },
+ {
+  "id": "g4-09",
+  "format": "find_gauntlet",
+  "who": "benny.webp",
+  "title": "find benny",
+  "rounds": [
+   {
+    "img": "launch.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.058,
+     "rot": -10,
+     "blend": 0.2,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "crab.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.25,
+     "y": 0.3,
+     "s": 0.038,
+     "rot": 20,
+     "blend": 0.42,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "orion.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.2,
+     "y": 0.8,
+     "s": 0.027,
+     "rot": -5,
+     "blend": 0.58,
+     "soft": 0.8
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "dare": "find him\nbefore the beep",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "hook": "find him before the beep",
+  "caption": "did you beat the beep\n\nround 1: apollo 11's launch. round 3: the orion nebula. new rounds every day.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. the photos are real, benny isn't really there. photos: nasa, esa.\n\n#findbenny #space #puzzle",
+  "flagship": true,
+  "boost": true,
+  "priority": 8.5
+ },
+ {
+  "id": "g4-10",
+  "format": "find_gauntlet",
+  "who": "benny.webp",
+  "title": "find benny",
+  "rounds": [
+   {
+    "img": "bootprint.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.75,
+     "y": 0.75,
+     "s": 0.058,
+     "rot": 20,
+     "blend": 0.2,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "grand_prismatic.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.8,
+     "y": 0.15,
+     "s": 0.038,
+     "rot": -10,
+     "blend": 0.42,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "westerlund.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.85,
+     "y": 0.25,
+     "s": 0.027,
+     "rot": 10,
+     "blend": 0.58,
+     "soft": 0.8
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "dare": "send this to your\nfastest friend",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "hook": "send this to your fastest friend",
+  "caption": "tag the friend who'd get 3\n\nround 1: the apollo 11 bootprint. round 3: a star cluster hubble calls celestial fireworks. new rounds every day.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. the photos are real, benny isn't really there. photos: nasa, nps, esa.\n\n#findbenny #space #puzzle",
+  "flagship": true,
+  "boost": true,
+  "priority": 8.4
+ },
+ {
+  "id": "n1-05",
+  "format": "count_reel",
+  "img": "westerlund.jpg",
+  "secs": 8,
+  "hides": [
+   {
+    "x": 0.6,
+    "y": 0.45,
+    "s": 0.05,
+    "rot": 10,
+    "blend": 0.3,
+    "soft": 0.6
+   },
+   {
+    "x": 0.3,
+    "y": 0.3,
+    "s": 0.044,
+    "rot": -10,
+    "blend": 0.38,
+    "soft": 0.6
+   },
+   {
+    "x": 0.2,
+    "y": 0.75,
+    "s": 0.04,
+    "rot": 15,
+    "blend": 0.45,
+    "soft": 0.6
+   },
+   {
+    "x": 0.75,
+    "y": 0.8,
+    "s": 0.034,
+    "rot": -20,
+    "blend": 0.5,
+    "soft": 0.6
+   },
+   {
+    "x": 0.45,
+    "y": 0.65,
+    "s": 0.03,
+    "rot": 5,
+    "blend": 0.56,
+    "soft": 0.6
+   },
+   {
+    "x": 0.85,
+    "y": 0.2,
+    "s": 0.026,
+    "rot": -5,
+    "blend": 0.6,
+    "soft": 0.6
+   },
+   {
+    "x": 0.1,
+    "y": 0.45,
+    "s": 0.024,
+    "rot": 20,
+    "blend": 0.64,
+    "soft": 0.6
+   }
+  ],
+  "dare": "vita is\na trap",
+  "title": "how many bennys?",
+  "end": "how many did you count?",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "count_challenge",
+  "hook": "how many bennys: vita is a trap",
+  "caption": "your count. vita doesn't count\n\na star cluster hubble calls celestial fireworks, with a few extra eggs. new count every few days.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. the photos are real, benny isn't really there. photo: nasa, esa.\n\n#findbenny #space #puzzle",
+  "decoys": [
+   {
+    "x": 0.5,
+    "y": 0.2,
+    "s": 0.04,
+    "rot": -10,
+    "blend": 0.5,
+    "soft": 0.6,
+    "img": "vita.webp"
+   }
+  ],
+  "flagship": true,
+  "boost": true,
+  "priority": 8.3
+ },
+ {
+  "id": "g4-11",
+  "format": "find_gauntlet",
+  "who": "benny.webp",
+  "title": "find benny",
+  "rounds": [
+   {
+    "img": "earth.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.5,
+     "y": 0.86,
+     "s": 0.058,
+     "rot": 0,
+     "blend": 0.2,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "jupiter.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.038,
+     "rot": 15,
+     "blend": 0.42,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "star_swarm.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.75,
+     "y": 0.36,
+     "s": 0.027,
+     "rot": -20,
+     "blend": 0.58,
+     "soft": 0.8
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "dare": "14 seconds.\n3 eggs. go",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "hook": "14 seconds. 3 eggs. go",
+  "caption": "how many did you find\n\nround 1: earth from apollo 17. round 3: a ball of ancient stars. new rounds every day.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. the photos are real, benny isn't really there. photos: nasa, esa.\n\n#findbenny #space #puzzle",
+  "flagship": true,
+  "boost": true,
+  "priority": 8.2
+ },
+ {
+  "id": "c2-03",
+  "format": "story_split",
+  "cluster": "Home & family",
+  "hook_pattern": "story_conflict",
+  "hook": "pov: your brother texts 'do NOT open the family group chat'",
+  "contact": "jake (brother)",
+  "context": [
+   {
+    "from": "them",
+    "text": "u still owe me for the bet btw",
+    "stamp": "Nov 30"
+   }
+  ],
+  "script": [
+   {
+    "stamp": "Today 7:14 PM"
+   },
+   {
+    "them": "DO NOT open the family group chat"
+   },
+   {
+    "t": "why"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "just don't"
+   },
+   {
+    "t": "opening it"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "NO"
+   },
+   {
+    "t": "why is mom crying"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "i might have told them you got engaged"
+   },
+   {
+    "t": "I'M NOT DATING ANYONE"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "i know"
+   },
+   {
+    "them": "they asked why i have a tattoo of your name"
+   },
+   {
+    "t": "WHY DO YOU HAVE A TATTOO OF MY NAME"
+   },
+   {
+    "p": 0.2
+   },
+   {
+    "send": true
+   },
+   {
+    "them": "the bet."
+   }
+  ],
+  "caption": "what's the worst thing your sibling ever told your parents\n\nevery family has one bet that went too far.\n\nsend this to your sibling\n\n#siblings #familygroupchat #funnytexts",
+  "theme": "light",
+  "flagship": true,
+  "boost": true,
+  "priority": 8.1
+ },
+ {
+  "id": "n1-06",
+  "format": "count_reel",
+  "img": "carina.jpg",
+  "secs": 8,
+  "hides": [
+   {
+    "x": 0.5,
+    "y": 0.6,
+    "s": 0.05,
+    "rot": -5,
+    "blend": 0.3,
+    "soft": 0.6
+   },
+   {
+    "x": 0.2,
+    "y": 0.45,
+    "s": 0.044,
+    "rot": 15,
+    "blend": 0.38,
+    "soft": 0.6
+   },
+   {
+    "x": 0.8,
+    "y": 0.4,
+    "s": 0.04,
+    "rot": -15,
+    "blend": 0.45,
+    "soft": 0.6
+   },
+   {
+    "x": 0.35,
+    "y": 0.82,
+    "s": 0.032,
+    "rot": 10,
+    "blend": 0.52,
+    "soft": 0.6
+   },
+   {
+    "x": 0.7,
+    "y": 0.78,
+    "s": 0.026,
+    "rot": -20,
+    "blend": 0.6,
+    "soft": 0.6
+   }
+  ],
+  "dare": "the last\none is evil",
+  "title": "how many bennys?",
+  "end": "how many did you count?",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "count_challenge",
+  "hook": "how many bennys: the last one is evil",
+  "caption": "how many did you find\n\nwebb's cosmic cliffs, with a few extra eggs. new count every few days.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. the photos are real, benny isn't really there. photo: nasa, esa, csa, stsci.\n\n#findbenny #space #puzzle",
+  "flagship": true,
+  "boost": true,
+  "priority": 8.0
+ },
+ {
+  "id": "g4-12",
+  "format": "find_gauntlet",
+  "who": "benny.webp",
+  "title": "find benny",
+  "rounds": [
+   {
+    "img": "curiosity.jpg",
+    "secs": 3.5,
+    "hide": {
+     "x": 0.15,
+     "y": 0.55,
+     "s": 0.058,
+     "rot": -15,
+     "blend": 0.2,
+     "soft": 0.6
+    },
+    "dive": 2.2
+   },
+   {
+    "img": "tarantula.jpg",
+    "secs": 5,
+    "hide": {
+     "x": 0.2,
+     "y": 0.25,
+     "s": 0.038,
+     "rot": 10,
+     "blend": 0.42,
+     "soft": 0.6
+    },
+    "dive": 2.8
+   },
+   {
+    "img": "webb_deep.jpg",
+    "secs": 6,
+    "hide": {
+     "x": 0.6,
+     "y": 0.2,
+     "s": 0.027,
+     "rot": 15,
+     "blend": 0.58,
+     "soft": 0.8
+    },
+    "dive": 3.4
+   }
+  ],
+  "end": "how many did you get?\n0, 1, 2 or 3",
+  "dare": "last round\nis pure evil",
+  "cluster": "Low mood & daily life",
+  "hook_pattern": "find_gauntlet",
+  "hook": "last round is pure evil",
+  "caption": "0, 1, 2 or 3?\n\nround 1: curiosity's selfie on mars. round 3: webb's first deep field, thousands of galaxies. new rounds every day.\n\nbenny is from bemellou, our app (made by the team behind this account). free on the app store and google play. the photos are real, benny isn't really there. photos: nasa/jpl-caltech/msss, nasa, esa, csa, stsci.\n\n#findbenny #space #puzzle",
+  "flagship": true,
+  "boost": true,
+  "priority": 7.9
+ }
+]

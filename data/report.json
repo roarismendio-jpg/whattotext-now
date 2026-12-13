@@ -75,7 +75,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 8,
+  "published_window": 9,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -454,6 +454,27 @@
       "hook": "find benny: 3 rounds"
     },
     {
+      "id": "g3-03",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-13T17:47:45.374108+00:00",
+      "permalink": "https://www.instagram.com/reel/Dg5cvzfhNJH/",
+      "reach": 110,
+      "views": 128,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 37.8,
+      "score": 3.69,
+      "judged": false,
+      "hook": "bet you miss round 3"
+    },
+    {
       "id": "g1-03",
       "format": "find_gauntlet",
       "hook_pattern": "find_gauntlet",
@@ -515,27 +536,6 @@
       "score": 0.0,
       "judged": true,
       "hook": "find vita: 3 rounds"
-    },
-    {
-      "id": "g2-01",
-      "format": "find_gauntlet",
-      "hook_pattern": "find_gauntlet",
-      "cluster": "Low mood & daily life",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-12-10T01:46:09.314268+00:00",
-      "permalink": "https://www.instagram.com/reel/DgwAUjmwrue/",
-      "reach": 108,
-      "views": 132,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 47.7,
-      "score": 0.0,
-      "judged": true,
-      "hook": "find benny: space station to the edge of the universe"
     }
   ],
   "bottom_window": [
@@ -646,6 +646,24 @@
     }
   ],
   "all_recent": [
+    {
+      "id": "g3-03",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "published_at": "2026-12-13T17:47:45.374108+00:00",
+      "permalink": "https://www.instagram.com/reel/Dg5cvzfhNJH/",
+      "reach": 110,
+      "views": 128,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 37.8,
+      "score": 3.69,
+      "hook": "bet you miss round 3"
+    },
     {
       "id": "c1-01",
       "format": "story_split",

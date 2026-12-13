@@ -71,7 +71,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 6,
+  "published_window": 7,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -642,6 +642,24 @@
     }
   ],
   "all_recent": [
+    {
+      "id": "g3-02",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "published_at": "2026-12-12T22:50:57.607962+00:00",
+      "permalink": "https://www.instagram.com/reel/Dg3aoyyMogQ/",
+      "reach": 107,
+      "views": 113,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 60.4,
+      "score": 0.0,
+      "hook": "round 3 is brutal"
+    },
     {
       "id": "g3-01",
       "format": "find_gauntlet",

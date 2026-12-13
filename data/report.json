@@ -75,7 +75,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 9,
+  "published_window": 10,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -463,13 +463,13 @@
       "published_at": "2026-12-13T17:47:45.374108+00:00",
       "permalink": "https://www.instagram.com/reel/Dg5cvzfhNJH/",
       "reach": 110,
-      "views": 128,
+      "views": 129,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 37.8,
+      "skip_rate": 37.5,
       "score": 3.69,
       "judged": false,
       "hook": "bet you miss round 3"
@@ -647,6 +647,24 @@
   ],
   "all_recent": [
     {
+      "id": "g3-04",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "published_at": "2026-12-13T22:46:31.100881+00:00",
+      "permalink": "https://www.instagram.com/reel/Dg5-8aKRXeK/",
+      "reach": 0,
+      "views": 80,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 0.0,
+      "score": 0.0,
+      "hook": "round 3 is brutal"
+    },
+    {
       "id": "g3-03",
       "format": "find_gauntlet",
       "hook_pattern": "find_gauntlet",
@@ -654,13 +672,13 @@
       "published_at": "2026-12-13T17:47:45.374108+00:00",
       "permalink": "https://www.instagram.com/reel/Dg5cvzfhNJH/",
       "reach": 110,
-      "views": 128,
+      "views": 129,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 37.8,
+      "skip_rate": 37.5,
       "score": 3.69,
       "hook": "bet you miss round 3"
     },

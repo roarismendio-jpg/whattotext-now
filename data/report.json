@@ -71,7 +71,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 7,
+  "published_window": 8,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -471,6 +471,27 @@
       "hook": "find benny: the moon, saturn, 10,000 galaxies"
     },
     {
+      "id": "c1-01",
+      "format": "story_split",
+      "hook_pattern": "story_conflict",
+      "cluster": "Home & family",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-13T01:47:35.710331+00:00",
+      "permalink": "https://www.instagram.com/reel/Dg3u3i0hbm_/",
+      "reach": 120,
+      "views": 177,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 36.7,
+      "score": 3.4,
+      "judged": false,
+      "hook": "pov: you tell your dad the backyard project went 'a little over budget'"
+    },
+    {
       "id": "g1-02",
       "format": "find_gauntlet",
       "hook_pattern": "find_gauntlet",
@@ -511,27 +532,6 @@
       "score": 0.0,
       "judged": true,
       "hook": "find benny: space station to the edge of the universe"
-    },
-    {
-      "id": "g2-02",
-      "format": "find_gauntlet",
-      "hook_pattern": "find_gauntlet",
-      "cluster": "Low mood & daily life",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-12-11T01:48:25.120528+00:00",
-      "permalink": "https://www.instagram.com/reel/DgylX4_hEVm/",
-      "reach": 114,
-      "views": 134,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 42.2,
-      "score": 0.0,
-      "judged": true,
-      "hook": "find vita: jupiter, the eye nebula, the fireworks"
     }
   ],
   "bottom_window": [
@@ -642,6 +642,24 @@
     }
   ],
   "all_recent": [
+    {
+      "id": "c1-01",
+      "format": "story_split",
+      "hook_pattern": "story_conflict",
+      "cluster": "Home & family",
+      "published_at": "2026-12-13T01:47:35.710331+00:00",
+      "permalink": "https://www.instagram.com/reel/Dg3u3i0hbm_/",
+      "reach": 120,
+      "views": 177,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 36.7,
+      "score": 3.4,
+      "hook": "pov: you tell your dad the backyard project went 'a little over budget'"
+    },
     {
       "id": "g3-02",
       "format": "find_gauntlet",

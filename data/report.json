@@ -75,7 +75,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 10,
+  "published_window": 9,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -433,27 +433,6 @@
   ],
   "top_window": [
     {
-      "id": "g1-01",
-      "format": "find_gauntlet",
-      "hook_pattern": "find_gauntlet",
-      "cluster": "Low mood & daily life",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-12-07T01:41:37.747043+00:00",
-      "permalink": "https://www.instagram.com/reel/DgoRZzzOddY/",
-      "reach": 103,
-      "views": 126,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 46.2,
-      "score": 3.73,
-      "judged": true,
-      "hook": "find benny: 3 rounds"
-    },
-    {
       "id": "g3-03",
       "format": "find_gauntlet",
       "hook_pattern": "find_gauntlet",
@@ -536,6 +515,27 @@
       "score": 0.0,
       "judged": true,
       "hook": "find vita: 3 rounds"
+    },
+    {
+      "id": "g2-01",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-10T01:46:09.314268+00:00",
+      "permalink": "https://www.instagram.com/reel/DgwAUjmwrue/",
+      "reach": 108,
+      "views": 132,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 47.7,
+      "score": 0.0,
+      "judged": true,
+      "hook": "find benny: space station to the edge of the universe"
     }
   ],
   "bottom_window": [
@@ -807,24 +807,6 @@
       "skip_rate": 49.1,
       "score": 0.0,
       "hook": "find vita: 3 rounds"
-    },
-    {
-      "id": "g1-01",
-      "format": "find_gauntlet",
-      "hook_pattern": "find_gauntlet",
-      "cluster": "Low mood & daily life",
-      "published_at": "2026-12-07T01:41:37.747043+00:00",
-      "permalink": "https://www.instagram.com/reel/DgoRZzzOddY/",
-      "reach": 103,
-      "views": 126,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 46.2,
-      "score": 3.73,
-      "hook": "find benny: 3 rounds"
     }
   ],
   "tests": [
@@ -986,7 +968,7 @@
     }
   ],
   "backlog_ready": 189,
-  "scheduled": 7,
+  "scheduled": 6,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [

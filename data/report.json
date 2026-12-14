@@ -75,7 +75,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 9,
+  "published_window": 10,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -394,6 +394,27 @@
       "hook": "finals week as told by my lock screen"
     },
     {
+      "id": "c1-01",
+      "format": "story_split",
+      "hook_pattern": "story_conflict",
+      "cluster": "Home & family",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-13T01:47:35.710331+00:00",
+      "permalink": "https://www.instagram.com/reel/Dg3u3i0hbm_/",
+      "reach": 120,
+      "views": 177,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 36.7,
+      "score": 3.4,
+      "judged": true,
+      "hook": "pov: you tell your dad the backyard project went 'a little over budget'"
+    },
+    {
       "id": "g1-01",
       "format": "find_gauntlet",
       "hook_pattern": "find_gauntlet",
@@ -438,6 +459,27 @@
   ],
   "top_window": [
     {
+      "id": "g3-04",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-13T22:46:31.100881+00:00",
+      "permalink": "https://www.instagram.com/reel/Dg5-8aKRXeK/",
+      "reach": 125,
+      "views": 142,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 36.5,
+      "score": 9.81,
+      "judged": false,
+      "hook": "round 3 is brutal"
+    },
+    {
       "id": "g3-03",
       "format": "find_gauntlet",
       "hook_pattern": "find_gauntlet",
@@ -446,7 +488,7 @@
       "pair": null,
       "published_at": "2026-12-13T17:47:45.374108+00:00",
       "permalink": "https://www.instagram.com/reel/Dg5cvzfhNJH/",
-      "reach": 110,
+      "reach": 111,
       "views": 129,
       "likes": 1,
       "comments": 0,
@@ -454,7 +496,7 @@
       "saves": 0,
       "follows": null,
       "skip_rate": 37.5,
-      "score": 3.69,
+      "score": 3.66,
       "judged": false,
       "hook": "bet you miss round 3"
     },
@@ -520,27 +562,6 @@
       "score": 0.0,
       "judged": true,
       "hook": "find vita: 3 rounds"
-    },
-    {
-      "id": "g2-01",
-      "format": "find_gauntlet",
-      "hook_pattern": "find_gauntlet",
-      "cluster": "Low mood & daily life",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-12-10T01:46:09.314268+00:00",
-      "permalink": "https://www.instagram.com/reel/DgwAUjmwrue/",
-      "reach": 108,
-      "views": 132,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 47.7,
-      "score": 0.0,
-      "judged": true,
-      "hook": "find benny: space station to the edge of the universe"
     }
   ],
   "bottom_window": [
@@ -652,21 +673,39 @@
   ],
   "all_recent": [
     {
+      "id": "n1-01",
+      "format": "count_reel",
+      "hook_pattern": "count_challenge",
+      "cluster": "Low mood & daily life",
+      "published_at": "2026-12-14T01:44:33.135939+00:00",
+      "permalink": "https://www.instagram.com/reel/Dg6TUP5pTbx/",
+      "reach": 8,
+      "views": 37,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 8.3,
+      "score": 0.0,
+      "hook": "how many bennys: count fast"
+    },
+    {
       "id": "g3-04",
       "format": "find_gauntlet",
       "hook_pattern": "find_gauntlet",
       "cluster": "Low mood & daily life",
       "published_at": "2026-12-13T22:46:31.100881+00:00",
       "permalink": "https://www.instagram.com/reel/Dg5-8aKRXeK/",
-      "reach": 0,
-      "views": 80,
-      "likes": 1,
+      "reach": 125,
+      "views": 142,
+      "likes": 3,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 0.0,
-      "score": 0.0,
+      "skip_rate": 36.5,
+      "score": 9.81,
       "hook": "round 3 is brutal"
     },
     {
@@ -676,7 +715,7 @@
       "cluster": "Low mood & daily life",
       "published_at": "2026-12-13T17:47:45.374108+00:00",
       "permalink": "https://www.instagram.com/reel/Dg5cvzfhNJH/",
-      "reach": 110,
+      "reach": 111,
       "views": 129,
       "likes": 1,
       "comments": 0,
@@ -684,7 +723,7 @@
       "saves": 0,
       "follows": null,
       "skip_rate": 37.5,
-      "score": 3.69,
+      "score": 3.66,
       "hook": "bet you miss round 3"
     },
     {

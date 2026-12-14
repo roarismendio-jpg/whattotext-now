@@ -182,6 +182,11 @@
       "mean": 0.0,
       "median": 0.0
     },
+    "story_split x story_conflict": {
+      "n": 1,
+      "mean": 3.4,
+      "median": 3.4
+    },
     "find_gauntlet x find_gauntlet": {
       "n": 7,
       "mean": 1.0542857142857143,
@@ -205,8 +210,8 @@
       "median": 0.0
     },
     "Home & family": {
-      "n": 2,
-      "mean": 0.0,
+      "n": 3,
+      "mean": 1.1333333333333333,
       "median": 0.0
     },
     "School stress & procrastination": {
@@ -492,7 +497,7 @@
       "follows": null,
       "skip_rate": 36.7,
       "score": 3.4,
-      "judged": false,
+      "judged": true,
       "hook": "pov: you tell your dad the backyard project went 'a little over budget'"
     },
     {

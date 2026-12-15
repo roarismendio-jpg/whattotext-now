@@ -1,5 +1,5 @@
 {
-  "followers_now": 0,
+  "followers_now": 1,
   "followers_last_30": [
     {
       "date": "2026-11-25",
@@ -76,6 +76,10 @@
     {
       "date": "2026-12-14",
       "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "count": 1
     }
   ],
   "phase": "pre-200 (regular only)",

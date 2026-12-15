@@ -75,7 +75,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 11,
+  "published_window": 12,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -184,8 +184,8 @@
     },
     "story_split x story_conflict": {
       "n": 1,
-      "mean": 3.4,
-      "median": 3.4
+      "mean": 3.38,
+      "median": 3.38
     },
     "find_gauntlet x find_gauntlet": {
       "n": 9,
@@ -211,7 +211,7 @@
     },
     "Home & family": {
       "n": 3,
-      "mean": 1.1333333333333333,
+      "mean": 1.1266666666666667,
       "median": 0.0
     },
     "School stress & procrastination": {
@@ -402,15 +402,15 @@
       "pair": null,
       "published_at": "2026-12-13T01:47:35.710331+00:00",
       "permalink": "https://www.instagram.com/reel/Dg3u3i0hbm_/",
-      "reach": 120,
-      "views": 177,
+      "reach": 121,
+      "views": 178,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 36.7,
-      "score": 3.4,
+      "skip_rate": 36.4,
+      "score": 3.38,
       "judged": true,
       "hook": "pov: you tell your dad the backyard project went 'a little over budget'"
     },
@@ -476,6 +476,27 @@
       "score": 3.6,
       "judged": true,
       "hook": "bet you miss round 3"
+    },
+    {
+      "id": "g3-04",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-13T22:46:31.100881+00:00",
+      "permalink": "https://www.instagram.com/reel/Dg5-8aKRXeK/",
+      "reach": 126,
+      "views": 144,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 37.0,
+      "score": 9.7,
+      "judged": true,
+      "hook": "round 3 is brutal"
     }
   ],
   "top_window": [
@@ -551,15 +572,15 @@
       "pair": null,
       "published_at": "2026-12-13T01:47:35.710331+00:00",
       "permalink": "https://www.instagram.com/reel/Dg3u3i0hbm_/",
-      "reach": 120,
-      "views": 177,
+      "reach": 121,
+      "views": 178,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 36.7,
-      "score": 3.4,
+      "skip_rate": 36.4,
+      "score": 3.38,
       "judged": true,
       "hook": "pov: you tell your dad the backyard project went 'a little over budget'"
     },
@@ -694,20 +715,38 @@
   ],
   "all_recent": [
     {
+      "id": "g4-02",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "published_at": "2026-12-15T00:07:23.282387+00:00",
+      "permalink": "https://www.instagram.com/reel/Dg8s_RTBIEC/",
+      "reach": 0,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 0.0,
+      "score": 0.0,
+      "hook": "3 for 3? prove it"
+    },
+    {
       "id": "g4-01",
       "format": "find_gauntlet",
       "hook_pattern": "find_gauntlet",
       "cluster": "Low mood & daily life",
       "published_at": "2026-12-14T17:40:46.658058+00:00",
       "permalink": "https://www.instagram.com/reel/Dg8AvlHNhJd/",
-      "reach": 15,
-      "views": 16,
+      "reach": 18,
+      "views": 19,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 60.0,
+      "skip_rate": 55.6,
       "score": 0.0,
       "hook": "you won't get round 3"
     },
@@ -772,15 +811,15 @@
       "cluster": "Home & family",
       "published_at": "2026-12-13T01:47:35.710331+00:00",
       "permalink": "https://www.instagram.com/reel/Dg3u3i0hbm_/",
-      "reach": 120,
-      "views": 177,
+      "reach": 121,
+      "views": 178,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 36.7,
-      "score": 3.4,
+      "skip_rate": 36.4,
+      "score": 3.38,
       "hook": "pov: you tell your dad the backyard project went 'a little over budget'"
     },
     {

@@ -72,10 +72,14 @@
     {
       "date": "2026-12-13",
       "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "count": 0
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 12,
+  "published_window": 11,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -191,6 +195,11 @@
       "n": 9,
       "mean": 2.2977777777777777,
       "median": 0.0
+    },
+    "count_reel x count_challenge": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
     }
   },
   "arms_by_cluster": {
@@ -235,8 +244,8 @@
       "median": 0.0
     },
     "Low mood & daily life": {
-      "n": 10,
-      "mean": 2.068,
+      "n": 11,
+      "mean": 1.88,
       "median": 0.0
     },
     "Sleep & night thoughts": {
@@ -585,49 +594,28 @@
       "hook": "pov: you tell your dad the backyard project went 'a little over budget'"
     },
     {
-      "id": "g1-02",
+      "id": "g2-01",
       "format": "find_gauntlet",
       "hook_pattern": "find_gauntlet",
       "cluster": "Low mood & daily life",
       "kind": "regular",
       "pair": null,
-      "published_at": "2026-12-08T01:43:35.026196+00:00",
-      "permalink": "https://www.instagram.com/reel/Dgq2aKMMZWN/",
-      "reach": 55,
-      "views": 61,
+      "published_at": "2026-12-10T01:46:09.314268+00:00",
+      "permalink": "https://www.instagram.com/reel/DgwAUjmwrue/",
+      "reach": 108,
+      "views": 132,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 49.1,
+      "skip_rate": 47.7,
       "score": 0.0,
       "judged": true,
-      "hook": "find vita: 3 rounds"
+      "hook": "find benny: space station to the edge of the universe"
     }
   ],
   "bottom_window": [
-    {
-      "id": "g1-02",
-      "format": "find_gauntlet",
-      "hook_pattern": "find_gauntlet",
-      "cluster": "Low mood & daily life",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-12-08T01:43:35.026196+00:00",
-      "permalink": "https://www.instagram.com/reel/Dgq2aKMMZWN/",
-      "reach": 55,
-      "views": 61,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 49.1,
-      "score": 0.0,
-      "judged": true,
-      "hook": "find vita: 3 rounds"
-    },
     {
       "id": "g2-01",
       "format": "find_gauntlet",
@@ -711,6 +699,27 @@
       "score": 0.0,
       "judged": true,
       "hook": "round 3 is brutal"
+    },
+    {
+      "id": "n1-01",
+      "format": "count_reel",
+      "hook_pattern": "count_challenge",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-14T01:44:33.135939+00:00",
+      "permalink": "https://www.instagram.com/reel/Dg6TUP5pTbx/",
+      "reach": 111,
+      "views": 124,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 49.5,
+      "score": 0.0,
+      "judged": true,
+      "hook": "how many bennys: count fast"
     }
   ],
   "all_recent": [
@@ -911,24 +920,6 @@
       "skip_rate": 38.1,
       "score": 3.65,
       "hook": "find benny: the moon, saturn, 10,000 galaxies"
-    },
-    {
-      "id": "g1-02",
-      "format": "find_gauntlet",
-      "hook_pattern": "find_gauntlet",
-      "cluster": "Low mood & daily life",
-      "published_at": "2026-12-08T01:43:35.026196+00:00",
-      "permalink": "https://www.instagram.com/reel/Dgq2aKMMZWN/",
-      "reach": 55,
-      "views": 61,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 49.1,
-      "score": 0.0,
-      "hook": "find vita: 3 rounds"
     }
   ],
   "tests": [

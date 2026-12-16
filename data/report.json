@@ -87,7 +87,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 15,
+  "published_window": 16,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -737,20 +737,38 @@
   ],
   "all_recent": [
     {
+      "id": "n1-02",
+      "format": "count_reel",
+      "hook_pattern": "count_challenge",
+      "cluster": "Low mood & daily life",
+      "published_at": "2026-12-16T22:42:31.213802+00:00",
+      "permalink": "https://www.instagram.com/reel/DhBs3C1N4f0/",
+      "reach": 0,
+      "views": 16,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 0.0,
+      "score": 0.0,
+      "hook": "how many bennys: vita doesn't count"
+    },
+    {
       "id": "g4-04",
       "format": "find_gauntlet",
       "hook_pattern": "find_gauntlet",
       "cluster": "Low mood & daily life",
       "published_at": "2026-12-16T17:42:05.865853+00:00",
       "permalink": "https://www.instagram.com/reel/DhBKeJkB6BA/",
-      "reach": 9,
-      "views": 11,
+      "reach": 11,
+      "views": 13,
       "likes": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 77.8,
+      "skip_rate": 63.6,
       "score": 0.0,
       "hook": "don't blink in round 3"
     },

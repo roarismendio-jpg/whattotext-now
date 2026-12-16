@@ -83,7 +83,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 14,
+  "published_window": 13,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -195,6 +195,11 @@
       "mean": 3.38,
       "median": 3.38
     },
+    "find_reel x find_benny": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
+    },
     "find_gauntlet x find_gauntlet": {
       "n": 11,
       "mean": 1.88,
@@ -248,8 +253,8 @@
       "median": 0.0
     },
     "Low mood & daily life": {
-      "n": 13,
-      "mean": 1.5907692307692307,
+      "n": 14,
+      "mean": 1.477142857142857,
       "median": 0.0
     },
     "Sleep & night thoughts": {
@@ -535,27 +540,6 @@
       "hook": "round 3 is brutal"
     },
     {
-      "id": "g1-03",
-      "format": "find_gauntlet",
-      "hook_pattern": "find_gauntlet",
-      "cluster": "Low mood & daily life",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-12-09T01:40:47.883369+00:00",
-      "permalink": "https://www.instagram.com/reel/Dgta6z9hJGZ/",
-      "reach": 111,
-      "views": 131,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 38.1,
-      "score": 3.65,
-      "judged": true,
-      "hook": "find benny: the moon, saturn, 10,000 galaxies"
-    },
-    {
       "id": "g3-03",
       "format": "find_gauntlet",
       "hook_pattern": "find_gauntlet",
@@ -615,11 +599,53 @@
       "follows": null,
       "skip_rate": 57.8,
       "score": 0.0,
-      "judged": false,
+      "judged": true,
       "hook": "find benny level 1"
+    },
+    {
+      "id": "g2-01",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-10T01:46:09.314268+00:00",
+      "permalink": "https://www.instagram.com/reel/DgwAUjmwrue/",
+      "reach": 108,
+      "views": 132,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 47.7,
+      "score": 0.0,
+      "judged": true,
+      "hook": "find benny: space station to the edge of the universe"
     }
   ],
   "bottom_window": [
+    {
+      "id": "f2-01",
+      "format": "find_reel",
+      "hook_pattern": "find_benny",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-15T01:42:38.990571+00:00",
+      "permalink": "https://www.instagram.com/reel/Dg834ZRpPc_/",
+      "reach": 102,
+      "views": 129,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 57.8,
+      "score": 0.0,
+      "judged": true,
+      "hook": "find benny level 1"
+    },
     {
       "id": "g2-01",
       "format": "find_gauntlet",
@@ -703,27 +729,6 @@
       "score": 0.0,
       "judged": true,
       "hook": "round 3 is brutal"
-    },
-    {
-      "id": "g4-01",
-      "format": "find_gauntlet",
-      "hook_pattern": "find_gauntlet",
-      "cluster": "Low mood & daily life",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-12-14T17:40:46.658058+00:00",
-      "permalink": "https://www.instagram.com/reel/Dg8AvlHNhJd/",
-      "reach": 107,
-      "views": 114,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 40.6,
-      "score": 0.0,
-      "judged": true,
-      "hook": "you won't get round 3"
     }
   ],
   "all_recent": [
@@ -960,24 +965,6 @@
       "skip_rate": 47.7,
       "score": 0.0,
       "hook": "find benny: space station to the edge of the universe"
-    },
-    {
-      "id": "g1-03",
-      "format": "find_gauntlet",
-      "hook_pattern": "find_gauntlet",
-      "cluster": "Low mood & daily life",
-      "published_at": "2026-12-09T01:40:47.883369+00:00",
-      "permalink": "https://www.instagram.com/reel/Dgta6z9hJGZ/",
-      "reach": 111,
-      "views": 131,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 38.1,
-      "score": 3.65,
-      "hook": "find benny: the moon, saturn, 10,000 galaxies"
     }
   ],
   "tests": [
@@ -1139,7 +1126,7 @@
     }
   ],
   "backlog_ready": 183,
-  "scheduled": 7,
+  "scheduled": 6,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [

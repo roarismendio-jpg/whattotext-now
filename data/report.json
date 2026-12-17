@@ -91,7 +91,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 16,
+  "published_window": 17,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -209,8 +209,8 @@
       "median": 1.815
     },
     "find_gauntlet x find_gauntlet": {
-      "n": 12,
-      "mean": 1.7233333333333332,
+      "n": 13,
+      "mean": 1.5907692307692307,
       "median": 0.0
     },
     "count_reel x count_challenge": {
@@ -261,8 +261,8 @@
       "median": 0.0
     },
     "Low mood & daily life": {
-      "n": 16,
-      "mean": 1.519375,
+      "n": 17,
+      "mean": 1.43,
       "median": 0.0
     },
     "Sleep & night thoughts": {
@@ -762,6 +762,24 @@
   ],
   "all_recent": [
     {
+      "id": "g4-05",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "published_at": "2026-12-17T17:49:06.784623+00:00",
+      "permalink": "https://www.instagram.com/reel/DhDwFqPBQx0/",
+      "reach": 0,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 0.0,
+      "score": 0.0,
+      "hook": "pause if you have to"
+    },
+    {
       "id": "f1-01",
       "format": "story_split",
       "hook_pattern": "story_loop",
@@ -1209,7 +1227,7 @@
     }
   ],
   "backlog_ready": 177,
-  "scheduled": 9,
+  "scheduled": 8,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [

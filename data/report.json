@@ -87,7 +87,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 16,
+  "published_window": 15,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -200,9 +200,9 @@
       "median": 1.69
     },
     "find_reel x find_benny": {
-      "n": 1,
-      "mean": 0.0,
-      "median": 0.0
+      "n": 2,
+      "mean": 1.815,
+      "median": 1.815
     },
     "find_gauntlet x find_gauntlet": {
       "n": 12,
@@ -257,8 +257,8 @@
       "median": 0.0
     },
     "Low mood & daily life": {
-      "n": 15,
-      "mean": 1.3786666666666667,
+      "n": 16,
+      "mean": 1.519375,
       "median": 0.0
     },
     "Sleep & night thoughts": {
@@ -561,7 +561,7 @@
       "follows": null,
       "skip_rate": 63.6,
       "score": 3.63,
-      "judged": false,
+      "judged": true,
       "hook": "find benny level 2"
     },
     {
@@ -651,27 +651,6 @@
       "hook": "find benny level 1"
     },
     {
-      "id": "g2-01",
-      "format": "find_gauntlet",
-      "hook_pattern": "find_gauntlet",
-      "cluster": "Low mood & daily life",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-12-10T01:46:09.314268+00:00",
-      "permalink": "https://www.instagram.com/reel/DgwAUjmwrue/",
-      "reach": 108,
-      "views": 132,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 47.7,
-      "score": 0.0,
-      "judged": true,
-      "hook": "find benny: space station to the edge of the universe"
-    },
-    {
       "id": "g2-02",
       "format": "find_gauntlet",
       "hook_pattern": "find_gauntlet",
@@ -733,6 +712,27 @@
       "score": 0.0,
       "judged": true,
       "hook": "round 3 is brutal"
+    },
+    {
+      "id": "g4-01",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-14T17:40:46.658058+00:00",
+      "permalink": "https://www.instagram.com/reel/Dg8AvlHNhJd/",
+      "reach": 108,
+      "views": 114,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 40.6,
+      "score": 0.0,
+      "judged": true,
+      "hook": "you won't get round 3"
     }
   ],
   "all_recent": [
@@ -1005,24 +1005,6 @@
       "skip_rate": 42.2,
       "score": 0.0,
       "hook": "find vita: jupiter, the eye nebula, the fireworks"
-    },
-    {
-      "id": "g2-01",
-      "format": "find_gauntlet",
-      "hook_pattern": "find_gauntlet",
-      "cluster": "Low mood & daily life",
-      "published_at": "2026-12-10T01:46:09.314268+00:00",
-      "permalink": "https://www.instagram.com/reel/DgwAUjmwrue/",
-      "reach": 108,
-      "views": 132,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 47.7,
-      "score": 0.0,
-      "hook": "find benny: space station to the edge of the universe"
     }
   ],
   "tests": [
@@ -1184,7 +1166,7 @@
     }
   ],
   "backlog_ready": 180,
-  "scheduled": 7,
+  "scheduled": 6,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [

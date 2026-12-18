@@ -658,25 +658,25 @@
       "hook": "bet you miss round 3"
     },
     {
-      "id": "g4-05",
+      "id": "g4-06",
       "format": "find_gauntlet",
       "hook_pattern": "find_gauntlet",
       "cluster": "Low mood & daily life",
       "kind": "regular",
       "pair": null,
-      "published_at": "2026-12-17T17:49:06.784623+00:00",
-      "permalink": "https://www.instagram.com/reel/DhDwFqPBQx0/",
-      "reach": 110,
-      "views": 153,
+      "published_at": "2026-12-17T22:42:28.869029+00:00",
+      "permalink": "https://www.instagram.com/reel/DhERphFtmki/",
+      "reach": 106,
+      "views": 119,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 41.7,
-      "score": 3.6,
+      "skip_rate": 47.6,
+      "score": 3.59,
       "judged": false,
-      "hook": "pause if you have to"
+      "hook": "round 1 is a warmup"
     }
   ],
   "bottom_window": [
@@ -830,7 +830,7 @@
       "cluster": "Low mood & daily life",
       "published_at": "2026-12-17T17:49:06.784623+00:00",
       "permalink": "https://www.instagram.com/reel/DhDwFqPBQx0/",
-      "reach": 110,
+      "reach": 111,
       "views": 153,
       "likes": 1,
       "comments": 0,
@@ -838,7 +838,7 @@
       "saves": 0,
       "follows": null,
       "skip_rate": 41.7,
-      "score": 3.6,
+      "score": 3.57,
       "hook": "pause if you have to"
     },
     {

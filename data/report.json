@@ -91,7 +91,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 18,
+  "published_window": 17,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -198,6 +198,11 @@
       "mean": 0.0,
       "median": 0.0
     },
+    "story_split x story_loop": {
+      "n": 1,
+      "mean": 0.0,
+      "median": 0.0
+    },
     "story_split x story_conflict": {
       "n": 2,
       "mean": 1.69,
@@ -221,8 +226,8 @@
   },
   "arms_by_cluster": {
     "Loneliness & friendship": {
-      "n": 14,
-      "mean": 0.9600000000000001,
+      "n": 15,
+      "mean": 0.896,
       "median": 0.0
     },
     "Money": {
@@ -676,6 +681,27 @@
   ],
   "bottom_window": [
     {
+      "id": "f1-01",
+      "format": "story_split",
+      "hook_pattern": "story_loop",
+      "cluster": "Loneliness & friendship",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-17T01:49:44.240415+00:00",
+      "permalink": "https://www.instagram.com/reel/DhCCSg5u0vH/",
+      "reach": 114,
+      "views": 161,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 17.7,
+      "score": 0.0,
+      "judged": true,
+      "hook": "pov: your best friend has texted you '4:44' every day at 4:44 for a year"
+    },
+    {
       "id": "f2-01",
       "format": "find_reel",
       "hook_pattern": "find_benny",
@@ -695,27 +721,6 @@
       "score": 0.0,
       "judged": true,
       "hook": "find benny level 1"
-    },
-    {
-      "id": "g2-02",
-      "format": "find_gauntlet",
-      "hook_pattern": "find_gauntlet",
-      "cluster": "Low mood & daily life",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-12-11T01:48:25.120528+00:00",
-      "permalink": "https://www.instagram.com/reel/DgylX4_hEVm/",
-      "reach": 114,
-      "views": 134,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 42.2,
-      "score": 0.0,
-      "judged": true,
-      "hook": "find vita: jupiter, the eye nebula, the fireworks"
     },
     {
       "id": "g3-01",
@@ -1087,24 +1092,6 @@
       "skip_rate": 38.9,
       "score": 0.0,
       "hook": "bet you miss round 3"
-    },
-    {
-      "id": "g2-02",
-      "format": "find_gauntlet",
-      "hook_pattern": "find_gauntlet",
-      "cluster": "Low mood & daily life",
-      "published_at": "2026-12-11T01:48:25.120528+00:00",
-      "permalink": "https://www.instagram.com/reel/DgylX4_hEVm/",
-      "reach": 114,
-      "views": 134,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 42.2,
-      "score": 0.0,
-      "hook": "find vita: jupiter, the eye nebula, the fireworks"
     }
   ],
   "tests": [
@@ -1266,7 +1253,7 @@
     }
   ],
   "backlog_ready": 177,
-  "scheduled": 7,
+  "scheduled": 6,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [

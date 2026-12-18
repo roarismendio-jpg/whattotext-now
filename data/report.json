@@ -91,7 +91,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 17,
+  "published_window": 18,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -544,6 +544,27 @@
       "score": 9.7,
       "judged": true,
       "hook": "round 3 is brutal"
+    },
+    {
+      "id": "n1-02",
+      "format": "count_reel",
+      "hook_pattern": "count_challenge",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-16T22:42:31.213802+00:00",
+      "permalink": "https://www.instagram.com/reel/DhBs3C1N4f0/",
+      "reach": 99,
+      "views": 117,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 62.4,
+      "score": 3.47,
+      "judged": true,
+      "hook": "how many bennys: vita doesn't count"
     }
   ],
   "top_window": [
@@ -567,6 +588,27 @@
       "score": 9.7,
       "judged": true,
       "hook": "round 3 is brutal"
+    },
+    {
+      "id": "g4-06",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-17T22:42:28.869029+00:00",
+      "permalink": "https://www.instagram.com/reel/DhERphFtmki/",
+      "reach": 103,
+      "views": 119,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 46.7,
+      "score": 3.72,
+      "judged": false,
+      "hook": "round 1 is a warmup"
     },
     {
       "id": "f2-02",
@@ -630,27 +672,6 @@
       "score": 3.59,
       "judged": false,
       "hook": "pause if you have to"
-    },
-    {
-      "id": "n1-02",
-      "format": "count_reel",
-      "hook_pattern": "count_challenge",
-      "cluster": "Low mood & daily life",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-12-16T22:42:31.213802+00:00",
-      "permalink": "https://www.instagram.com/reel/DhBs3C1N4f0/",
-      "reach": 99,
-      "views": 117,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 62.4,
-      "score": 3.47,
-      "judged": true,
-      "hook": "how many bennys: vita doesn't count"
     }
   ],
   "bottom_window": [
@@ -761,6 +782,24 @@
     }
   ],
   "all_recent": [
+    {
+      "id": "g4-06",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "published_at": "2026-12-17T22:42:28.869029+00:00",
+      "permalink": "https://www.instagram.com/reel/DhERphFtmki/",
+      "reach": 103,
+      "views": 119,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 46.7,
+      "score": 3.72,
+      "hook": "round 1 is a warmup"
+    },
     {
       "id": "g4-05",
       "format": "find_gauntlet",

@@ -1349,8 +1349,8 @@
       "result": null
     }
   ],
-  "backlog_ready": 174,
-  "scheduled": 6,
+  "backlog_ready": 171,
+  "scheduled": 9,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [

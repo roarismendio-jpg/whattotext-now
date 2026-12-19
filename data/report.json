@@ -666,27 +666,6 @@
       "hook": "find benny level 2"
     },
     {
-      "id": "n1-03",
-      "format": "count_reel",
-      "hook_pattern": "count_challenge",
-      "cluster": "Low mood & daily life",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-12-18T17:43:00.563089+00:00",
-      "permalink": "https://www.instagram.com/reel/DhGULUEh9-Y/",
-      "reach": 102,
-      "views": 124,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 52.9,
-      "score": 3.61,
-      "judged": false,
-      "hook": "how many bennys: there are more than you think"
-    },
-    {
       "id": "g3-03",
       "format": "find_gauntlet",
       "hook_pattern": "find_gauntlet",
@@ -706,6 +685,27 @@
       "score": 3.6,
       "judged": true,
       "hook": "bet you miss round 3"
+    },
+    {
+      "id": "g4-06",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-17T22:42:28.869029+00:00",
+      "permalink": "https://www.instagram.com/reel/DhERphFtmki/",
+      "reach": 106,
+      "views": 119,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 47.6,
+      "score": 3.59,
+      "judged": true,
+      "hook": "round 1 is a warmup"
     }
   ],
   "bottom_window": [
@@ -859,7 +859,7 @@
       "cluster": "Low mood & daily life",
       "published_at": "2026-12-18T17:43:00.563089+00:00",
       "permalink": "https://www.instagram.com/reel/DhGULUEh9-Y/",
-      "reach": 102,
+      "reach": 103,
       "views": 124,
       "likes": 1,
       "comments": 0,
@@ -867,7 +867,7 @@
       "saves": 0,
       "follows": null,
       "skip_rate": 52.9,
-      "score": 3.61,
+      "score": 3.57,
       "hook": "how many bennys: there are more than you think"
     },
     {

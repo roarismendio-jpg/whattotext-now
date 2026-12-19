@@ -95,7 +95,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 19,
+  "published_window": 20,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -574,6 +574,27 @@
       "score": 3.53,
       "judged": true,
       "hook": "pause if you have to"
+    },
+    {
+      "id": "g4-06",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-17T22:42:28.869029+00:00",
+      "permalink": "https://www.instagram.com/reel/DhERphFtmki/",
+      "reach": 106,
+      "views": 119,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 47.6,
+      "score": 3.59,
+      "judged": true,
+      "hook": "round 1 is a warmup"
     }
   ],
   "top_window": [
@@ -599,27 +620,6 @@
       "hook": "round 3 is brutal"
     },
     {
-      "id": "n1-03",
-      "format": "count_reel",
-      "hook_pattern": "count_challenge",
-      "cluster": "Low mood & daily life",
-      "kind": "regular",
-      "pair": null,
-      "published_at": "2026-12-18T17:43:00.563089+00:00",
-      "permalink": "https://www.instagram.com/reel/DhGULUEh9-Y/",
-      "reach": 68,
-      "views": 90,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "follows": null,
-      "skip_rate": 52.1,
-      "score": 5.44,
-      "judged": false,
-      "hook": "how many bennys: there are more than you think"
-    },
-    {
       "id": "f1-02",
       "format": "story_split",
       "hook_pattern": "story_loop",
@@ -639,6 +639,27 @@
       "score": 4.2,
       "judged": false,
       "hook": "pov: your dad has texted you one word every morning for a month"
+    },
+    {
+      "id": "n1-03",
+      "format": "count_reel",
+      "hook_pattern": "count_challenge",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-18T17:43:00.563089+00:00",
+      "permalink": "https://www.instagram.com/reel/DhGULUEh9-Y/",
+      "reach": 101,
+      "views": 123,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 52.4,
+      "score": 3.65,
+      "judged": false,
+      "hook": "how many bennys: there are more than you think"
     },
     {
       "id": "f2-02",
@@ -792,21 +813,39 @@
   ],
   "all_recent": [
     {
+      "id": "g4-07",
+      "format": "find_gauntlet",
+      "hook_pattern": "find_gauntlet",
+      "cluster": "Low mood & daily life",
+      "published_at": "2026-12-19T00:41:35.724435+00:00",
+      "permalink": "https://www.instagram.com/reel/DhHEFUgBkRH/",
+      "reach": 0,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 0.0,
+      "score": 0.0,
+      "hook": "your eyes vs round 3"
+    },
+    {
       "id": "n1-03",
       "format": "count_reel",
       "hook_pattern": "count_challenge",
       "cluster": "Low mood & daily life",
       "published_at": "2026-12-18T17:43:00.563089+00:00",
       "permalink": "https://www.instagram.com/reel/DhGULUEh9-Y/",
-      "reach": 68,
-      "views": 90,
+      "reach": 101,
+      "views": 123,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "follows": null,
-      "skip_rate": 52.1,
-      "score": 5.44,
+      "skip_rate": 52.4,
+      "score": 3.65,
       "hook": "how many bennys: there are more than you think"
     },
     {

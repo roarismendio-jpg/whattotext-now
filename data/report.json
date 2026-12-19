@@ -99,7 +99,7 @@
     }
   ],
   "phase": "pre-200 (regular only)",
-  "published_window": 20,
+  "published_window": 21,
   "arms_all_time": {
     "typing_reel x text_to_send_when": {
       "n": 3,
@@ -599,6 +599,27 @@
       "score": 3.59,
       "judged": true,
       "hook": "round 1 is a warmup"
+    },
+    {
+      "id": "n1-03",
+      "format": "count_reel",
+      "hook_pattern": "count_challenge",
+      "cluster": "Low mood & daily life",
+      "kind": "regular",
+      "pair": null,
+      "published_at": "2026-12-18T17:43:00.563089+00:00",
+      "permalink": "https://www.instagram.com/reel/DhGULUEh9-Y/",
+      "reach": 103,
+      "views": 124,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 52.9,
+      "score": 3.57,
+      "judged": true,
+      "hook": "how many bennys: there are more than you think"
     }
   ],
   "top_window": [
@@ -816,6 +837,24 @@
     }
   ],
   "all_recent": [
+    {
+      "id": "c2-02",
+      "format": "story_split",
+      "hook_pattern": "story_conflict",
+      "cluster": "Home & family",
+      "published_at": "2026-12-19T17:41:26.058454+00:00",
+      "permalink": "https://www.instagram.com/reel/DhI4y7NRnni/",
+      "reach": 103,
+      "views": 144,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": null,
+      "skip_rate": 42.3,
+      "score": 0.0,
+      "hook": "pov: you tell your dad what you really bought with the textbook money"
+    },
     {
       "id": "n1-04",
       "format": "count_reel",

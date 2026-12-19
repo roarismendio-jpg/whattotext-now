@@ -203,9 +203,9 @@
       "median": 0.0
     },
     "story_split x story_loop": {
-      "n": 1,
-      "mean": 0.0,
-      "median": 0.0
+      "n": 2,
+      "mean": 2.1,
+      "median": 2.1
     },
     "story_split x story_conflict": {
       "n": 2,
@@ -245,8 +245,8 @@
       "median": 0.0
     },
     "Home & family": {
-      "n": 4,
-      "mean": 0.845,
+      "n": 5,
+      "mean": 1.516,
       "median": 0.0
     },
     "School stress & procrastination": {
@@ -637,7 +637,7 @@
       "follows": null,
       "skip_rate": 0.0,
       "score": 4.2,
-      "judged": false,
+      "judged": true,
       "hook": "pov: your dad has texted you one word every morning for a month"
     },
     {

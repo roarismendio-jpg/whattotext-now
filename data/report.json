@@ -1354,7 +1354,7 @@
     }
   ],
   "backlog_ready": 171,
-  "scheduled": 9,
+  "scheduled": 8,
   "failed": [],
   "comment_safety": {},
   "used_hooks": [
